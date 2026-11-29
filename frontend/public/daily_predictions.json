@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "timezone": "America/New_York",
-    "generated_at": "2026-11-28T22:27:44.616652+00:00",
+    "generated_at": "2026-11-29T02:46:39.771965+00:00",
     "games_by_date": {
         "2026-11-26": [],
         "2026-11-27": [
@@ -99,6 +99,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@BOS",
                                 "result": "W",
@@ -151,12 +157,6 @@
                                 "opp": "vs NJD",
                                 "result": "L",
                                 "score": "0-4"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "2-4"
                             }
                         ],
                         "home": [
@@ -372,8 +372,8 @@
                 },
                 "home": {
                     "name": "NJD",
-                    "record_overall": "18-8-0",
-                    "record_split": "11-3-0",
+                    "record_overall": "19-8-0",
+                    "record_split": "12-3-0",
                     "record_l10": "7-3-0",
                     "ml": "-286",
                     "proj": "4.9"
@@ -455,6 +455,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@NYR",
+                                "result": "L",
+                                "score": "0-1"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@NJD",
                                 "result": "L",
@@ -507,15 +513,15 @@
                                 "opp": "vs NYR",
                                 "result": "L",
                                 "score": "1-3"
-                            },
-                            {
-                                "date": "11/08/26",
-                                "opp": "vs PHI",
-                                "result": "W",
-                                "score": "4-3"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "11/28/26",
+                                "opp": "vs WPG",
+                                "result": "W",
+                                "score": "2-1"
+                            },
                             {
                                 "date": "11/27/26",
                                 "opp": "vs CGY",
@@ -569,12 +575,6 @@
                                 "opp": "@TOR",
                                 "result": "W",
                                 "score": "4-0"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "@NYI",
-                                "result": "W",
-                                "score": "5-4"
                             }
                         ],
                         "h2h": [
@@ -704,7 +704,7 @@
                 },
                 "home": {
                     "name": "NSH",
-                    "record_overall": "13-6-6",
+                    "record_overall": "14-6-6",
                     "record_split": "7-3-3",
                     "record_l10": "7-2-1",
                     "ml": "-107",
@@ -849,6 +849,12 @@
                         ],
                         "home": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "vs UTA",
                                 "result": "L",
@@ -901,12 +907,6 @@
                                 "opp": "vs STL",
                                 "result": "W",
                                 "score": "3-1"
-                            },
-                            {
-                                "date": "11/05/26",
-                                "opp": "@COL",
-                                "result": "W",
-                                "score": "3-2"
                             }
                         ],
                         "h2h": [
@@ -1042,8 +1042,8 @@
                 },
                 "home": {
                     "name": "STL",
-                    "record_overall": "14-9-3",
-                    "record_split": "9-3-1",
+                    "record_overall": "14-10-3",
+                    "record_split": "9-4-1",
                     "record_l10": "7-2-1",
                     "ml": "+115",
                     "proj": "2.8"
@@ -1187,6 +1187,12 @@
                         ],
                         "home": [
                             {
+                                "date": "11/28/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "vs DAL",
                                 "result": "W",
@@ -1239,12 +1245,6 @@
                                 "opp": "vs DET",
                                 "result": "W",
                                 "score": "3-2"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "@NSH",
-                                "result": "L",
-                                "score": "1-3"
                             }
                         ],
                         "h2h": [
@@ -1390,15 +1390,15 @@
             {
                 "away": {
                     "name": "OTT",
-                    "record_overall": "17-7-3",
-                    "record_split": "8-5-1",
-                    "record_l10": "7-1-2",
+                    "record_overall": "17-8-3",
+                    "record_split": "8-6-1",
+                    "record_l10": "6-2-2",
                     "ml": "+120",
                     "proj": "2.8"
                 },
                 "home": {
                     "name": "TBL",
-                    "record_overall": "15-8-2",
+                    "record_overall": "16-8-2",
                     "record_split": "10-4-0",
                     "record_l10": "5-5-0",
                     "ml": "-141",
@@ -1457,9 +1457,9 @@
                     "home": {
                         "name": "Andrei Vasilevskiy",
                         "status": "Expected",
-                        "sv_pct": 0.897,
-                        "gp": 18,
-                        "gaa": 2.56,
+                        "sv_pct": 0.899,
+                        "gp": 19,
+                        "gaa": 2.48,
                         "prev_sv_pct": 0.912,
                         "rating": "good"
                     },
@@ -1480,6 +1480,12 @@
                     },
                     "recent_logs": {
                         "away": [
+                            {
+                                "date": "11/28/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "2-3"
+                            },
                             {
                                 "date": "11/27/26",
                                 "opp": "@TBL",
@@ -1533,15 +1539,15 @@
                                 "opp": "vs WSH",
                                 "result": "L",
                                 "score": "2-3"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "vs UTA",
-                                "result": "W",
-                                "score": "4-2"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "11/28/26",
+                                "opp": "@FLA",
+                                "result": "W",
+                                "score": "2-1"
+                            },
                             {
                                 "date": "11/27/26",
                                 "opp": "vs OTT",
@@ -1595,12 +1601,6 @@
                                 "opp": "@WPG",
                                 "result": "L",
                                 "score": "3-4"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "@MIN",
-                                "result": "W",
-                                "score": "4-3"
                             }
                         ],
                         "h2h": []
@@ -1858,7 +1858,7 @@
             {
                 "away": {
                     "name": "FLA",
-                    "record_overall": "15-8-3",
+                    "record_overall": "15-9-3",
                     "record_split": "8-5-3",
                     "record_l10": "6-3-1",
                     "ml": "-114",
@@ -1866,9 +1866,9 @@
                 },
                 "home": {
                     "name": "WSH",
-                    "record_overall": "11-12-0",
+                    "record_overall": "12-12-0",
                     "record_split": "8-7-0",
-                    "record_l10": "3-7-0",
+                    "record_l10": "4-6-0",
                     "ml": "-105",
                     "proj": "4.0"
                 },
@@ -2031,7 +2031,7 @@
             {
                 "away": {
                     "name": "DET",
-                    "record_overall": "10-12-3",
+                    "record_overall": "10-13-3",
                     "record_split": "5-5-2",
                     "record_l10": "3-7-0",
                     "ml": "+107",
@@ -2550,7 +2550,7 @@
             {
                 "away": {
                     "name": "VGK",
-                    "record_overall": "15-7-5",
+                    "record_overall": "16-7-5",
                     "record_split": "8-3-2",
                     "record_l10": "5-2-3",
                     "ml": "-220",
@@ -2896,9 +2896,9 @@
             {
                 "away": {
                     "name": "WPG",
-                    "record_overall": "14-9-4",
-                    "record_split": "7-4-2",
-                    "record_l10": "8-1-1",
+                    "record_overall": "14-10-4",
+                    "record_split": "7-5-2",
+                    "record_l10": "7-2-1",
                     "ml": "+107",
                     "proj": "3.1"
                 },
@@ -3417,16 +3417,16 @@
             {
                 "away": {
                     "name": "MTL",
-                    "record_overall": "14-8-4",
-                    "record_split": "9-3-1",
-                    "record_l10": "4-5-1",
+                    "record_overall": "14-9-4",
+                    "record_split": "9-4-1",
+                    "record_l10": "3-6-1",
                     "ml": "-108",
                     "proj": "3.2"
                 },
                 "home": {
                     "name": "VGK",
-                    "record_overall": "15-7-5",
-                    "record_split": "7-4-3",
+                    "record_overall": "16-7-5",
+                    "record_split": "8-4-3",
                     "record_l10": "5-2-3",
                     "ml": "-112",
                     "proj": "2.8"
@@ -3590,16 +3590,16 @@
             {
                 "away": {
                     "name": "TBL",
-                    "record_overall": "15-8-2",
-                    "record_split": "5-4-2",
+                    "record_overall": "16-8-2",
+                    "record_split": "6-4-2",
                     "record_l10": "5-5-0",
                     "ml": "-108",
                     "proj": "3.4"
                 },
                 "home": {
                     "name": "FLA",
-                    "record_overall": "15-8-3",
-                    "record_split": "7-3-0",
+                    "record_overall": "15-9-3",
+                    "record_split": "7-4-0",
                     "record_l10": "6-3-1",
                     "ml": "-112",
                     "proj": "3.0"
@@ -3648,9 +3648,9 @@
                     "away": {
                         "name": "Andrei Vasilevskiy",
                         "status": "Expected",
-                        "sv_pct": 0.897,
-                        "gp": 18,
-                        "gaa": 2.56,
+                        "sv_pct": 0.899,
+                        "gp": 19,
+                        "gaa": 2.48,
                         "prev_sv_pct": 0.912,
                         "rating": "good"
                     },
@@ -3680,6 +3680,12 @@
                     },
                     "recent_logs": {
                         "away": [
+                            {
+                                "date": "11/28/26",
+                                "opp": "@FLA",
+                                "result": "W",
+                                "score": "2-1"
+                            },
                             {
                                 "date": "11/27/26",
                                 "opp": "vs OTT",
@@ -3733,12 +3739,6 @@
                                 "opp": "@WPG",
                                 "result": "L",
                                 "score": "3-4"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "@MIN",
-                                "result": "W",
-                                "score": "4-3"
                             }
                         ],
                         "home": [],
@@ -3824,16 +3824,16 @@
             {
                 "away": {
                     "name": "NSH",
-                    "record_overall": "13-6-6",
-                    "record_split": "6-3-3",
+                    "record_overall": "14-6-6",
+                    "record_split": "7-3-3",
                     "record_l10": "7-2-1",
                     "ml": "-108",
                     "proj": "3.0"
                 },
                 "home": {
                     "name": "DET",
-                    "record_overall": "10-12-3",
-                    "record_split": "5-7-1",
+                    "record_overall": "10-13-3",
+                    "record_split": "5-8-1",
                     "record_l10": "3-7-0",
                     "ml": "-112",
                     "proj": "2.6"
@@ -3915,6 +3915,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "vs UTA",
                                 "result": "L",
@@ -3967,12 +3973,6 @@
                                 "opp": "vs STL",
                                 "result": "W",
                                 "score": "3-1"
-                            },
-                            {
-                                "date": "11/05/26",
-                                "opp": "@COL",
-                                "result": "W",
-                                "score": "3-2"
                             }
                         ],
                         "home": [],
@@ -4058,16 +4058,16 @@
             {
                 "away": {
                     "name": "WPG",
-                    "record_overall": "14-9-4",
-                    "record_split": "7-4-2",
-                    "record_l10": "8-1-1",
+                    "record_overall": "14-10-4",
+                    "record_split": "7-5-2",
+                    "record_l10": "7-2-1",
                     "ml": "+154",
                     "proj": "2.8"
                 },
                 "home": {
                     "name": "NJD",
-                    "record_overall": "18-8-0",
-                    "record_split": "11-3-0",
+                    "record_overall": "19-8-0",
+                    "record_split": "12-3-0",
                     "record_l10": "7-3-0",
                     "ml": "-185",
                     "proj": "4.3"
@@ -4150,6 +4150,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "11/28/26",
+                                "opp": "vs WPG",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "vs CGY",
                                 "result": "W",
@@ -4202,12 +4208,6 @@
                                 "opp": "@TOR",
                                 "result": "W",
                                 "score": "4-0"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "@NYI",
-                                "result": "W",
-                                "score": "5-4"
                             }
                         ],
                         "h2h": []
@@ -4383,6 +4383,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@NYR",
+                                "result": "L",
+                                "score": "0-1"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@NJD",
                                 "result": "L",
@@ -4435,12 +4441,6 @@
                                 "opp": "vs NYR",
                                 "result": "L",
                                 "score": "1-3"
-                            },
-                            {
-                                "date": "11/08/26",
-                                "opp": "vs PHI",
-                                "result": "W",
-                                "score": "4-3"
                             }
                         ],
                         "home": [],
@@ -4617,6 +4617,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@BOS",
                                 "result": "W",
@@ -4669,12 +4675,6 @@
                                 "opp": "vs NJD",
                                 "result": "L",
                                 "score": "0-4"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "2-4"
                             }
                         ],
                         "home": [],
@@ -4760,16 +4760,16 @@
             {
                 "away": {
                     "name": "OTT",
-                    "record_overall": "17-7-3",
-                    "record_split": "8-5-1",
-                    "record_l10": "7-1-2",
+                    "record_overall": "17-8-3",
+                    "record_split": "8-6-1",
+                    "record_l10": "6-2-2",
                     "ml": "+215",
                     "proj": "1.9"
                 },
                 "home": {
                     "name": "CAR",
-                    "record_overall": "19-3-3",
-                    "record_split": "8-1-2",
+                    "record_overall": "20-3-3",
+                    "record_split": "9-1-2",
                     "record_l10": "8-1-1",
                     "ml": "-265",
                     "proj": "4.5"
@@ -4851,6 +4851,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@TBL",
                                 "result": "W",
@@ -4903,12 +4909,6 @@
                                 "opp": "vs WSH",
                                 "result": "L",
                                 "score": "2-3"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "vs UTA",
-                                "result": "W",
-                                "score": "4-2"
                             }
                         ],
                         "home": [],
@@ -4994,16 +4994,16 @@
             {
                 "away": {
                     "name": "WSH",
-                    "record_overall": "11-12-0",
-                    "record_split": "3-5-0",
-                    "record_l10": "3-7-0",
+                    "record_overall": "12-12-0",
+                    "record_split": "4-5-0",
+                    "record_l10": "4-6-0",
                     "ml": "-130",
                     "proj": "4.2"
                 },
                 "home": {
                     "name": "STL",
-                    "record_overall": "14-9-3",
-                    "record_split": "9-3-1",
+                    "record_overall": "14-10-3",
+                    "record_split": "9-4-1",
                     "record_l10": "7-2-1",
                     "ml": "+110",
                     "proj": "3.6"
@@ -5086,6 +5086,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "11/28/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "vs DAL",
                                 "result": "W",
@@ -5138,12 +5144,6 @@
                                 "opp": "vs DET",
                                 "result": "W",
                                 "score": "3-2"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "@NSH",
-                                "result": "L",
-                                "score": "1-3"
                             }
                         ],
                         "h2h": []
@@ -6045,21 +6045,21 @@
                     "record_overall": "17-7-4",
                     "record_split": "10-2-2",
                     "record_l10": "5-4-1",
-                    "ml": "-170",
-                    "proj": "3.6"
+                    "ml": "-155",
+                    "proj": "3.5"
                 },
                 "home": {
                     "name": "SEA",
                     "record_overall": "12-10-1",
                     "record_split": "7-5-0",
                     "record_l10": "4-6-0",
-                    "ml": "+142",
-                    "proj": "2.3"
+                    "ml": "+130",
+                    "proj": "2.4"
                 },
                 "ou_total": "O/U 6.0",
-                "prob": "61.2%",
-                "home_win_prob": 38.8,
-                "away_win_prob": 61.2,
+                "prob": "59.2%",
+                "home_win_prob": 40.8,
+                "away_win_prob": 59.2,
                 "predicted_winner": "EDM",
                 "time": "10:00 PM EST",
                 "tier": "NONE",
@@ -6117,18 +6117,18 @@
                     },
                     "league_sv_pct": 0.891
                 },
-                "edge": "+8.8%",
-                "ai_score": 5.5,
+                "edge": "+6.8%",
+                "ai_score": 5.0,
                 "details": {
                     "period_60": {
-                        "p1_winner": "EDM (52%)",
+                        "p1_winner": "EDM (50%)",
                         "p1_over_1_5": "56%",
-                        "min_60_tie": "16%"
+                        "min_60_tie": "17%"
                     },
                     "period_scores": {
                         "p1": "EDM 1.1 - SEA 0.7",
-                        "p2": "EDM 1.3 - SEA 0.8",
-                        "p3": "EDM 1.2 - SEA 0.8"
+                        "p2": "EDM 1.2 - SEA 0.8",
+                        "p3": "EDM 1.2 - SEA 0.9"
                     },
                     "recent_logs": {
                         "away": [],
@@ -6142,12 +6142,12 @@
                     },
                     "notes": [
                         "Goalie Edge: EDM starting Devon Levi (Expected) vs SEA starting Philipp Grubauer (Expected).",
-                        "Engine calculates EDM win probability at 61.2% based on V5 goalie adjustments.",
+                        "Engine calculates EDM win probability at 59.2% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 14 points."
                     ],
                     "best_angle": {
                         "play": "EDM MONEYLINE",
-                        "edge": "+8.8%"
+                        "edge": "+6.8%"
                     },
                     "gift_stats": {
                         "away": {
@@ -6210,7 +6210,7 @@
                         "rating": -0.39
                     }
                 },
-                "game_score": 60
+                "game_score": 62
             }
         ],
         "2026-11-29": [
@@ -6393,21 +6393,21 @@
                     "record_overall": "6-21-1",
                     "record_split": "4-11-1",
                     "record_l10": "3-7-0",
-                    "ml": "+230",
-                    "proj": "1.8"
+                    "ml": "+240",
+                    "proj": "1.7"
                 },
                 "home": {
                     "name": "BOS",
                     "record_overall": "15-9-1",
                     "record_split": "9-6-0",
                     "record_l10": "5-5-0",
-                    "ml": "-285",
-                    "proj": "4.6"
+                    "ml": "-298",
+                    "proj": "4.7"
                 },
                 "ou_total": "O/U 6.5",
-                "prob": "72.0%",
-                "home_win_prob": 72.0,
-                "away_win_prob": 28.0,
+                "prob": "72.8%",
+                "home_win_prob": 72.8,
+                "away_win_prob": 27.2,
                 "predicted_winner": "BOS",
                 "time": "5:00 PM EST",
                 "tier": "BIG",
@@ -6465,18 +6465,18 @@
                     },
                     "league_sv_pct": 0.891
                 },
-                "edge": "+19.6%",
-                "ai_score": 7.9,
+                "edge": "+20.4%",
+                "ai_score": 8.1,
                 "details": {
                     "period_60": {
-                        "p1_winner": "BOS (61%)",
+                        "p1_winner": "BOS (62%)",
                         "p1_over_1_5": "57%",
                         "min_60_tie": "11%"
                     },
                     "period_scores": {
                         "p1": "VAN 0.5 - BOS 1.4",
                         "p2": "VAN 0.6 - BOS 1.6",
-                        "p3": "VAN 0.7 - BOS 1.6"
+                        "p3": "VAN 0.6 - BOS 1.7"
                     },
                     "recent_logs": {
                         "away": [],
@@ -6551,12 +6551,12 @@
                     },
                     "notes": [
                         "Goalie Edge: VAN starting Leevi Meril\u00e4inen (Expected) vs BOS starting Jeremy Swayman (Expected).",
-                        "Engine calculates BOS win probability at 72.0% based on V5 goalie adjustments.",
+                        "Engine calculates BOS win probability at 72.8% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 276 points."
                     ],
                     "best_angle": {
                         "play": "BOS MONEYLINE",
-                        "edge": "+19.6%"
+                        "edge": "+20.4%"
                     },
                     "gift_stats": {
                         "away": {
@@ -6619,22 +6619,22 @@
                         "rating": 0.38
                     }
                 },
-                "game_score": 47
+                "game_score": 46
             }
         ],
         "2026-11-30": [
             {
                 "away": {
                     "name": "OTT",
-                    "record_overall": "17-7-3",
-                    "record_split": "8-5-1",
-                    "record_l10": "7-1-2",
+                    "record_overall": "17-8-3",
+                    "record_split": "8-6-1",
+                    "record_l10": "6-2-2",
                     "ml": "-144",
                     "proj": "3.6"
                 },
                 "home": {
                     "name": "NSH",
-                    "record_overall": "13-6-6",
+                    "record_overall": "14-6-6",
                     "record_split": "7-3-3",
                     "record_l10": "7-2-1",
                     "ml": "+144",
@@ -6717,6 +6717,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@TBL",
                                 "result": "W",
@@ -6769,15 +6775,15 @@
                                 "opp": "vs WSH",
                                 "result": "L",
                                 "score": "2-3"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "vs UTA",
-                                "result": "W",
-                                "score": "4-2"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "11/28/26",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "3-2"
+                            },
                             {
                                 "date": "11/27/26",
                                 "opp": "vs UTA",
@@ -6831,12 +6837,6 @@
                                 "opp": "vs STL",
                                 "result": "W",
                                 "score": "3-1"
-                            },
-                            {
-                                "date": "11/05/26",
-                                "opp": "@COL",
-                                "result": "W",
-                                "score": "3-2"
                             }
                         ],
                         "h2h": []
@@ -6921,7 +6921,7 @@
             {
                 "away": {
                     "name": "CAR",
-                    "record_overall": "19-3-3",
+                    "record_overall": "20-3-3",
                     "record_split": "11-2-1",
                     "record_l10": "8-1-1",
                     "ml": "+151",
@@ -7359,6 +7359,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "11/28/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
                                 "date": "11/27/26",
                                 "opp": "@BOS",
                                 "result": "W",
@@ -7411,12 +7417,6 @@
                                 "opp": "vs NJD",
                                 "result": "L",
                                 "score": "0-4"
-                            },
-                            {
-                                "date": "11/07/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "2-4"
                             }
                         ],
                         "h2h": []
@@ -7509,9 +7509,9 @@
                 },
                 "home": {
                     "name": "WPG",
-                    "record_overall": "14-9-4",
+                    "record_overall": "14-10-4",
                     "record_split": "7-5-2",
-                    "record_l10": "8-1-1",
+                    "record_l10": "7-2-1",
                     "ml": "-579",
                     "proj": "5.8"
                 },
@@ -7674,9 +7674,9 @@
             {
                 "away": {
                     "name": "MTL",
-                    "record_overall": "14-8-4",
-                    "record_split": "9-3-1",
-                    "record_l10": "4-5-1",
+                    "record_overall": "14-9-4",
+                    "record_split": "9-4-1",
+                    "record_l10": "3-6-1",
                     "ml": "-310",
                     "proj": "4.3"
                 },
@@ -8003,6 +8003,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@BOS",
                             "result": "W",
@@ -8055,12 +8061,6 @@
                             "opp": "vs NJD",
                             "result": "L",
                             "score": "0-4"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "2-4"
                         }
                     ],
                     "home": [
@@ -8276,8 +8276,8 @@
             },
             "home": {
                 "name": "NJD",
-                "record_overall": "18-8-0",
-                "record_split": "11-3-0",
+                "record_overall": "19-8-0",
+                "record_split": "12-3-0",
                 "record_l10": "7-3-0",
                 "ml": "-286",
                 "proj": "4.9"
@@ -8359,6 +8359,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@NYR",
+                            "result": "L",
+                            "score": "0-1"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@NJD",
                             "result": "L",
@@ -8411,15 +8417,15 @@
                             "opp": "vs NYR",
                             "result": "L",
                             "score": "1-3"
-                        },
-                        {
-                            "date": "11/08/26",
-                            "opp": "vs PHI",
-                            "result": "W",
-                            "score": "4-3"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "11/28/26",
+                            "opp": "vs WPG",
+                            "result": "W",
+                            "score": "2-1"
+                        },
                         {
                             "date": "11/27/26",
                             "opp": "vs CGY",
@@ -8473,12 +8479,6 @@
                             "opp": "@TOR",
                             "result": "W",
                             "score": "4-0"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "@NYI",
-                            "result": "W",
-                            "score": "5-4"
                         }
                     ],
                     "h2h": [
@@ -8608,7 +8608,7 @@
             },
             "home": {
                 "name": "NSH",
-                "record_overall": "13-6-6",
+                "record_overall": "14-6-6",
                 "record_split": "7-3-3",
                 "record_l10": "7-2-1",
                 "ml": "-107",
@@ -8753,6 +8753,12 @@
                     ],
                     "home": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "vs UTA",
                             "result": "L",
@@ -8805,12 +8811,6 @@
                             "opp": "vs STL",
                             "result": "W",
                             "score": "3-1"
-                        },
-                        {
-                            "date": "11/05/26",
-                            "opp": "@COL",
-                            "result": "W",
-                            "score": "3-2"
                         }
                     ],
                     "h2h": [
@@ -8946,8 +8946,8 @@
             },
             "home": {
                 "name": "STL",
-                "record_overall": "14-9-3",
-                "record_split": "9-3-1",
+                "record_overall": "14-10-3",
+                "record_split": "9-4-1",
                 "record_l10": "7-2-1",
                 "ml": "+115",
                 "proj": "2.8"
@@ -9091,6 +9091,12 @@
                     ],
                     "home": [
                         {
+                            "date": "11/28/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "vs DAL",
                             "result": "W",
@@ -9143,12 +9149,6 @@
                             "opp": "vs DET",
                             "result": "W",
                             "score": "3-2"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "@NSH",
-                            "result": "L",
-                            "score": "1-3"
                         }
                     ],
                     "h2h": [
@@ -9294,15 +9294,15 @@
         {
             "away": {
                 "name": "OTT",
-                "record_overall": "17-7-3",
-                "record_split": "8-5-1",
-                "record_l10": "7-1-2",
+                "record_overall": "17-8-3",
+                "record_split": "8-6-1",
+                "record_l10": "6-2-2",
                 "ml": "+120",
                 "proj": "2.8"
             },
             "home": {
                 "name": "TBL",
-                "record_overall": "15-8-2",
+                "record_overall": "16-8-2",
                 "record_split": "10-4-0",
                 "record_l10": "5-5-0",
                 "ml": "-141",
@@ -9361,9 +9361,9 @@
                 "home": {
                     "name": "Andrei Vasilevskiy",
                     "status": "Expected",
-                    "sv_pct": 0.897,
-                    "gp": 18,
-                    "gaa": 2.56,
+                    "sv_pct": 0.899,
+                    "gp": 19,
+                    "gaa": 2.48,
                     "prev_sv_pct": 0.912,
                     "rating": "good"
                 },
@@ -9384,6 +9384,12 @@
                 },
                 "recent_logs": {
                     "away": [
+                        {
+                            "date": "11/28/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "2-3"
+                        },
                         {
                             "date": "11/27/26",
                             "opp": "@TBL",
@@ -9437,15 +9443,15 @@
                             "opp": "vs WSH",
                             "result": "L",
                             "score": "2-3"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs UTA",
-                            "result": "W",
-                            "score": "4-2"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "11/28/26",
+                            "opp": "@FLA",
+                            "result": "W",
+                            "score": "2-1"
+                        },
                         {
                             "date": "11/27/26",
                             "opp": "vs OTT",
@@ -9499,12 +9505,6 @@
                             "opp": "@WPG",
                             "result": "L",
                             "score": "3-4"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "@MIN",
-                            "result": "W",
-                            "score": "4-3"
                         }
                     ],
                     "h2h": []
@@ -9762,7 +9762,7 @@
         {
             "away": {
                 "name": "FLA",
-                "record_overall": "15-8-3",
+                "record_overall": "15-9-3",
                 "record_split": "8-5-3",
                 "record_l10": "6-3-1",
                 "ml": "-114",
@@ -9770,9 +9770,9 @@
             },
             "home": {
                 "name": "WSH",
-                "record_overall": "11-12-0",
+                "record_overall": "12-12-0",
                 "record_split": "8-7-0",
-                "record_l10": "3-7-0",
+                "record_l10": "4-6-0",
                 "ml": "-105",
                 "proj": "4.0"
             },
@@ -9935,7 +9935,7 @@
         {
             "away": {
                 "name": "DET",
-                "record_overall": "10-12-3",
+                "record_overall": "10-13-3",
                 "record_split": "5-5-2",
                 "record_l10": "3-7-0",
                 "ml": "+107",
@@ -10454,7 +10454,7 @@
         {
             "away": {
                 "name": "VGK",
-                "record_overall": "15-7-5",
+                "record_overall": "16-7-5",
                 "record_split": "8-3-2",
                 "record_l10": "5-2-3",
                 "ml": "-220",
@@ -10800,9 +10800,9 @@
         {
             "away": {
                 "name": "WPG",
-                "record_overall": "14-9-4",
-                "record_split": "7-4-2",
-                "record_l10": "8-1-1",
+                "record_overall": "14-10-4",
+                "record_split": "7-5-2",
+                "record_l10": "7-2-1",
                 "ml": "+107",
                 "proj": "3.1"
             },
@@ -11321,16 +11321,16 @@
         {
             "away": {
                 "name": "MTL",
-                "record_overall": "14-8-4",
-                "record_split": "9-3-1",
-                "record_l10": "4-5-1",
+                "record_overall": "14-9-4",
+                "record_split": "9-4-1",
+                "record_l10": "3-6-1",
                 "ml": "-108",
                 "proj": "3.2"
             },
             "home": {
                 "name": "VGK",
-                "record_overall": "15-7-5",
-                "record_split": "7-4-3",
+                "record_overall": "16-7-5",
+                "record_split": "8-4-3",
                 "record_l10": "5-2-3",
                 "ml": "-112",
                 "proj": "2.8"
@@ -11494,16 +11494,16 @@
         {
             "away": {
                 "name": "TBL",
-                "record_overall": "15-8-2",
-                "record_split": "5-4-2",
+                "record_overall": "16-8-2",
+                "record_split": "6-4-2",
                 "record_l10": "5-5-0",
                 "ml": "-108",
                 "proj": "3.4"
             },
             "home": {
                 "name": "FLA",
-                "record_overall": "15-8-3",
-                "record_split": "7-3-0",
+                "record_overall": "15-9-3",
+                "record_split": "7-4-0",
                 "record_l10": "6-3-1",
                 "ml": "-112",
                 "proj": "3.0"
@@ -11552,9 +11552,9 @@
                 "away": {
                     "name": "Andrei Vasilevskiy",
                     "status": "Expected",
-                    "sv_pct": 0.897,
-                    "gp": 18,
-                    "gaa": 2.56,
+                    "sv_pct": 0.899,
+                    "gp": 19,
+                    "gaa": 2.48,
                     "prev_sv_pct": 0.912,
                     "rating": "good"
                 },
@@ -11584,6 +11584,12 @@
                 },
                 "recent_logs": {
                     "away": [
+                        {
+                            "date": "11/28/26",
+                            "opp": "@FLA",
+                            "result": "W",
+                            "score": "2-1"
+                        },
                         {
                             "date": "11/27/26",
                             "opp": "vs OTT",
@@ -11637,12 +11643,6 @@
                             "opp": "@WPG",
                             "result": "L",
                             "score": "3-4"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "@MIN",
-                            "result": "W",
-                            "score": "4-3"
                         }
                     ],
                     "home": [],
@@ -11728,16 +11728,16 @@
         {
             "away": {
                 "name": "NSH",
-                "record_overall": "13-6-6",
-                "record_split": "6-3-3",
+                "record_overall": "14-6-6",
+                "record_split": "7-3-3",
                 "record_l10": "7-2-1",
                 "ml": "-108",
                 "proj": "3.0"
             },
             "home": {
                 "name": "DET",
-                "record_overall": "10-12-3",
-                "record_split": "5-7-1",
+                "record_overall": "10-13-3",
+                "record_split": "5-8-1",
                 "record_l10": "3-7-0",
                 "ml": "-112",
                 "proj": "2.6"
@@ -11819,6 +11819,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "vs UTA",
                             "result": "L",
@@ -11871,12 +11877,6 @@
                             "opp": "vs STL",
                             "result": "W",
                             "score": "3-1"
-                        },
-                        {
-                            "date": "11/05/26",
-                            "opp": "@COL",
-                            "result": "W",
-                            "score": "3-2"
                         }
                     ],
                     "home": [],
@@ -11962,16 +11962,16 @@
         {
             "away": {
                 "name": "WPG",
-                "record_overall": "14-9-4",
-                "record_split": "7-4-2",
-                "record_l10": "8-1-1",
+                "record_overall": "14-10-4",
+                "record_split": "7-5-2",
+                "record_l10": "7-2-1",
                 "ml": "+154",
                 "proj": "2.8"
             },
             "home": {
                 "name": "NJD",
-                "record_overall": "18-8-0",
-                "record_split": "11-3-0",
+                "record_overall": "19-8-0",
+                "record_split": "12-3-0",
                 "record_l10": "7-3-0",
                 "ml": "-185",
                 "proj": "4.3"
@@ -12054,6 +12054,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "11/28/26",
+                            "opp": "vs WPG",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "vs CGY",
                             "result": "W",
@@ -12106,12 +12112,6 @@
                             "opp": "@TOR",
                             "result": "W",
                             "score": "4-0"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "@NYI",
-                            "result": "W",
-                            "score": "5-4"
                         }
                     ],
                     "h2h": []
@@ -12287,6 +12287,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@NYR",
+                            "result": "L",
+                            "score": "0-1"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@NJD",
                             "result": "L",
@@ -12339,12 +12345,6 @@
                             "opp": "vs NYR",
                             "result": "L",
                             "score": "1-3"
-                        },
-                        {
-                            "date": "11/08/26",
-                            "opp": "vs PHI",
-                            "result": "W",
-                            "score": "4-3"
                         }
                     ],
                     "home": [],
@@ -12521,6 +12521,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@BOS",
                             "result": "W",
@@ -12573,12 +12579,6 @@
                             "opp": "vs NJD",
                             "result": "L",
                             "score": "0-4"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "2-4"
                         }
                     ],
                     "home": [],
@@ -12664,16 +12664,16 @@
         {
             "away": {
                 "name": "OTT",
-                "record_overall": "17-7-3",
-                "record_split": "8-5-1",
-                "record_l10": "7-1-2",
+                "record_overall": "17-8-3",
+                "record_split": "8-6-1",
+                "record_l10": "6-2-2",
                 "ml": "+215",
                 "proj": "1.9"
             },
             "home": {
                 "name": "CAR",
-                "record_overall": "19-3-3",
-                "record_split": "8-1-2",
+                "record_overall": "20-3-3",
+                "record_split": "9-1-2",
                 "record_l10": "8-1-1",
                 "ml": "-265",
                 "proj": "4.5"
@@ -12755,6 +12755,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@TBL",
                             "result": "W",
@@ -12807,12 +12813,6 @@
                             "opp": "vs WSH",
                             "result": "L",
                             "score": "2-3"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs UTA",
-                            "result": "W",
-                            "score": "4-2"
                         }
                     ],
                     "home": [],
@@ -12898,16 +12898,16 @@
         {
             "away": {
                 "name": "WSH",
-                "record_overall": "11-12-0",
-                "record_split": "3-5-0",
-                "record_l10": "3-7-0",
+                "record_overall": "12-12-0",
+                "record_split": "4-5-0",
+                "record_l10": "4-6-0",
                 "ml": "-130",
                 "proj": "4.2"
             },
             "home": {
                 "name": "STL",
-                "record_overall": "14-9-3",
-                "record_split": "9-3-1",
+                "record_overall": "14-10-3",
+                "record_split": "9-4-1",
                 "record_l10": "7-2-1",
                 "ml": "+110",
                 "proj": "3.6"
@@ -12990,6 +12990,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "11/28/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "vs DAL",
                             "result": "W",
@@ -13042,12 +13048,6 @@
                             "opp": "vs DET",
                             "result": "W",
                             "score": "3-2"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "@NSH",
-                            "result": "L",
-                            "score": "1-3"
                         }
                     ],
                     "h2h": []
@@ -13949,21 +13949,21 @@
                 "record_overall": "17-7-4",
                 "record_split": "10-2-2",
                 "record_l10": "5-4-1",
-                "ml": "-170",
-                "proj": "3.6"
+                "ml": "-155",
+                "proj": "3.5"
             },
             "home": {
                 "name": "SEA",
                 "record_overall": "12-10-1",
                 "record_split": "7-5-0",
                 "record_l10": "4-6-0",
-                "ml": "+142",
-                "proj": "2.3"
+                "ml": "+130",
+                "proj": "2.4"
             },
             "ou_total": "O/U 6.0",
-            "prob": "61.2%",
-            "home_win_prob": 38.8,
-            "away_win_prob": 61.2,
+            "prob": "59.2%",
+            "home_win_prob": 40.8,
+            "away_win_prob": 59.2,
             "predicted_winner": "EDM",
             "time": "10:00 PM EST",
             "tier": "NONE",
@@ -14021,18 +14021,18 @@
                 },
                 "league_sv_pct": 0.891
             },
-            "edge": "+8.8%",
-            "ai_score": 5.5,
+            "edge": "+6.8%",
+            "ai_score": 5.0,
             "details": {
                 "period_60": {
-                    "p1_winner": "EDM (52%)",
+                    "p1_winner": "EDM (50%)",
                     "p1_over_1_5": "56%",
-                    "min_60_tie": "16%"
+                    "min_60_tie": "17%"
                 },
                 "period_scores": {
                     "p1": "EDM 1.1 - SEA 0.7",
-                    "p2": "EDM 1.3 - SEA 0.8",
-                    "p3": "EDM 1.2 - SEA 0.8"
+                    "p2": "EDM 1.2 - SEA 0.8",
+                    "p3": "EDM 1.2 - SEA 0.9"
                 },
                 "recent_logs": {
                     "away": [],
@@ -14046,12 +14046,12 @@
                 },
                 "notes": [
                     "Goalie Edge: EDM starting Devon Levi (Expected) vs SEA starting Philipp Grubauer (Expected).",
-                    "Engine calculates EDM win probability at 61.2% based on V5 goalie adjustments.",
+                    "Engine calculates EDM win probability at 59.2% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 14 points."
                 ],
                 "best_angle": {
                     "play": "EDM MONEYLINE",
-                    "edge": "+8.8%"
+                    "edge": "+6.8%"
                 },
                 "gift_stats": {
                     "away": {
@@ -14114,7 +14114,7 @@
                     "rating": -0.39
                 }
             },
-            "game_score": 60
+            "game_score": 62
         }
     ],
     "tomorrow": [
@@ -14297,21 +14297,21 @@
                 "record_overall": "6-21-1",
                 "record_split": "4-11-1",
                 "record_l10": "3-7-0",
-                "ml": "+230",
-                "proj": "1.8"
+                "ml": "+240",
+                "proj": "1.7"
             },
             "home": {
                 "name": "BOS",
                 "record_overall": "15-9-1",
                 "record_split": "9-6-0",
                 "record_l10": "5-5-0",
-                "ml": "-285",
-                "proj": "4.6"
+                "ml": "-298",
+                "proj": "4.7"
             },
             "ou_total": "O/U 6.5",
-            "prob": "72.0%",
-            "home_win_prob": 72.0,
-            "away_win_prob": 28.0,
+            "prob": "72.8%",
+            "home_win_prob": 72.8,
+            "away_win_prob": 27.2,
             "predicted_winner": "BOS",
             "time": "5:00 PM EST",
             "tier": "BIG",
@@ -14369,18 +14369,18 @@
                 },
                 "league_sv_pct": 0.891
             },
-            "edge": "+19.6%",
-            "ai_score": 7.9,
+            "edge": "+20.4%",
+            "ai_score": 8.1,
             "details": {
                 "period_60": {
-                    "p1_winner": "BOS (61%)",
+                    "p1_winner": "BOS (62%)",
                     "p1_over_1_5": "57%",
                     "min_60_tie": "11%"
                 },
                 "period_scores": {
                     "p1": "VAN 0.5 - BOS 1.4",
                     "p2": "VAN 0.6 - BOS 1.6",
-                    "p3": "VAN 0.7 - BOS 1.6"
+                    "p3": "VAN 0.6 - BOS 1.7"
                 },
                 "recent_logs": {
                     "away": [],
@@ -14455,12 +14455,12 @@
                 },
                 "notes": [
                     "Goalie Edge: VAN starting Leevi Meril\u00e4inen (Expected) vs BOS starting Jeremy Swayman (Expected).",
-                    "Engine calculates BOS win probability at 72.0% based on V5 goalie adjustments.",
+                    "Engine calculates BOS win probability at 72.8% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 276 points."
                 ],
                 "best_angle": {
                     "play": "BOS MONEYLINE",
-                    "edge": "+19.6%"
+                    "edge": "+20.4%"
                 },
                 "gift_stats": {
                     "away": {
@@ -14523,22 +14523,22 @@
                     "rating": 0.38
                 }
             },
-            "game_score": 47
+            "game_score": 46
         }
     ],
     "day_after_tomorrow": [
         {
             "away": {
                 "name": "OTT",
-                "record_overall": "17-7-3",
-                "record_split": "8-5-1",
-                "record_l10": "7-1-2",
+                "record_overall": "17-8-3",
+                "record_split": "8-6-1",
+                "record_l10": "6-2-2",
                 "ml": "-144",
                 "proj": "3.6"
             },
             "home": {
                 "name": "NSH",
-                "record_overall": "13-6-6",
+                "record_overall": "14-6-6",
                 "record_split": "7-3-3",
                 "record_l10": "7-2-1",
                 "ml": "+144",
@@ -14621,6 +14621,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@TBL",
                             "result": "W",
@@ -14673,15 +14679,15 @@
                             "opp": "vs WSH",
                             "result": "L",
                             "score": "2-3"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs UTA",
-                            "result": "W",
-                            "score": "4-2"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "11/28/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "3-2"
+                        },
                         {
                             "date": "11/27/26",
                             "opp": "vs UTA",
@@ -14735,12 +14741,6 @@
                             "opp": "vs STL",
                             "result": "W",
                             "score": "3-1"
-                        },
-                        {
-                            "date": "11/05/26",
-                            "opp": "@COL",
-                            "result": "W",
-                            "score": "3-2"
                         }
                     ],
                     "h2h": []
@@ -14825,7 +14825,7 @@
         {
             "away": {
                 "name": "CAR",
-                "record_overall": "19-3-3",
+                "record_overall": "20-3-3",
                 "record_split": "11-2-1",
                 "record_l10": "8-1-1",
                 "ml": "+151",
@@ -15263,6 +15263,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@BOS",
                             "result": "W",
@@ -15315,12 +15321,6 @@
                             "opp": "vs NJD",
                             "result": "L",
                             "score": "0-4"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "2-4"
                         }
                     ],
                     "h2h": []
@@ -15413,9 +15413,9 @@
             },
             "home": {
                 "name": "WPG",
-                "record_overall": "14-9-4",
+                "record_overall": "14-10-4",
                 "record_split": "7-5-2",
-                "record_l10": "8-1-1",
+                "record_l10": "7-2-1",
                 "ml": "-579",
                 "proj": "5.8"
             },
@@ -15578,9 +15578,9 @@
         {
             "away": {
                 "name": "MTL",
-                "record_overall": "14-8-4",
-                "record_split": "9-3-1",
-                "record_l10": "4-5-1",
+                "record_overall": "14-9-4",
+                "record_split": "9-4-1",
+                "record_l10": "3-6-1",
                 "ml": "-310",
                 "proj": "4.3"
             },
@@ -15815,16 +15815,16 @@
         {
             "away": {
                 "name": "OTT",
-                "record_overall": "17-7-3",
-                "record_split": "8-5-1",
-                "record_l10": "7-1-2",
+                "record_overall": "17-8-3",
+                "record_split": "8-6-1",
+                "record_l10": "6-2-2",
                 "ml": "+215",
                 "proj": "1.9"
             },
             "home": {
                 "name": "CAR",
-                "record_overall": "19-3-3",
-                "record_split": "8-1-2",
+                "record_overall": "20-3-3",
+                "record_split": "9-1-2",
                 "record_l10": "8-1-1",
                 "ml": "-265",
                 "proj": "4.5"
@@ -15906,6 +15906,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "11/28/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
                             "date": "11/27/26",
                             "opp": "@TBL",
                             "result": "W",
@@ -15958,12 +15964,6 @@
                             "opp": "vs WSH",
                             "result": "L",
                             "score": "2-3"
-                        },
-                        {
-                            "date": "11/07/26",
-                            "opp": "vs UTA",
-                            "result": "W",
-                            "score": "4-2"
                         }
                     ],
                     "home": [],
@@ -16225,14 +16225,14 @@
             "rank": 1,
             "team": "CAR",
             "power": 1.41,
-            "overall": "19-3-3",
+            "overall": "20-3-3",
             "l10": "8-1-1",
-            "points": 41,
-            "gp": 25,
-            "gd": 47,
+            "points": 43,
+            "gp": 26,
+            "gd": 48,
             "division": "M",
             "conference": "E",
-            "streak": "W3"
+            "streak": "W4"
         },
         {
             "rank": 2,
@@ -16264,40 +16264,40 @@
             "rank": 4,
             "team": "TBL",
             "power": 0.49,
-            "overall": "15-8-2",
+            "overall": "16-8-2",
             "l10": "5-5-0",
-            "points": 32,
-            "gp": 25,
-            "gd": 10,
-            "division": "A",
-            "conference": "E",
-            "streak": "L3"
-        },
-        {
-            "rank": 5,
-            "team": "OTT",
-            "power": 0.41,
-            "overall": "17-7-3",
-            "l10": "7-1-2",
-            "points": 37,
-            "gp": 27,
-            "gd": 12,
+            "points": 34,
+            "gp": 26,
+            "gd": 11,
             "division": "A",
             "conference": "E",
             "streak": "W1"
         },
         {
+            "rank": 5,
+            "team": "OTT",
+            "power": 0.41,
+            "overall": "17-8-3",
+            "l10": "6-2-2",
+            "points": 37,
+            "gp": 28,
+            "gd": 11,
+            "division": "A",
+            "conference": "E",
+            "streak": "L1"
+        },
+        {
             "rank": 6,
             "team": "NJD",
             "power": 0.4,
-            "overall": "18-8-0",
+            "overall": "19-8-0",
             "l10": "7-3-0",
-            "points": 36,
-            "gp": 26,
-            "gd": 19,
+            "points": 38,
+            "gp": 27,
+            "gd": 20,
             "division": "M",
             "conference": "E",
-            "streak": "W3"
+            "streak": "W4"
         },
         {
             "rank": 7,
@@ -16342,79 +16342,79 @@
             "rank": 10,
             "team": "VGK",
             "power": 0.18,
-            "overall": "15-7-5",
+            "overall": "16-7-5",
             "l10": "5-2-3",
-            "points": 35,
-            "gp": 27,
-            "gd": 9,
+            "points": 37,
+            "gp": 28,
+            "gd": 13,
             "division": "P",
             "conference": "W",
-            "streak": "L1"
+            "streak": "W1"
         },
         {
             "rank": 11,
             "team": "MTL",
             "power": 0.18,
-            "overall": "14-8-4",
-            "l10": "4-5-1",
+            "overall": "14-9-4",
+            "l10": "3-6-1",
             "points": 32,
-            "gp": 26,
-            "gd": -1,
+            "gp": 27,
+            "gd": -5,
             "division": "A",
             "conference": "E",
-            "streak": "L3"
+            "streak": "L4"
         },
         {
             "rank": 12,
             "team": "STL",
             "power": 0.17,
-            "overall": "14-9-3",
+            "overall": "14-10-3",
             "l10": "7-2-1",
             "points": 31,
-            "gp": 26,
-            "gd": 6,
+            "gp": 27,
+            "gd": 3,
             "division": "C",
             "conference": "W",
-            "streak": "W1"
+            "streak": "L1"
         },
         {
             "rank": 13,
             "team": "NSH",
             "power": 0.14,
-            "overall": "13-6-6",
+            "overall": "14-6-6",
             "l10": "7-2-1",
-            "points": 32,
-            "gp": 25,
-            "gd": 3,
+            "points": 34,
+            "gp": 26,
+            "gd": 4,
             "division": "C",
             "conference": "W",
-            "streak": "OT1"
+            "streak": "W1"
         },
         {
             "rank": 14,
             "team": "FLA",
             "power": 0.1,
-            "overall": "15-8-3",
+            "overall": "15-9-3",
             "l10": "6-3-1",
             "points": 33,
-            "gp": 26,
-            "gd": 8,
+            "gp": 27,
+            "gd": 7,
             "division": "A",
             "conference": "E",
-            "streak": "W3"
+            "streak": "L1"
         },
         {
             "rank": 15,
             "team": "WPG",
             "power": 0.07,
-            "overall": "14-9-4",
-            "l10": "8-1-1",
+            "overall": "14-10-4",
+            "l10": "7-2-1",
             "points": 32,
-            "gp": 27,
-            "gd": -1,
+            "gp": 28,
+            "gd": -2,
             "division": "C",
             "conference": "W",
-            "streak": "W3"
+            "streak": "L1"
         },
         {
             "rank": 16,
@@ -16459,14 +16459,14 @@
             "rank": 19,
             "team": "WSH",
             "power": -0.07,
-            "overall": "11-12-0",
-            "l10": "3-7-0",
-            "points": 22,
-            "gp": 23,
-            "gd": -8,
+            "overall": "12-12-0",
+            "l10": "4-6-0",
+            "points": 24,
+            "gp": 24,
+            "gd": -5,
             "division": "M",
             "conference": "E",
-            "streak": "L1"
+            "streak": "W1"
         },
         {
             "rank": 20,
@@ -16498,14 +16498,14 @@
             "rank": 22,
             "team": "DET",
             "power": -0.21,
-            "overall": "10-12-3",
+            "overall": "10-13-3",
             "l10": "3-7-0",
             "points": 23,
-            "gp": 25,
-            "gd": -5,
+            "gp": 26,
+            "gd": -6,
             "division": "A",
             "conference": "E",
-            "streak": "W2"
+            "streak": "L1"
         },
         {
             "rank": 23,
