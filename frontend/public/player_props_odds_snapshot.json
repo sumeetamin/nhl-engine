@@ -1,1940 +1,1814 @@
 {
-  "snapshot_at": "2026-12-10T06:45:39.363016+00:00",
+  "snapshot_at": "2026-12-11T08:27:21.334829+00:00",
   "events": [
     {
-      "id": "fdc77c491b14b9cce2d565849c6b7bf9",
+      "id": "4563ee054876f9ae7b70e88f7c86041f",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Montr\u00e9al Canadiens",
-      "away_team": "Anaheim Ducks",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:45:28Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Cutter Gauthier",
-                  "price": 125,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Cutter Gauthier",
-                  "price": -165,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Beckett Sennecke",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Beckett Sennecke",
-                  "price": -280,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Leo Carlsson",
-                  "price": 230,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Leo Carlsson",
-                  "price": -320,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mikael Granlund",
-                  "price": 290,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mikael Granlund",
-                  "price": -440,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:45:28Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Beckett Sennecke",
-                  "price": 110,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Beckett Sennecke",
-                  "price": -144,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Leo Carlsson",
-                  "price": -188,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Leo Carlsson",
-                  "price": 142,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Cutter Gauthier",
-                  "price": -114,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Cutter Gauthier",
-                  "price": -114,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mikael Granlund",
-                  "price": -160,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mikael Granlund",
-                  "price": 122,
-                  "point": 1.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "fdc77c491b14b9cce2d565849c6b7bf9",
-      "game_id": "2026020500"
-    },
-    {
-      "id": "ef46f626f7ee0898f088da67257069b8",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Tampa Bay Lightning",
-      "away_team": "Boston Bruins",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:57Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Jake Guentzel",
-                  "price": 105,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jake Guentzel",
-                  "price": -140,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Brayden Point",
-                  "price": 140,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Brayden Point",
-                  "price": -190,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:57Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "John Carlson",
-                  "price": -182,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "John Carlson",
-                  "price": 138,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Brayden Point",
-                  "price": 128,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Brayden Point",
-                  "price": -168,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jake Guentzel",
-                  "price": -113,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jake Guentzel",
-                  "price": -115,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "ef46f626f7ee0898f088da67257069b8",
-      "game_id": "2026020502"
-    },
-    {
-      "id": "027ce7222f959cf0edd896132754de3b",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Buffalo Sabres",
-      "away_team": "Edmonton Oilers",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:56Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Connor McDavid",
-                  "price": 115,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Connor McDavid",
-                  "price": -160,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Tage Thompson",
-                  "price": 145,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tage Thompson",
-                  "price": -195,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Leon Draisaitl",
-                  "price": 100,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Leon Draisaitl",
-                  "price": -130,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Vasily Podkolzin",
-                  "price": 210,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Vasily Podkolzin",
-                  "price": -300,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jack Quinn",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jack Quinn",
-                  "price": -280,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:56Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Tage Thompson",
-                  "price": 126,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tage Thompson",
-                  "price": -165,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Rasmus Dahlin",
-                  "price": 106,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Rasmus Dahlin",
-                  "price": -138,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Vasily Podkolzin",
-                  "price": -165,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Vasily Podkolzin",
-                  "price": 126,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Evan Bouchard",
-                  "price": 108,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Evan Bouchard",
-                  "price": -140,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Connor McDavid",
-                  "price": -178,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Connor McDavid",
-                  "price": 136,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Leon Draisaitl",
-                  "price": 130,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Leon Draisaitl",
-                  "price": -170,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Ryan Nugent-Hopkins",
-                  "price": -156,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Ryan Nugent-Hopkins",
-                  "price": 120,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jack Quinn",
-                  "price": -114,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jack Quinn",
-                  "price": -114,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "027ce7222f959cf0edd896132754de3b",
-      "game_id": "2026020499"
-    },
-    {
-      "id": "f5f6ac810876c8f95af2db0717fdce20",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "New York Islanders",
+      "commence_time": "2026-12-12T00:00:00Z",
+      "home_team": "Philadelphia Flyers",
       "away_team": "Calgary Flames",
       "bookmakers": [
         {
-          "key": "fanduel",
-          "title": "FanDuel",
+          "key": "draftkings",
+          "title": "DraftKings",
           "markets": [
             {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:58Z",
+              "key": "player_assists",
+              "last_update": "2026-12-11T08:26:52Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "description": "Matt Coronato",
-                  "price": 230,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matt Coronato",
-                  "price": -320,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Simon Holmstrom",
-                  "price": 300,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Simon Holmstrom",
-                  "price": -450,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Bo Horvat",
+                  "description": "Trevor Zegras",
                   "price": 135,
                   "point": 0.5
                 },
                 {
                   "name": "Under",
-                  "description": "Bo Horvat",
-                  "price": -180,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mathew Barzal",
-                  "price": 230,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mathew Barzal",
-                  "price": -320,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Joel Farabee",
-                  "price": 210,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Joel Farabee",
-                  "price": -300,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matthew Schaefer",
-                  "price": 260,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matthew Schaefer",
-                  "price": -400,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Yegor Sharangovich",
-                  "price": 340,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Yegor Sharangovich",
-                  "price": -550,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:58Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Joel Farabee",
-                  "price": 122,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Joel Farabee",
-                  "price": -156,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mikael Backlund",
-                  "price": 130,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mikael Backlund",
-                  "price": -170,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Bo Horvat",
-                  "price": -156,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Bo Horvat",
-                  "price": 120,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matt Coronato",
-                  "price": 100,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matt Coronato",
-                  "price": -130,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mathew Barzal",
-                  "price": 142,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mathew Barzal",
-                  "price": -188,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matthew Schaefer",
-                  "price": -152,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matthew Schaefer",
-                  "price": 116,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "f5f6ac810876c8f95af2db0717fdce20",
-      "game_id": "2026020504"
-    },
-    {
-      "id": "6dacdae4979ae754c7a39c8bde25ff46",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Winnipeg Jets",
-      "away_team": "Chicago Blackhawks",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:45:28Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Cole Perfetti",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Cole Perfetti",
-                  "price": -280,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Anton Frondell",
-                  "price": 300,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Anton Frondell",
-                  "price": -470,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Gabriel Vilardi",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Gabriel Vilardi",
-                  "price": -280,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mark Scheifele",
-                  "price": 130,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mark Scheifele",
-                  "price": -180,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Kyle Connor",
-                  "price": -120,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Kyle Connor",
-                  "price": -110,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Frank Nazar",
-                  "price": 220,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Frank Nazar",
-                  "price": -310,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Roman Kantserov",
-                  "price": 155,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Roman Kantserov",
-                  "price": -210,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Tyler Bertuzzi",
-                  "price": 220,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tyler Bertuzzi",
-                  "price": -310,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:45:28Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Tyler Bertuzzi",
-                  "price": 146,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tyler Bertuzzi",
-                  "price": -192,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Gabriel Vilardi",
-                  "price": -176,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Gabriel Vilardi",
-                  "price": 134,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Roman Kantserov",
-                  "price": -164,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Roman Kantserov",
-                  "price": 125,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Josh Morrissey",
-                  "price": -192,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Josh Morrissey",
-                  "price": 146,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Anton Frondell",
-                  "price": 144,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Anton Frondell",
-                  "price": -190,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Kyle Connor",
-                  "price": -165,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Kyle Connor",
-                  "price": 126,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mark Scheifele",
-                  "price": 114,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mark Scheifele",
-                  "price": -148,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Frank Nazar",
-                  "price": 154,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Frank Nazar",
-                  "price": -205,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Sam Rinzel",
-                  "price": -168,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Sam Rinzel",
-                  "price": 126,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Cole Perfetti",
-                  "price": 100,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Cole Perfetti",
-                  "price": -130,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "6dacdae4979ae754c7a39c8bde25ff46",
-      "game_id": "2026020506"
-    },
-    {
-      "id": "1b64dc41da9a0ffa7652f67a674cf87d",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Columbus Blue Jackets",
-      "away_team": "Minnesota Wild",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:54Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Kirill Kaprizov",
-                  "price": 125,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Kirill Kaprizov",
-                  "price": -165,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Kent Johnson",
-                  "price": 250,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Kent Johnson",
-                  "price": -360,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Joel Eriksson Ek",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Joel Eriksson Ek",
-                  "price": -270,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matt Boldy",
-                  "price": 140,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matt Boldy",
-                  "price": -190,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Adam Fantilli",
-                  "price": 290,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Adam Fantilli",
-                  "price": -440,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matthew Knies",
-                  "price": 250,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matthew Knies",
-                  "price": -360,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:54Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Quinn Hughes",
-                  "price": 122,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Quinn Hughes",
-                  "price": -160,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Adam Fantilli",
-                  "price": 140,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Adam Fantilli",
-                  "price": -184,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Blake Coleman",
-                  "price": -176,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Blake Coleman",
-                  "price": 134,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Kirill Kaprizov",
-                  "price": -170,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Kirill Kaprizov",
-                  "price": 130,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Zach Werenski",
-                  "price": 122,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Zach Werenski",
-                  "price": -160,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matt Boldy",
-                  "price": 104,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matt Boldy",
-                  "price": -135,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Charlie Coyle",
-                  "price": -188,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Charlie Coyle",
-                  "price": 142,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Kent Johnson",
-                  "price": -196,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Kent Johnson",
-                  "price": 148,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matthew Knies",
-                  "price": -160,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matthew Knies",
-                  "price": 122,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Joel Eriksson Ek",
-                  "price": -128,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Joel Eriksson Ek",
-                  "price": -102,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "1b64dc41da9a0ffa7652f67a674cf87d",
-      "game_id": "2026020505"
-    },
-    {
-      "id": "b62920451369fd2629189d8714720a53",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Florida Panthers",
-      "away_team": "Pittsburgh Penguins",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:59Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Bryan Rust",
-                  "price": 230,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Bryan Rust",
-                  "price": -320,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Brady Tkachuk",
-                  "price": 135,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Brady Tkachuk",
-                  "price": -180,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Evgeni Malkin",
-                  "price": 235,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Evgeni Malkin",
-                  "price": -340,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matthew Tkachuk",
-                  "price": 190,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matthew Tkachuk",
-                  "price": -260,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Rickard Rakell",
-                  "price": 220,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Rickard Rakell",
-                  "price": -310,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Sidney Crosby",
-                  "price": 250,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Sidney Crosby",
-                  "price": -360,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Sam Reinhart",
-                  "price": 160,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Sam Reinhart",
-                  "price": -220,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:59Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Brady Tkachuk",
-                  "price": 104,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Brady Tkachuk",
-                  "price": -135,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Sam Reinhart",
-                  "price": -102,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Sam Reinhart",
-                  "price": -128,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Erik Karlsson",
-                  "price": 136,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Erik Karlsson",
-                  "price": -178,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Sam Bennett",
-                  "price": 128,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Sam Bennett",
-                  "price": -168,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Bryan Rust",
-                  "price": -196,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Bryan Rust",
-                  "price": 148,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Sidney Crosby",
-                  "price": -188,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Sidney Crosby",
-                  "price": 142,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Seth Jones",
-                  "price": -156,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Seth Jones",
-                  "price": 120,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Matthew Tkachuk",
-                  "price": -114,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matthew Tkachuk",
-                  "price": -114,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Evgeni Malkin",
-                  "price": -160,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Evgeni Malkin",
-                  "price": 122,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Rickard Rakell",
-                  "price": 116,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Rickard Rakell",
-                  "price": -152,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "b62920451369fd2629189d8714720a53",
-      "game_id": "2026020503"
-    },
-    {
-      "id": "75b087a69cf460a1ba455cafe487b7d9",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T00:00:00Z",
-      "home_team": "Ottawa Senators",
-      "away_team": "Vegas Golden Knights",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:54Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Tomas Hertl",
-                  "price": 275,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tomas Hertl",
-                  "price": -420,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Drake Batherson",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Drake Batherson",
-                  "price": -270,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Tim St\u00fctzle",
-                  "price": 200,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tim St\u00fctzle",
-                  "price": -270,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Shane Pinto",
-                  "price": 260,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Shane Pinto",
-                  "price": -400,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mark Stone",
-                  "price": 230,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mark Stone",
-                  "price": -330,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jack Eichel",
-                  "price": 210,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jack Eichel",
-                  "price": -290,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Dylan Cozens",
-                  "price": 235,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Dylan Cozens",
-                  "price": -340,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:54Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Tim St\u00fctzle",
-                  "price": 138,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tim St\u00fctzle",
-                  "price": -182,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Drake Batherson",
-                  "price": -168,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Drake Batherson",
-                  "price": 128,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Mitch Marner",
-                  "price": 150,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mitch Marner",
-                  "price": -198,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Victor Olofsson",
-                  "price": -176,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Victor Olofsson",
-                  "price": 134,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Shane Pinto",
-                  "price": -176,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Shane Pinto",
-                  "price": 134,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Dylan Cozens",
-                  "price": 130,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Dylan Cozens",
-                  "price": -170,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jake Sanderson",
-                  "price": -152,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jake Sanderson",
-                  "price": 116,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jack Eichel",
-                  "price": -115,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jack Eichel",
-                  "price": -113,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Trevor Connelly",
-                  "price": -182,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Trevor Connelly",
-                  "price": 136,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Tomas Hertl",
-                  "price": 158,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Tomas Hertl",
-                  "price": -210,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "75b087a69cf460a1ba455cafe487b7d9",
-      "game_id": "2026020501"
-    },
-    {
-      "id": "456ee3d3fa53a44da6a036690af83fd9",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T02:00:00Z",
-      "home_team": "Vancouver Canucks",
-      "away_team": "Nashville Predators",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:44:55Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Steven Stamkos",
-                  "price": 100,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Steven Stamkos",
-                  "price": -130,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Filip Forsberg",
-                  "price": 120,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Filip Forsberg",
-                  "price": -160,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Brock Boeser",
-                  "price": 170,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Brock Boeser",
-                  "price": -240,
-                  "point": 0.5
-                }
-              ]
-            },
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:44:55Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Liam Ohgren",
-                  "price": 108,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Liam Ohgren",
-                  "price": -140,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Steven Stamkos",
-                  "price": 100,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Steven Stamkos",
-                  "price": -130,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Brock Boeser",
-                  "price": -106,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Brock Boeser",
-                  "price": -122,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Linus Karlsson",
-                  "price": -114,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Linus Karlsson",
-                  "price": -115,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Filip Forsberg",
-                  "price": -102,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Filip Forsberg",
-                  "price": -128,
-                  "point": 3.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Marco Rossi",
-                  "price": 136,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Marco Rossi",
-                  "price": -178,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jonathan Lekkerim\u00e4ki",
-                  "price": 142,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jonathan Lekkerim\u00e4ki",
-                  "price": -188,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Roman Josi",
-                  "price": -146,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Roman Josi",
-                  "price": 112,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Filip Hronek",
-                  "price": -156,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Filip Hronek",
-                  "price": 120,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Ryan O'Reilly",
-                  "price": -176,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Ryan O'Reilly",
-                  "price": 134,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jonathan Marchessault",
-                  "price": 108,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jonathan Marchessault",
-                  "price": -140,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "456ee3d3fa53a44da6a036690af83fd9",
-      "game_id": "2026020508"
-    },
-    {
-      "id": "2710c71fe10ea21bfbc69e8c247a63fb",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T02:00:00Z",
-      "home_team": "Utah Mammoth",
-      "away_team": "St. Louis Blues",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:45:27Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Mason McTavish",
-                  "price": -170,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Mason McTavish",
-                  "price": 130,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Dylan Holloway",
-                  "price": 144,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Dylan Holloway",
-                  "price": -190,
-                  "point": 2.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jimmy Snuggerud",
-                  "price": 102,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jimmy Snuggerud",
-                  "price": -132,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "event_id": "2710c71fe10ea21bfbc69e8c247a63fb",
-      "game_id": "2026020507"
-    },
-    {
-      "id": "35dddd31c396b6cd5573b92259be43a0",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-11T02:30:00Z",
-      "home_team": "Seattle Kraken",
-      "away_team": "Washington Capitals",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "player_goals",
-              "last_update": "2026-12-10T06:45:26Z",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "description": "Jordan Eberle",
-                  "price": 220,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jordan Eberle",
-                  "price": -310,
-                  "point": 0.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Alex Tuch",
-                  "price": 140,
-                  "point": 0.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Alex Tuch",
+                  "description": "Trevor Zegras",
                   "price": -185,
                   "point": 0.5
                 },
                 {
                   "name": "Over",
-                  "description": "Matty Beniers",
-                  "price": 240,
+                  "description": "Jamie Drysdale",
+                  "price": 145,
                   "point": 0.5
                 },
                 {
                   "name": "Under",
-                  "description": "Matty Beniers",
+                  "description": "Jamie Drysdale",
+                  "price": -195,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Travis Konecny",
+                  "price": 145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Travis Konecny",
+                  "price": -195,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Matvei Michkov",
+                  "price": 155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Matvei Michkov",
+                  "price": -215,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Denver Barkey",
+                  "price": 170,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Denver Barkey",
+                  "price": -235,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Christian Dvorak",
+                  "price": 175,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Christian Dvorak",
+                  "price": -240,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tyson Foerster",
+                  "price": 200,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tyson Foerster",
+                  "price": -275,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Travis Sanheim",
+                  "price": 245,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Travis Sanheim",
+                  "price": -340,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Owen Tippett",
+                  "price": 250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Owen Tippett",
                   "price": -350,
                   "point": 0.5
                 },
                 {
                   "name": "Over",
-                  "description": "Ryan Leonard",
+                  "description": "Porter Martone",
+                  "price": 265,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Porter Martone",
+                  "price": -370,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Noah Cates",
+                  "price": 310,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Noah Cates",
+                  "price": -450,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Sean Couturier",
+                  "price": 330,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sean Couturier",
+                  "price": -475,
+                  "point": 0.5
+                }
+              ]
+            },
+            {
+              "key": "player_points",
+              "last_update": "2026-12-11T08:26:52Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Matvei Michkov",
+                  "price": -145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Matvei Michkov",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Trevor Zegras",
+                  "price": -140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Trevor Zegras",
+                  "price": 105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Travis Konecny",
+                  "price": -135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Travis Konecny",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Christian Dvorak",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Christian Dvorak",
+                  "price": -135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tyson Foerster",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tyson Foerster",
+                  "price": -135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Denver Barkey",
+                  "price": 105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Denver Barkey",
+                  "price": -145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Jamie Drysdale",
+                  "price": 105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Jamie Drysdale",
+                  "price": -145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Porter Martone",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Porter Martone",
+                  "price": -145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Owen Tippett",
+                  "price": 115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Owen Tippett",
+                  "price": -155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Noah Cates",
+                  "price": 160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Noah Cates",
+                  "price": -220,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Travis Sanheim",
+                  "price": 180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Travis Sanheim",
+                  "price": -250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Sean Couturier",
+                  "price": 190,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sean Couturier",
+                  "price": -265,
+                  "point": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "player_goals",
+              "last_update": "2026-12-11T08:26:15Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Matvei Michkov",
                   "price": 195,
                   "point": 0.5
                 },
                 {
                   "name": "Under",
-                  "description": "Ryan Leonard",
+                  "description": "Matvei Michkov",
                   "price": -270,
+                  "point": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "event_id": "4563ee054876f9ae7b70e88f7c86041f",
+      "game_id": "2026020511"
+    },
+    {
+      "id": "c2118d4a94590da00a033fa52ad00cf5",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-12T00:00:00Z",
+      "home_team": "Carolina Hurricanes",
+      "away_team": "New York Islanders",
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": [
+            {
+              "key": "player_assists",
+              "last_update": "2026-12-11T08:26:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Sebastian Aho",
+                  "price": -150,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sebastian Aho",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Shayne Gostisbehere",
+                  "price": -115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Shayne Gostisbehere",
+                  "price": -115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Andrei Svechnikov",
+                  "price": -105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Andrei Svechnikov",
+                  "price": -125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Seth Jarvis",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Seth Jarvis",
+                  "price": -135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Jackson Blake",
+                  "price": 105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Jackson Blake",
+                  "price": -140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Matthew Schaefer",
+                  "price": 125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Matthew Schaefer",
+                  "price": -165,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mathew Barzal",
+                  "price": 150,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mathew Barzal",
+                  "price": -210,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Taylor Hall",
+                  "price": 155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Taylor Hall",
+                  "price": -215,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Logan Stankoven",
+                  "price": 160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Logan Stankoven",
+                  "price": -215,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Sean Walker",
+                  "price": 180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sean Walker",
+                  "price": -245,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Bo Horvat",
+                  "price": 190,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Bo Horvat",
+                  "price": -260,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "William Carrier",
+                  "price": 230,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "William Carrier",
+                  "price": -320,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Matias Maccelli",
+                  "price": 250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Matias Maccelli",
+                  "price": -350,
+                  "point": 0.5
+                }
+              ]
+            },
+            {
+              "key": "player_points",
+              "last_update": "2026-12-11T08:26:25Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Sebastian Aho",
+                  "price": 135,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sebastian Aho",
+                  "price": -185,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Andrei Svechnikov",
+                  "price": -245,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Andrei Svechnikov",
+                  "price": 180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Seth Jarvis",
+                  "price": -220,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Seth Jarvis",
+                  "price": 160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Jackson Blake",
+                  "price": -195,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Jackson Blake",
+                  "price": 145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Shayne Gostisbehere",
+                  "price": -165,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Shayne Gostisbehere",
+                  "price": 120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Logan Stankoven",
+                  "price": -140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Logan Stankoven",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Matthew Schaefer",
+                  "price": -125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Matthew Schaefer",
+                  "price": -110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Taylor Hall",
+                  "price": -120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Taylor Hall",
+                  "price": -110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Bo Horvat",
+                  "price": -105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Bo Horvat",
+                  "price": -125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mathew Barzal",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mathew Barzal",
+                  "price": -135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Sean Walker",
+                  "price": 135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sean Walker",
+                  "price": -185,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Matias Maccelli",
+                  "price": 145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Matias Maccelli",
+                  "price": -200,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "William Carrier",
+                  "price": 155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "William Carrier",
+                  "price": -210,
+                  "point": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "player_goals",
+              "last_update": "2026-12-11T08:27:18Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Sebastian Aho",
+                  "price": 145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Sebastian Aho",
+                  "price": -200,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Andrei Svechnikov",
+                  "price": 140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Andrei Svechnikov",
+                  "price": -190,
+                  "point": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "event_id": "c2118d4a94590da00a033fa52ad00cf5",
+      "game_id": "2026020512"
+    },
+    {
+      "id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-12T00:00:00Z",
+      "home_team": "Detroit Red Wings",
+      "away_team": "New York Rangers",
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": [
+            {
+              "key": "player_assists",
+              "last_update": "2026-12-11T08:27:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Adam Fox",
+                  "price": -120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Adam Fox",
+                  "price": -115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Lucas Raymond",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Lucas Raymond",
+                  "price": -135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "J.T. Miller",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "J.T. Miller",
+                  "price": -150,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Moritz Seider",
+                  "price": 115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Moritz Seider",
+                  "price": -160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex DeBrincat",
+                  "price": 135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex DeBrincat",
+                  "price": -185,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mika Zibanejad",
+                  "price": 135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mika Zibanejad",
+                  "price": -180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Viktor Arvidsson",
+                  "price": 140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Viktor Arvidsson",
+                  "price": -190,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": 145,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": -200,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Vladimir Tarasenko",
+                  "price": 175,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Vladimir Tarasenko",
+                  "price": -235,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Andrew Copp",
+                  "price": 180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Andrew Copp",
+                  "price": -250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Emmitt Finnie",
+                  "price": 185,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Emmitt Finnie",
+                  "price": -255,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Cuylle",
+                  "price": 230,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Cuylle",
+                  "price": -320,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tye Kartye",
+                  "price": 235,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tye Kartye",
+                  "price": -330,
+                  "point": 0.5
+                }
+              ]
+            },
+            {
+              "key": "player_points",
+              "last_update": "2026-12-11T08:27:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Lucas Raymond",
+                  "price": -190,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Lucas Raymond",
+                  "price": 140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex DeBrincat",
+                  "price": -170,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex DeBrincat",
+                  "price": 125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "J.T. Miller",
+                  "price": -170,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "J.T. Miller",
+                  "price": 125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mika Zibanejad",
+                  "price": -165,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mika Zibanejad",
+                  "price": 120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Adam Fox",
+                  "price": -155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Adam Fox",
+                  "price": 115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": -150,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Viktor Arvidsson",
+                  "price": -150,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Viktor Arvidsson",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Emmitt Finnie",
+                  "price": -110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Emmitt Finnie",
+                  "price": -120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Moritz Seider",
+                  "price": -110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Moritz Seider",
+                  "price": -120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Vladimir Tarasenko",
+                  "price": -110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Vladimir Tarasenko",
+                  "price": -125,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Cuylle",
+                  "price": 105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Cuylle",
+                  "price": -140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Andrew Copp",
+                  "price": 110,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Andrew Copp",
+                  "price": -150,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tye Kartye",
+                  "price": 120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tye Kartye",
+                  "price": -160,
                   "point": 0.5
                 }
               ]
             },
             {
               "key": "player_shots_on_goal",
-              "last_update": "2026-12-10T06:45:26Z",
+              "last_update": "2026-12-11T08:27:11Z",
               "outcomes": [
                 {
                   "name": "Over",
-                  "description": "Matty Beniers",
-                  "price": -160,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Matty Beniers",
-                  "price": 122,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Jordan Eberle",
-                  "price": -165,
-                  "point": 1.5
-                },
-                {
-                  "name": "Under",
-                  "description": "Jordan Eberle",
-                  "price": 126,
-                  "point": 1.5
-                },
-                {
-                  "name": "Over",
-                  "description": "Brandon Montour",
-                  "price": 120,
+                  "description": "Vladimir Tarasenko",
+                  "price": 125,
                   "point": 2.5
                 },
                 {
                   "name": "Under",
-                  "description": "Brandon Montour",
-                  "price": -156,
+                  "description": "Vladimir Tarasenko",
+                  "price": -170,
                   "point": 2.5
                 },
                 {
                   "name": "Over",
-                  "description": "Vince Dunn",
-                  "price": 148,
+                  "description": "Mika Zibanejad",
+                  "price": 130,
                   "point": 2.5
                 },
                 {
                   "name": "Under",
-                  "description": "Vince Dunn",
-                  "price": -196,
+                  "description": "Mika Zibanejad",
+                  "price": -175,
                   "point": 2.5
                 },
                 {
                   "name": "Over",
-                  "description": "Ryan Leonard",
-                  "price": -108,
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": 135,
                   "point": 2.5
                 },
                 {
                   "name": "Under",
-                  "description": "Ryan Leonard",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": -180,
+                  "point": 2.5
+                },
+                {
+                  "name": "Over",
+                  "description": "J.T. Miller",
+                  "price": 135,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "description": "J.T. Miller",
+                  "price": -180,
+                  "point": 2.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tye Kartye",
+                  "price": -180,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tye Kartye",
+                  "price": 135,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Cuylle",
+                  "price": -180,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Cuylle",
+                  "price": 135,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Adam Fox",
+                  "price": -110,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Adam Fox",
                   "price": -120,
-                  "point": 2.5
-                },
+                  "point": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "player_goals",
+              "last_update": "2026-12-11T08:26:15Z",
+              "outcomes": [
                 {
                   "name": "Over",
-                  "description": "Cole Hutson",
-                  "price": 126,
-                  "point": 2.5
+                  "description": "Lucas Raymond",
+                  "price": 180,
+                  "point": 0.5
                 },
                 {
                   "name": "Under",
-                  "description": "Cole Hutson",
+                  "description": "Lucas Raymond",
+                  "price": -250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Viktor Arvidsson",
+                  "price": 200,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Viktor Arvidsson",
+                  "price": -270,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex DeBrincat",
+                  "price": 155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex DeBrincat",
+                  "price": -210,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mika Zibanejad",
+                  "price": 180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mika Zibanejad",
+                  "price": -250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": 195,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alexis Lafreni\u00e8re",
+                  "price": -270,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "J.T. Miller",
+                  "price": 230,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "J.T. Miller",
+                  "price": -330,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Cuylle",
+                  "price": 270,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Cuylle",
+                  "price": -420,
+                  "point": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "event_id": "07afdff9a3d27435fe0f66e6b6c563e5",
+      "game_id": "2026020510"
+    },
+    {
+      "id": "095c22fcdc6cd93b03694aac1bb73274",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-12T03:00:00Z",
+      "home_team": "San Jose Sharks",
+      "away_team": "Los Angeles Kings",
+      "bookmakers": [
+        {
+          "key": "draftkings",
+          "title": "DraftKings",
+          "markets": [
+            {
+              "key": "player_assists",
+              "last_update": "2026-12-11T08:27:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Macklin Celebrini",
+                  "price": -130,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Macklin Celebrini",
+                  "price": -105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Ivar Stenberg",
+                  "price": 155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Ivar Stenberg",
+                  "price": -210,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Luca Cagnoni",
+                  "price": 160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Luca Cagnoni",
+                  "price": -215,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Smith",
+                  "price": 170,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Smith",
+                  "price": -230,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex Wennberg",
+                  "price": 180,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex Wennberg",
+                  "price": -245,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tyler Toffoli",
+                  "price": 185,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tyler Toffoli",
+                  "price": -250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Dmitry Orlov",
+                  "price": 200,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Dmitry Orlov",
+                  "price": -275,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Kiefer Sherwood",
+                  "price": 240,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Kiefer Sherwood",
+                  "price": -340,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Michael Misa",
+                  "price": 240,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Michael Misa",
+                  "price": -340,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mason Marchment",
+                  "price": 245,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mason Marchment",
+                  "price": -350,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Collin Graf",
+                  "price": 310,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Collin Graf",
+                  "price": -450,
+                  "point": 0.5
+                }
+              ]
+            },
+            {
+              "key": "player_points",
+              "last_update": "2026-12-11T08:27:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Macklin Celebrini",
+                  "price": 130,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Macklin Celebrini",
+                  "price": -180,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Ivar Stenberg",
+                  "price": -130,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Ivar Stenberg",
+                  "price": -105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Smith",
+                  "price": -115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Smith",
+                  "price": -120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tyler Toffoli",
+                  "price": -105,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tyler Toffoli",
+                  "price": -130,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex Wennberg",
+                  "price": 100,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex Wennberg",
+                  "price": -140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mason Marchment",
+                  "price": 115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mason Marchment",
+                  "price": -160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Luca Cagnoni",
+                  "price": 120,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Luca Cagnoni",
                   "price": -165,
-                  "point": 2.5
+                  "point": 0.5
                 },
                 {
                   "name": "Over",
-                  "description": "Alex Tuch",
-                  "price": -128,
+                  "description": "Michael Misa",
+                  "price": 135,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Michael Misa",
+                  "price": -185,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Kiefer Sherwood",
+                  "price": 140,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Kiefer Sherwood",
+                  "price": -190,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Dmitry Orlov",
+                  "price": 160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Dmitry Orlov",
+                  "price": -220,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Collin Graf",
+                  "price": 170,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Collin Graf",
+                  "price": -230,
+                  "point": 0.5
+                }
+              ]
+            },
+            {
+              "key": "player_shots_on_goal",
+              "last_update": "2026-12-11T08:27:11Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Macklin Celebrini",
+                  "price": -115,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Macklin Celebrini",
+                  "price": -120,
+                  "point": 3.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Tyler Toffoli",
+                  "price": -190,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Tyler Toffoli",
+                  "price": 140,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Smith",
+                  "price": -185,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Smith",
+                  "price": 140,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Ivar Stenberg",
+                  "price": -165,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Ivar Stenberg",
+                  "price": 125,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Mason Marchment",
+                  "price": -140,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Mason Marchment",
+                  "price": 105,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex Wennberg",
+                  "price": -120,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex Wennberg",
+                  "price": -110,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Kiefer Sherwood",
+                  "price": -115,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Kiefer Sherwood",
+                  "price": -120,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Michael Misa",
+                  "price": -110,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Michael Misa",
+                  "price": -125,
+                  "point": 1.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "player_goals",
+              "last_update": "2026-12-11T08:26:29Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Artemi Panarin",
+                  "price": 160,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Artemi Panarin",
+                  "price": -220,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Quinton Byfield",
+                  "price": 230,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Quinton Byfield",
+                  "price": -330,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Adrian Kempe",
+                  "price": 155,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Adrian Kempe",
+                  "price": -210,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Alex Laferriere",
+                  "price": 195,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Alex Laferriere",
+                  "price": -270,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Ivar Stenberg",
+                  "price": 250,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Ivar Stenberg",
+                  "price": -360,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Smith",
+                  "price": 260,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Smith",
+                  "price": -390,
+                  "point": 0.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Macklin Celebrini",
+                  "price": 115,
+                  "point": 0.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Macklin Celebrini",
+                  "price": -155,
+                  "point": 0.5
+                }
+              ]
+            },
+            {
+              "key": "player_shots_on_goal",
+              "last_update": "2026-12-11T08:26:29Z",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "description": "Alex Laferriere",
+                  "price": -130,
                   "point": 2.5
                 },
                 {
                   "name": "Under",
-                  "description": "Alex Tuch",
-                  "price": -102,
+                  "description": "Alex Laferriere",
+                  "price": 100,
+                  "point": 2.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Artemi Panarin",
+                  "price": -130,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Artemi Panarin",
+                  "price": 100,
+                  "point": 2.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Brandt Clarke",
+                  "price": -148,
+                  "point": 1.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Brandt Clarke",
+                  "price": 114,
+                  "point": 1.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Macklin Celebrini",
+                  "price": -110,
+                  "point": 3.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Macklin Celebrini",
+                  "price": -118,
+                  "point": 3.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Will Smith",
+                  "price": 144,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Will Smith",
+                  "price": -190,
+                  "point": 2.5
+                },
+                {
+                  "name": "Over",
+                  "description": "Adrian Kempe",
+                  "price": -114,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "description": "Adrian Kempe",
+                  "price": -114,
                   "point": 2.5
                 }
               ]
@@ -1942,8 +1816,8 @@
           ]
         }
       ],
-      "event_id": "35dddd31c396b6cd5573b92259be43a0",
-      "game_id": "2026020509"
+      "event_id": "095c22fcdc6cd93b03694aac1bb73274",
+      "game_id": "2026020513"
     }
   ],
   "source": "the_odds_api",
