@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "timezone": "America/New_York",
-    "generated_at": "2026-12-14T06:18:35.907002+00:00",
+    "generated_at": "2026-12-14T09:48:30.044223+00:00",
     "games_by_date": {
         "2026-12-12": [
             {
@@ -1638,30 +1638,6 @@
                                 "opp": "vs ANA",
                                 "result": "W",
                                 "score": "5-3"
-                            },
-                            {
-                                "date": "02/25/25",
-                                "opp": "vs ANA",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "11/22/24",
-                                "opp": "@ANA",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "02/19/24",
-                                "opp": "vs ANA",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "01/23/24",
-                                "opp": "@ANA",
-                                "result": "L",
-                                "score": "2-4"
                             }
                         ]
                     },
@@ -1834,68 +1810,7 @@
                         "p3": "VGK 1.2 - TOR 1.0"
                     },
                     "recent_logs": {
-                        "away": [
-                            {
-                                "date": "12/12/26",
-                                "opp": "@TOR",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "12/10/26",
-                                "opp": "@OTT",
-                                "result": "L",
-                                "score": "2-5"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "@MTL",
-                                "result": "W",
-                                "score": "5-3"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs WPG",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "12/03/26",
-                                "opp": "vs UTA",
-                                "result": "W",
-                                "score": "6-1"
-                            },
-                            {
-                                "date": "12/01/26",
-                                "opp": "@LAK",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "11/28/26",
-                                "opp": "vs MTL",
-                                "result": "W",
-                                "score": "6-2"
-                            },
-                            {
-                                "date": "11/27/26",
-                                "opp": "@SJS",
-                                "result": "L",
-                                "score": "1-4"
-                            },
-                            {
-                                "date": "11/24/26",
-                                "opp": "@EDM",
-                                "result": "W",
-                                "score": "5-3"
-                            },
-                            {
-                                "date": "11/21/26",
-                                "opp": "@WPG",
-                                "result": "W",
-                                "score": "5-4"
-                            }
-                        ],
+                        "away": [],
                         "home": [],
                         "h2h": []
                     },
@@ -8182,68 +8097,7 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [
-                            {
-                                "date": "12/12/26",
-                                "opp": "@TOR",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "12/10/26",
-                                "opp": "@OTT",
-                                "result": "L",
-                                "score": "2-5"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "@MTL",
-                                "result": "W",
-                                "score": "5-3"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs WPG",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "12/03/26",
-                                "opp": "vs UTA",
-                                "result": "W",
-                                "score": "6-1"
-                            },
-                            {
-                                "date": "12/01/26",
-                                "opp": "@LAK",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "11/28/26",
-                                "opp": "vs MTL",
-                                "result": "W",
-                                "score": "6-2"
-                            },
-                            {
-                                "date": "11/27/26",
-                                "opp": "@SJS",
-                                "result": "L",
-                                "score": "1-4"
-                            },
-                            {
-                                "date": "11/24/26",
-                                "opp": "@EDM",
-                                "result": "W",
-                                "score": "5-3"
-                            },
-                            {
-                                "date": "11/21/26",
-                                "opp": "@WPG",
-                                "result": "W",
-                                "score": "5-4"
-                            }
-                        ],
+                        "home": [],
                         "h2h": []
                     },
                     "covers": {
@@ -9960,30 +9814,6 @@
                             "opp": "vs ANA",
                             "result": "W",
                             "score": "5-3"
-                        },
-                        {
-                            "date": "02/25/25",
-                            "opp": "vs ANA",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "11/22/24",
-                            "opp": "@ANA",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "02/19/24",
-                            "opp": "vs ANA",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "01/23/24",
-                            "opp": "@ANA",
-                            "result": "L",
-                            "score": "2-4"
                         }
                     ]
                 },
@@ -10156,68 +9986,7 @@
                     "p3": "VGK 1.2 - TOR 1.0"
                 },
                 "recent_logs": {
-                    "away": [
-                        {
-                            "date": "12/12/26",
-                            "opp": "@TOR",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "12/10/26",
-                            "opp": "@OTT",
-                            "result": "L",
-                            "score": "2-5"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "@MTL",
-                            "result": "W",
-                            "score": "5-3"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs WPG",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "12/03/26",
-                            "opp": "vs UTA",
-                            "result": "W",
-                            "score": "6-1"
-                        },
-                        {
-                            "date": "12/01/26",
-                            "opp": "@LAK",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "11/28/26",
-                            "opp": "vs MTL",
-                            "result": "W",
-                            "score": "6-2"
-                        },
-                        {
-                            "date": "11/27/26",
-                            "opp": "@SJS",
-                            "result": "L",
-                            "score": "1-4"
-                        },
-                        {
-                            "date": "11/24/26",
-                            "opp": "@EDM",
-                            "result": "W",
-                            "score": "5-3"
-                        },
-                        {
-                            "date": "11/21/26",
-                            "opp": "@WPG",
-                            "result": "W",
-                            "score": "5-4"
-                        }
-                    ],
+                    "away": [],
                     "home": [],
                     "h2h": []
                 },
@@ -16504,68 +16273,7 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [
-                        {
-                            "date": "12/12/26",
-                            "opp": "@TOR",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "12/10/26",
-                            "opp": "@OTT",
-                            "result": "L",
-                            "score": "2-5"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "@MTL",
-                            "result": "W",
-                            "score": "5-3"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs WPG",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "12/03/26",
-                            "opp": "vs UTA",
-                            "result": "W",
-                            "score": "6-1"
-                        },
-                        {
-                            "date": "12/01/26",
-                            "opp": "@LAK",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "11/28/26",
-                            "opp": "vs MTL",
-                            "result": "W",
-                            "score": "6-2"
-                        },
-                        {
-                            "date": "11/27/26",
-                            "opp": "@SJS",
-                            "result": "L",
-                            "score": "1-4"
-                        },
-                        {
-                            "date": "11/24/26",
-                            "opp": "@EDM",
-                            "result": "W",
-                            "score": "5-3"
-                        },
-                        {
-                            "date": "11/21/26",
-                            "opp": "@WPG",
-                            "result": "W",
-                            "score": "5-4"
-                        }
-                    ],
+                    "home": [],
                     "h2h": []
                 },
                 "covers": {
