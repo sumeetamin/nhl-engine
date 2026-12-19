@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "timezone": "America/New_York",
-    "generated_at": "2026-12-18T20:28:01.500644+00:00",
+    "generated_at": "2026-12-19T00:59:22.903762+00:00",
     "games_by_date": {
         "2026-12-16": [
             {
@@ -2962,19 +2962,56 @@
                                 "score": "3-2"
                             },
                             {
-                                "date": "04/14/26",
-                                "opp": "vs WSH",
-                                "result": "L",
-                                "score": "1-2"
+                                "date": "11/30/26",
+                                "opp": "@PIT",
+                                "result": "W",
+                                "score": "5-3"
                             },
                             {
-                                "date": "04/12/26",
-                                "opp": "vs BOS",
+                                "date": "11/27/26",
+                                "opp": "vs DET",
                                 "result": "L",
-                                "score": "2-3"
+                                "score": "0-2"
                             }
                         ],
-                        "h2h": []
+                        "h2h": [
+                            {
+                                "date": "03/21/26",
+                                "opp": "vs SEA",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "11/11/25",
+                                "opp": "@SEA",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "01/09/25",
+                                "opp": "vs SEA",
+                                "result": "W",
+                                "score": "6-2"
+                            },
+                            {
+                                "date": "11/12/24",
+                                "opp": "@SEA",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "01/28/24",
+                                "opp": "@SEA",
+                                "result": "L",
+                                "score": "2-4"
+                            },
+                            {
+                                "date": "01/13/24",
+                                "opp": "vs SEA",
+                                "result": "L",
+                                "score": "4-7"
+                            }
+                        ]
                     },
                     "covers": {
                         "best_ml": "CBJ ML",
@@ -3145,7 +3182,68 @@
                         "p3": "TOR 0.7 - NJD 1.3"
                     },
                     "recent_logs": {
-                        "away": [],
+                        "away": [
+                            {
+                                "date": "12/17/26",
+                                "opp": "@NJD",
+                                "result": "L",
+                                "score": "1-2"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "@MIN",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/13/26",
+                                "opp": "vs ANA",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/09/26",
+                                "opp": "@DAL",
+                                "result": "L",
+                                "score": "0-3"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "vs FLA",
+                                "result": "L",
+                                "score": "1-2"
+                            },
+                            {
+                                "date": "11/30/26",
+                                "opp": "vs PHI",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "11/28/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "11/27/26",
+                                "opp": "@BOS",
+                                "result": "W",
+                                "score": "3-1"
+                            }
+                        ],
                         "home": [],
                         "h2h": []
                     },
@@ -3577,17 +3675,17 @@
             {
                 "away": {
                     "name": "CHI",
-                    "record_overall": "12-20-2",
-                    "record_split": "4-12-1",
+                    "record_overall": "13-20-2",
+                    "record_split": "5-12-1",
                     "record_l10": "4-6-0",
                     "ml": "+295",
                     "proj": "1.3"
                 },
                 "home": {
                     "name": "OTT",
-                    "record_overall": "22-9-5",
-                    "record_split": "12-3-4",
-                    "record_l10": "6-2-2",
+                    "record_overall": "22-10-5",
+                    "record_split": "12-4-4",
+                    "record_l10": "5-3-2",
                     "ml": "-375",
                     "proj": "4.1"
                 },
@@ -4750,21 +4848,21 @@
                     "record_overall": "17-16-3",
                     "record_split": "9-9-1",
                     "record_l10": "5-3-2",
-                    "ml": "+160",
-                    "proj": "2.5"
+                    "ml": "+150",
+                    "proj": "2.6"
                 },
                 "home": {
                     "name": "MIN",
                     "record_overall": "23-7-6",
                     "record_split": "9-2-3",
                     "record_l10": "5-4-1",
-                    "ml": "-192",
-                    "proj": "4.5"
+                    "ml": "-180",
+                    "proj": "4.4"
                 },
                 "ou_total": "O/U 7.0",
-                "prob": "64.2%",
-                "home_win_prob": 64.2,
-                "away_win_prob": 35.8,
+                "prob": "62.8%",
+                "home_win_prob": 62.8,
+                "away_win_prob": 37.2,
                 "predicted_winner": "MIN",
                 "time": "8:00 PM EST",
                 "tier": "EDGE",
@@ -4822,18 +4920,18 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+11.8%",
-                "ai_score": 6.1,
+                "edge": "+10.4%",
+                "ai_score": 5.8,
                 "details": {
                     "period_60": {
-                        "p1_winner": "MIN (55%)",
+                        "p1_winner": "MIN (53%)",
                         "p1_over_1_5": "58%",
-                        "min_60_tie": "15%"
+                        "min_60_tie": "16%"
                     },
                     "period_scores": {
                         "p1": "ANA 0.8 - MIN 1.3",
-                        "p2": "ANA 0.9 - MIN 1.6",
-                        "p3": "ANA 0.8 - MIN 1.6"
+                        "p2": "ANA 0.9 - MIN 1.5",
+                        "p3": "ANA 0.9 - MIN 1.6"
                     },
                     "recent_logs": {
                         "away": [
@@ -4908,12 +5006,12 @@
                     },
                     "notes": [
                         "Goalie Edge: ANA starting Lukas Dostal (Expected) vs MIN starting Jesper Wallstedt (Expected).",
-                        "Engine calculates MIN win probability at 64.2% based on V5 goalie adjustments.",
+                        "Engine calculates MIN win probability at 62.8% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 163 points."
                     ],
                     "best_angle": {
                         "play": "MIN MONEYLINE",
-                        "edge": "+11.8%"
+                        "edge": "+10.4%"
                     },
                     "gift_stats": {
                         "away": {
@@ -4976,7 +5074,7 @@
                         "rating": 0.59
                     }
                 },
-                "game_score": 63
+                "game_score": 65
             },
             {
                 "away": {
@@ -4984,21 +5082,21 @@
                     "record_overall": "26-5-3",
                     "record_split": "13-3-1",
                     "record_l10": "8-2-0",
-                    "ml": "-120",
-                    "proj": "3.2"
+                    "ml": "-125",
+                    "proj": "3.1"
                 },
                 "home": {
                     "name": "COL",
                     "record_overall": "21-9-4",
                     "record_split": "11-2-3",
                     "record_l10": "7-2-1",
-                    "ml": "+100",
-                    "proj": "2.8"
+                    "ml": "+105",
+                    "proj": "2.7"
                 },
                 "ou_total": "O/U 6.0",
-                "prob": "51.1%",
-                "home_win_prob": 48.9,
-                "away_win_prob": 51.1,
+                "prob": "52.1%",
+                "home_win_prob": 47.9,
+                "away_win_prob": 52.1,
                 "predicted_winner": "CAR",
                 "time": "9:00 PM EST",
                 "tier": "NONE",
@@ -5056,17 +5154,17 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+-1.3%",
-                "ai_score": 3.2,
+                "edge": "+-0.3%",
+                "ai_score": 3.5,
                 "details": {
                     "period_60": {
-                        "p1_winner": "CAR (43%)",
+                        "p1_winner": "CAR (44%)",
                         "p1_over_1_5": "52%",
                         "min_60_tie": "21%"
                     },
                     "period_scores": {
-                        "p1": "CAR 1.0 - COL 0.8",
-                        "p2": "CAR 1.1 - COL 1.0",
+                        "p1": "CAR 0.9 - COL 0.8",
+                        "p2": "CAR 1.1 - COL 0.9",
                         "p3": "CAR 1.1 - COL 1.0"
                     },
                     "recent_logs": {
@@ -5142,12 +5240,12 @@
                     },
                     "notes": [
                         "Goalie Edge: CAR starting Pyotr Kochetkov (Expected) vs COL starting Mackenzie Blackwood (Expected).",
-                        "Engine calculates CAR win probability at 51.1% based on V5 goalie adjustments.",
+                        "Engine calculates CAR win probability at 52.1% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 74 points."
                     ],
                     "best_angle": {
                         "play": "CAR MONEYLINE",
-                        "edge": "+-1.3%"
+                        "edge": "+-0.3%"
                     },
                     "gift_stats": {
                         "away": {
@@ -5210,7 +5308,7 @@
                         "rating": 1.04
                     }
                 },
-                "game_score": 98
+                "game_score": 97
             },
             {
                 "away": {
@@ -5218,7 +5316,7 @@
                     "record_overall": "15-12-7",
                     "record_split": "9-4-4",
                     "record_l10": "3-5-2",
-                    "ml": "+154",
+                    "ml": "+145",
                     "proj": "2.4"
                 },
                 "home": {
@@ -5226,13 +5324,13 @@
                     "record_overall": "19-8-8",
                     "record_split": "10-4-4",
                     "record_l10": "5-2-3",
-                    "ml": "-185",
-                    "proj": "3.7"
+                    "ml": "-175",
+                    "proj": "3.6"
                 },
                 "ou_total": "O/U 6.0",
-                "prob": "60.8%",
-                "home_win_prob": 60.8,
-                "away_win_prob": 39.2,
+                "prob": "59.6%",
+                "home_win_prob": 59.6,
+                "away_win_prob": 40.4,
                 "predicted_winner": "VGK",
                 "time": "10:00 PM EST",
                 "tier": "NONE",
@@ -5290,18 +5388,18 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+8.4%",
-                "ai_score": 5.4,
+                "edge": "+7.2%",
+                "ai_score": 5.1,
                 "details": {
                     "period_60": {
-                        "p1_winner": "VGK (52%)",
+                        "p1_winner": "VGK (51%)",
                         "p1_over_1_5": "51%",
                         "min_60_tie": "17%"
                     },
                     "period_scores": {
                         "p1": "NYI 0.7 - VGK 1.1",
                         "p2": "NYI 0.8 - VGK 1.3",
-                        "p3": "NYI 0.9 - VGK 1.3"
+                        "p3": "NYI 0.9 - VGK 1.2"
                     },
                     "recent_logs": {
                         "away": [
@@ -5437,12 +5535,12 @@
                     },
                     "notes": [
                         "Goalie Edge: NYI starting Ilya Sorokin (Expected) vs VGK starting Adin Hill (Expected).",
-                        "Engine calculates VGK win probability at 60.8% based on V5 goalie adjustments.",
+                        "Engine calculates VGK win probability at 59.6% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 121 points."
                     ],
                     "best_angle": {
                         "play": "VGK MONEYLINE",
-                        "edge": "+8.4%"
+                        "edge": "+7.2%"
                     },
                     "gift_stats": {
                         "away": {
@@ -5505,7 +5603,7 @@
                         "rating": 0.27
                     }
                 },
-                "game_score": 67
+                "game_score": 68
             }
         ],
         "2026-12-19": [
@@ -6304,7 +6402,68 @@
                                 "score": "2-6"
                             }
                         ],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/17/26",
+                                "opp": "@NJD",
+                                "result": "L",
+                                "score": "1-2"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "@MIN",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/13/26",
+                                "opp": "vs ANA",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/09/26",
+                                "opp": "@DAL",
+                                "result": "L",
+                                "score": "0-3"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "vs FLA",
+                                "result": "L",
+                                "score": "1-2"
+                            },
+                            {
+                                "date": "11/30/26",
+                                "opp": "vs PHI",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "11/28/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "11/27/26",
+                                "opp": "@BOS",
+                                "result": "W",
+                                "score": "3-1"
+                            }
+                        ],
                         "h2h": []
                     },
                     "covers": {
@@ -6883,16 +7042,16 @@
                                 "score": "3-2"
                             },
                             {
-                                "date": "04/14/26",
-                                "opp": "vs WSH",
-                                "result": "L",
-                                "score": "1-2"
+                                "date": "11/30/26",
+                                "opp": "@PIT",
+                                "result": "W",
+                                "score": "5-3"
                             },
                             {
-                                "date": "04/12/26",
-                                "opp": "vs BOS",
+                                "date": "11/27/26",
+                                "opp": "vs DET",
                                 "result": "L",
-                                "score": "2-3"
+                                "score": "0-2"
                             }
                         ],
                         "h2h": []
@@ -7620,15 +7779,15 @@
             {
                 "away": {
                     "name": "OTT",
-                    "record_overall": "22-9-5",
+                    "record_overall": "22-10-5",
                     "record_split": "10-6-1",
-                    "record_l10": "6-2-2",
+                    "record_l10": "5-3-2",
                     "ml": "+192",
                     "proj": "1.8"
                 },
                 "home": {
                     "name": "CHI",
-                    "record_overall": "12-20-2",
+                    "record_overall": "13-20-2",
                     "record_split": "8-8-1",
                     "record_l10": "4-6-0",
                     "ml": "-192",
@@ -12745,19 +12904,56 @@
                             "score": "3-2"
                         },
                         {
-                            "date": "04/14/26",
-                            "opp": "vs WSH",
-                            "result": "L",
-                            "score": "1-2"
+                            "date": "11/30/26",
+                            "opp": "@PIT",
+                            "result": "W",
+                            "score": "5-3"
                         },
                         {
-                            "date": "04/12/26",
-                            "opp": "vs BOS",
+                            "date": "11/27/26",
+                            "opp": "vs DET",
                             "result": "L",
-                            "score": "2-3"
+                            "score": "0-2"
                         }
                     ],
-                    "h2h": []
+                    "h2h": [
+                        {
+                            "date": "03/21/26",
+                            "opp": "vs SEA",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "11/11/25",
+                            "opp": "@SEA",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "01/09/25",
+                            "opp": "vs SEA",
+                            "result": "W",
+                            "score": "6-2"
+                        },
+                        {
+                            "date": "11/12/24",
+                            "opp": "@SEA",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "01/28/24",
+                            "opp": "@SEA",
+                            "result": "L",
+                            "score": "2-4"
+                        },
+                        {
+                            "date": "01/13/24",
+                            "opp": "vs SEA",
+                            "result": "L",
+                            "score": "4-7"
+                        }
+                    ]
                 },
                 "covers": {
                     "best_ml": "CBJ ML",
@@ -12928,7 +13124,68 @@
                     "p3": "TOR 0.7 - NJD 1.3"
                 },
                 "recent_logs": {
-                    "away": [],
+                    "away": [
+                        {
+                            "date": "12/17/26",
+                            "opp": "@NJD",
+                            "result": "L",
+                            "score": "1-2"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "@MIN",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/13/26",
+                            "opp": "vs ANA",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/09/26",
+                            "opp": "@DAL",
+                            "result": "L",
+                            "score": "0-3"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "vs FLA",
+                            "result": "L",
+                            "score": "1-2"
+                        },
+                        {
+                            "date": "11/30/26",
+                            "opp": "vs PHI",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "11/28/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "11/27/26",
+                            "opp": "@BOS",
+                            "result": "W",
+                            "score": "3-1"
+                        }
+                    ],
                     "home": [],
                     "h2h": []
                 },
@@ -13360,17 +13617,17 @@
         {
             "away": {
                 "name": "CHI",
-                "record_overall": "12-20-2",
-                "record_split": "4-12-1",
+                "record_overall": "13-20-2",
+                "record_split": "5-12-1",
                 "record_l10": "4-6-0",
                 "ml": "+295",
                 "proj": "1.3"
             },
             "home": {
                 "name": "OTT",
-                "record_overall": "22-9-5",
-                "record_split": "12-3-4",
-                "record_l10": "6-2-2",
+                "record_overall": "22-10-5",
+                "record_split": "12-4-4",
+                "record_l10": "5-3-2",
                 "ml": "-375",
                 "proj": "4.1"
             },
@@ -14533,21 +14790,21 @@
                 "record_overall": "17-16-3",
                 "record_split": "9-9-1",
                 "record_l10": "5-3-2",
-                "ml": "+160",
-                "proj": "2.5"
+                "ml": "+150",
+                "proj": "2.6"
             },
             "home": {
                 "name": "MIN",
                 "record_overall": "23-7-6",
                 "record_split": "9-2-3",
                 "record_l10": "5-4-1",
-                "ml": "-192",
-                "proj": "4.5"
+                "ml": "-180",
+                "proj": "4.4"
             },
             "ou_total": "O/U 7.0",
-            "prob": "64.2%",
-            "home_win_prob": 64.2,
-            "away_win_prob": 35.8,
+            "prob": "62.8%",
+            "home_win_prob": 62.8,
+            "away_win_prob": 37.2,
             "predicted_winner": "MIN",
             "time": "8:00 PM EST",
             "tier": "EDGE",
@@ -14605,18 +14862,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+11.8%",
-            "ai_score": 6.1,
+            "edge": "+10.4%",
+            "ai_score": 5.8,
             "details": {
                 "period_60": {
-                    "p1_winner": "MIN (55%)",
+                    "p1_winner": "MIN (53%)",
                     "p1_over_1_5": "58%",
-                    "min_60_tie": "15%"
+                    "min_60_tie": "16%"
                 },
                 "period_scores": {
                     "p1": "ANA 0.8 - MIN 1.3",
-                    "p2": "ANA 0.9 - MIN 1.6",
-                    "p3": "ANA 0.8 - MIN 1.6"
+                    "p2": "ANA 0.9 - MIN 1.5",
+                    "p3": "ANA 0.9 - MIN 1.6"
                 },
                 "recent_logs": {
                     "away": [
@@ -14691,12 +14948,12 @@
                 },
                 "notes": [
                     "Goalie Edge: ANA starting Lukas Dostal (Expected) vs MIN starting Jesper Wallstedt (Expected).",
-                    "Engine calculates MIN win probability at 64.2% based on V5 goalie adjustments.",
+                    "Engine calculates MIN win probability at 62.8% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 163 points."
                 ],
                 "best_angle": {
                     "play": "MIN MONEYLINE",
-                    "edge": "+11.8%"
+                    "edge": "+10.4%"
                 },
                 "gift_stats": {
                     "away": {
@@ -14759,7 +15016,7 @@
                     "rating": 0.59
                 }
             },
-            "game_score": 63
+            "game_score": 65
         },
         {
             "away": {
@@ -14767,21 +15024,21 @@
                 "record_overall": "26-5-3",
                 "record_split": "13-3-1",
                 "record_l10": "8-2-0",
-                "ml": "-120",
-                "proj": "3.2"
+                "ml": "-125",
+                "proj": "3.1"
             },
             "home": {
                 "name": "COL",
                 "record_overall": "21-9-4",
                 "record_split": "11-2-3",
                 "record_l10": "7-2-1",
-                "ml": "+100",
-                "proj": "2.8"
+                "ml": "+105",
+                "proj": "2.7"
             },
             "ou_total": "O/U 6.0",
-            "prob": "51.1%",
-            "home_win_prob": 48.9,
-            "away_win_prob": 51.1,
+            "prob": "52.1%",
+            "home_win_prob": 47.9,
+            "away_win_prob": 52.1,
             "predicted_winner": "CAR",
             "time": "9:00 PM EST",
             "tier": "NONE",
@@ -14839,17 +15096,17 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+-1.3%",
-            "ai_score": 3.2,
+            "edge": "+-0.3%",
+            "ai_score": 3.5,
             "details": {
                 "period_60": {
-                    "p1_winner": "CAR (43%)",
+                    "p1_winner": "CAR (44%)",
                     "p1_over_1_5": "52%",
                     "min_60_tie": "21%"
                 },
                 "period_scores": {
-                    "p1": "CAR 1.0 - COL 0.8",
-                    "p2": "CAR 1.1 - COL 1.0",
+                    "p1": "CAR 0.9 - COL 0.8",
+                    "p2": "CAR 1.1 - COL 0.9",
                     "p3": "CAR 1.1 - COL 1.0"
                 },
                 "recent_logs": {
@@ -14925,12 +15182,12 @@
                 },
                 "notes": [
                     "Goalie Edge: CAR starting Pyotr Kochetkov (Expected) vs COL starting Mackenzie Blackwood (Expected).",
-                    "Engine calculates CAR win probability at 51.1% based on V5 goalie adjustments.",
+                    "Engine calculates CAR win probability at 52.1% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 74 points."
                 ],
                 "best_angle": {
                     "play": "CAR MONEYLINE",
-                    "edge": "+-1.3%"
+                    "edge": "+-0.3%"
                 },
                 "gift_stats": {
                     "away": {
@@ -14993,7 +15250,7 @@
                     "rating": 1.04
                 }
             },
-            "game_score": 98
+            "game_score": 97
         },
         {
             "away": {
@@ -15001,7 +15258,7 @@
                 "record_overall": "15-12-7",
                 "record_split": "9-4-4",
                 "record_l10": "3-5-2",
-                "ml": "+154",
+                "ml": "+145",
                 "proj": "2.4"
             },
             "home": {
@@ -15009,13 +15266,13 @@
                 "record_overall": "19-8-8",
                 "record_split": "10-4-4",
                 "record_l10": "5-2-3",
-                "ml": "-185",
-                "proj": "3.7"
+                "ml": "-175",
+                "proj": "3.6"
             },
             "ou_total": "O/U 6.0",
-            "prob": "60.8%",
-            "home_win_prob": 60.8,
-            "away_win_prob": 39.2,
+            "prob": "59.6%",
+            "home_win_prob": 59.6,
+            "away_win_prob": 40.4,
             "predicted_winner": "VGK",
             "time": "10:00 PM EST",
             "tier": "NONE",
@@ -15073,18 +15330,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+8.4%",
-            "ai_score": 5.4,
+            "edge": "+7.2%",
+            "ai_score": 5.1,
             "details": {
                 "period_60": {
-                    "p1_winner": "VGK (52%)",
+                    "p1_winner": "VGK (51%)",
                     "p1_over_1_5": "51%",
                     "min_60_tie": "17%"
                 },
                 "period_scores": {
                     "p1": "NYI 0.7 - VGK 1.1",
                     "p2": "NYI 0.8 - VGK 1.3",
-                    "p3": "NYI 0.9 - VGK 1.3"
+                    "p3": "NYI 0.9 - VGK 1.2"
                 },
                 "recent_logs": {
                     "away": [
@@ -15220,12 +15477,12 @@
                 },
                 "notes": [
                     "Goalie Edge: NYI starting Ilya Sorokin (Expected) vs VGK starting Adin Hill (Expected).",
-                    "Engine calculates VGK win probability at 60.8% based on V5 goalie adjustments.",
+                    "Engine calculates VGK win probability at 59.6% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 121 points."
                 ],
                 "best_angle": {
                     "play": "VGK MONEYLINE",
-                    "edge": "+8.4%"
+                    "edge": "+7.2%"
                 },
                 "gift_stats": {
                     "away": {
@@ -15288,7 +15545,7 @@
                     "rating": 0.27
                 }
             },
-            "game_score": 67
+            "game_score": 68
         }
     ],
     "tomorrow": [
@@ -16087,7 +16344,68 @@
                             "score": "2-6"
                         }
                     ],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/17/26",
+                            "opp": "@NJD",
+                            "result": "L",
+                            "score": "1-2"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "@MIN",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/13/26",
+                            "opp": "vs ANA",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/09/26",
+                            "opp": "@DAL",
+                            "result": "L",
+                            "score": "0-3"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "vs FLA",
+                            "result": "L",
+                            "score": "1-2"
+                        },
+                        {
+                            "date": "11/30/26",
+                            "opp": "vs PHI",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "11/28/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "11/27/26",
+                            "opp": "@BOS",
+                            "result": "W",
+                            "score": "3-1"
+                        }
+                    ],
                     "h2h": []
                 },
                 "covers": {
@@ -16666,16 +16984,16 @@
                             "score": "3-2"
                         },
                         {
-                            "date": "04/14/26",
-                            "opp": "vs WSH",
-                            "result": "L",
-                            "score": "1-2"
+                            "date": "11/30/26",
+                            "opp": "@PIT",
+                            "result": "W",
+                            "score": "5-3"
                         },
                         {
-                            "date": "04/12/26",
-                            "opp": "vs BOS",
+                            "date": "11/27/26",
+                            "opp": "vs DET",
                             "result": "L",
-                            "score": "2-3"
+                            "score": "0-2"
                         }
                     ],
                     "h2h": []
@@ -17403,15 +17721,15 @@
         {
             "away": {
                 "name": "OTT",
-                "record_overall": "22-9-5",
+                "record_overall": "22-10-5",
                 "record_split": "10-6-1",
-                "record_l10": "6-2-2",
+                "record_l10": "5-3-2",
                 "ml": "+192",
                 "proj": "1.8"
             },
             "home": {
                 "name": "CHI",
-                "record_overall": "12-20-2",
+                "record_overall": "13-20-2",
                 "record_split": "8-8-1",
                 "record_l10": "4-6-0",
                 "ml": "-192",
@@ -19573,17 +19891,17 @@
         {
             "away": {
                 "name": "CHI",
-                "record_overall": "12-20-2",
-                "record_split": "4-12-1",
+                "record_overall": "13-20-2",
+                "record_split": "5-12-1",
                 "record_l10": "4-6-0",
                 "ml": "+295",
                 "proj": "1.3"
             },
             "home": {
                 "name": "OTT",
-                "record_overall": "22-9-5",
-                "record_split": "12-3-4",
-                "record_l10": "6-2-2",
+                "record_overall": "22-10-5",
+                "record_split": "12-4-4",
+                "record_l10": "5-3-2",
                 "ml": "-375",
                 "proj": "4.1"
             },
@@ -19749,21 +20067,21 @@
                 "record_overall": "17-16-3",
                 "record_split": "9-9-1",
                 "record_l10": "5-3-2",
-                "ml": "+160",
-                "proj": "2.5"
+                "ml": "+150",
+                "proj": "2.6"
             },
             "home": {
                 "name": "MIN",
                 "record_overall": "23-7-6",
                 "record_split": "9-2-3",
                 "record_l10": "5-4-1",
-                "ml": "-192",
-                "proj": "4.5"
+                "ml": "-180",
+                "proj": "4.4"
             },
             "ou_total": "O/U 7.0",
-            "prob": "64.2%",
-            "home_win_prob": 64.2,
-            "away_win_prob": 35.8,
+            "prob": "62.8%",
+            "home_win_prob": 62.8,
+            "away_win_prob": 37.2,
             "predicted_winner": "MIN",
             "time": "8:00 PM EST",
             "tier": "EDGE",
@@ -19821,18 +20139,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+11.8%",
-            "ai_score": 6.1,
+            "edge": "+10.4%",
+            "ai_score": 5.8,
             "details": {
                 "period_60": {
-                    "p1_winner": "MIN (55%)",
+                    "p1_winner": "MIN (53%)",
                     "p1_over_1_5": "58%",
-                    "min_60_tie": "15%"
+                    "min_60_tie": "16%"
                 },
                 "period_scores": {
                     "p1": "ANA 0.8 - MIN 1.3",
-                    "p2": "ANA 0.9 - MIN 1.6",
-                    "p3": "ANA 0.8 - MIN 1.6"
+                    "p2": "ANA 0.9 - MIN 1.5",
+                    "p3": "ANA 0.9 - MIN 1.6"
                 },
                 "recent_logs": {
                     "away": [
@@ -19907,12 +20225,12 @@
                 },
                 "notes": [
                     "Goalie Edge: ANA starting Lukas Dostal (Expected) vs MIN starting Jesper Wallstedt (Expected).",
-                    "Engine calculates MIN win probability at 64.2% based on V5 goalie adjustments.",
+                    "Engine calculates MIN win probability at 62.8% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 163 points."
                 ],
                 "best_angle": {
                     "play": "MIN MONEYLINE",
-                    "edge": "+11.8%"
+                    "edge": "+10.4%"
                 },
                 "gift_stats": {
                     "away": {
@@ -19975,7 +20293,7 @@
                     "rating": 0.59
                 }
             },
-            "game_score": 63
+            "game_score": 65
         }
     ],
     "power_rankings": [
@@ -20035,14 +20353,14 @@
             "rank": 5,
             "team": "OTT",
             "power": 0.59,
-            "overall": "22-9-5",
-            "l10": "6-2-2",
+            "overall": "22-10-5",
+            "l10": "5-3-2",
             "points": 49,
-            "gp": 36,
-            "gd": 19,
+            "gp": 37,
+            "gd": 15,
             "division": "A",
             "conference": "E",
-            "streak": "OT2"
+            "streak": "L1"
         },
         {
             "rank": 6,
@@ -20373,14 +20691,14 @@
             "rank": 31,
             "team": "CHI",
             "power": -1.19,
-            "overall": "12-20-2",
+            "overall": "13-20-2",
             "l10": "4-6-0",
-            "points": 26,
-            "gp": 34,
-            "gd": -49,
+            "points": 28,
+            "gp": 35,
+            "gd": -45,
             "division": "C",
             "conference": "W",
-            "streak": "L6"
+            "streak": "W1"
         },
         {
             "rank": 32,
