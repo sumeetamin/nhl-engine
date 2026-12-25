@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "timezone": "America/New_York",
-    "generated_at": "2026-12-25T16:59:03.875574+00:00",
+    "generated_at": "2026-12-25T21:15:07.526659+00:00",
     "games_by_date": {
         "2026-12-23": [],
         "2026-12-24": [],
@@ -1659,6 +1659,42 @@
                                 "opp": "@PIT",
                                 "result": "L",
                                 "score": "1-5"
+                            },
+                            {
+                                "date": "01/05/25",
+                                "opp": "vs PIT",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "11/07/24",
+                                "opp": "vs PIT",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "10/18/24",
+                                "opp": "@PIT",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "03/26/24",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
+                                "date": "01/13/24",
+                                "opp": "vs PIT",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/21/23",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "1-2"
                             }
                         ]
                     },
@@ -1831,9 +1867,168 @@
                         "p3": "DET 1.0 - NSH 1.4"
                     },
                     "recent_logs": {
-                        "away": [],
-                        "home": [],
-                        "h2h": []
+                        "away": [
+                            {
+                                "date": "12/22/26",
+                                "opp": "vs TOR",
+                                "result": "W",
+                                "score": "6-3"
+                            },
+                            {
+                                "date": "12/20/26",
+                                "opp": "vs TBL",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "@PHI",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/17/26",
+                                "opp": "@WSH",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "vs LAK",
+                                "result": "W",
+                                "score": "3-0"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "vs FLA",
+                                "result": "L",
+                                "score": "4-5"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "vs NYR",
+                                "result": "L",
+                                "score": "4-5"
+                            },
+                            {
+                                "date": "12/09/26",
+                                "opp": "@NJD",
+                                "result": "L",
+                                "score": "1-7"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "@BOS",
+                                "result": "L",
+                                "score": "3-6"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "vs COL",
+                                "result": "L",
+                                "score": "0-4"
+                            }
+                        ],
+                        "home": [
+                            {
+                                "date": "12/22/26",
+                                "opp": "vs WPG",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/20/26",
+                                "opp": "@NJD",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "@NYR",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "vs SEA",
+                                "result": "L",
+                                "score": "2-8"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "@SEA",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@VAN",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@CGY",
+                                "result": "L",
+                                "score": "5-6"
+                            },
+                            {
+                                "date": "12/06/26",
+                                "opp": "@STL",
+                                "result": "L",
+                                "score": "4-5"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "vs CBJ",
+                                "result": "L",
+                                "score": "1-2"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "vs CHI",
+                                "result": "W",
+                                "score": "6-0"
+                            }
+                        ],
+                        "h2h": [
+                            {
+                                "date": "03/02/26",
+                                "opp": "vs DET",
+                                "result": "L",
+                                "score": "2-4"
+                            },
+                            {
+                                "date": "11/26/25",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "6-3"
+                            },
+                            {
+                                "date": "10/19/24",
+                                "opp": "vs DET",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "10/12/24",
+                                "opp": "@DET",
+                                "result": "L",
+                                "score": "0-3"
+                            },
+                            {
+                                "date": "03/23/24",
+                                "opp": "vs DET",
+                                "result": "W",
+                                "score": "1-0"
+                            },
+                            {
+                                "date": "12/29/23",
+                                "opp": "@DET",
+                                "result": "L",
+                                "score": "4-5"
+                            }
+                        ]
                     },
                     "covers": {
                         "best_ml": "NSH ML",
@@ -5892,6 +6087,42 @@
                             "opp": "@PIT",
                             "result": "L",
                             "score": "1-5"
+                        },
+                        {
+                            "date": "01/05/25",
+                            "opp": "vs PIT",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "11/07/24",
+                            "opp": "vs PIT",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "10/18/24",
+                            "opp": "@PIT",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "03/26/24",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
+                            "date": "01/13/24",
+                            "opp": "vs PIT",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/21/23",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "1-2"
                         }
                     ]
                 },
@@ -6064,9 +6295,168 @@
                     "p3": "DET 1.0 - NSH 1.4"
                 },
                 "recent_logs": {
-                    "away": [],
-                    "home": [],
-                    "h2h": []
+                    "away": [
+                        {
+                            "date": "12/22/26",
+                            "opp": "vs TOR",
+                            "result": "W",
+                            "score": "6-3"
+                        },
+                        {
+                            "date": "12/20/26",
+                            "opp": "vs TBL",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "@PHI",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/17/26",
+                            "opp": "@WSH",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "vs LAK",
+                            "result": "W",
+                            "score": "3-0"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "vs FLA",
+                            "result": "L",
+                            "score": "4-5"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "vs NYR",
+                            "result": "L",
+                            "score": "4-5"
+                        },
+                        {
+                            "date": "12/09/26",
+                            "opp": "@NJD",
+                            "result": "L",
+                            "score": "1-7"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "@BOS",
+                            "result": "L",
+                            "score": "3-6"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "vs COL",
+                            "result": "L",
+                            "score": "0-4"
+                        }
+                    ],
+                    "home": [
+                        {
+                            "date": "12/22/26",
+                            "opp": "vs WPG",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/20/26",
+                            "opp": "@NJD",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "@NYR",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "vs SEA",
+                            "result": "L",
+                            "score": "2-8"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "@SEA",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@VAN",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@CGY",
+                            "result": "L",
+                            "score": "5-6"
+                        },
+                        {
+                            "date": "12/06/26",
+                            "opp": "@STL",
+                            "result": "L",
+                            "score": "4-5"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "vs CBJ",
+                            "result": "L",
+                            "score": "1-2"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "vs CHI",
+                            "result": "W",
+                            "score": "6-0"
+                        }
+                    ],
+                    "h2h": [
+                        {
+                            "date": "03/02/26",
+                            "opp": "vs DET",
+                            "result": "L",
+                            "score": "2-4"
+                        },
+                        {
+                            "date": "11/26/25",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "6-3"
+                        },
+                        {
+                            "date": "10/19/24",
+                            "opp": "vs DET",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "10/12/24",
+                            "opp": "@DET",
+                            "result": "L",
+                            "score": "0-3"
+                        },
+                        {
+                            "date": "03/23/24",
+                            "opp": "vs DET",
+                            "result": "W",
+                            "score": "1-0"
+                        },
+                        {
+                            "date": "12/29/23",
+                            "opp": "@DET",
+                            "result": "L",
+                            "score": "4-5"
+                        }
+                    ]
                 },
                 "covers": {
                     "best_ml": "NSH ML",
