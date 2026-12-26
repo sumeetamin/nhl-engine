@@ -1,7 +1,7 @@
 {
     "schema_version": 2,
     "timezone": "America/New_York",
-    "generated_at": "2026-12-26T11:22:14.362999+00:00",
+    "generated_at": "2026-12-26T16:01:26.511728+00:00",
     "games_by_date": {
         "2026-12-24": [],
         "2026-12-25": [],
@@ -12,7 +12,7 @@
                     "record_overall": "20-12-5",
                     "record_split": "9-7-2",
                     "record_l10": "3-4-3",
-                    "ml": "+106",
+                    "ml": "+105",
                     "proj": "3.0"
                 },
                 "home": {
@@ -24,9 +24,9 @@
                     "proj": "3.4"
                 },
                 "ou_total": "O/U 6.5",
-                "prob": "52.5%",
-                "home_win_prob": 52.5,
-                "away_win_prob": 47.5,
+                "prob": "52.3%",
+                "home_win_prob": 52.3,
+                "away_win_prob": 47.7,
                 "predicted_winner": "FLA",
                 "time": "6:00 PM EST",
                 "tier": "NONE",
@@ -84,11 +84,11 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+0.1%",
+                "edge": "+-0.1%",
                 "ai_score": 3.5,
                 "details": {
                     "period_60": {
-                        "p1_winner": "FLA (45%)",
+                        "p1_winner": "FLA (44%)",
                         "p1_over_1_5": "53%",
                         "min_60_tie": "21%"
                     },
@@ -292,12 +292,12 @@
                     },
                     "notes": [
                         "Goalie Edge: TBL starting Andrei Vasilevskiy (Expected) vs FLA starting Jacob Markstrom (Expected).",
-                        "Engine calculates FLA win probability at 52.5% based on V5 goalie adjustments.",
+                        "Engine calculates FLA win probability at 52.3% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 65 points."
                     ],
                     "best_angle": {
                         "play": "FLA MONEYLINE",
-                        "edge": "+0.1%"
+                        "edge": "+-0.1%"
                     },
                     "gift_stats": {
                         "away": {
@@ -368,7 +368,7 @@
                     "record_overall": "18-12-7",
                     "record_split": "10-4-4",
                     "record_l10": "5-3-2",
-                    "ml": "+116",
+                    "ml": "+115",
                     "proj": "2.8"
                 },
                 "home": {
@@ -380,9 +380,9 @@
                     "proj": "3.5"
                 },
                 "ou_total": "O/U 6.5",
-                "prob": "55.3%",
-                "home_win_prob": 55.3,
-                "away_win_prob": 44.7,
+                "prob": "55.2%",
+                "home_win_prob": 55.2,
+                "away_win_prob": 44.8,
                 "predicted_winner": "BOS",
                 "time": "7:00 PM EST",
                 "tier": "NONE",
@@ -440,8 +440,8 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+2.9%",
-                "ai_score": 4.2,
+                "edge": "+2.8%",
+                "ai_score": 4.1,
                 "details": {
                     "period_60": {
                         "p1_winner": "BOS (47%)",
@@ -642,12 +642,12 @@
                     },
                     "notes": [
                         "Goalie Edge: NYI starting Ilya Sorokin (Expected) vs BOS starting Jeremy Swayman (Expected).",
-                        "Engine calculates BOS win probability at 55.3% based on V5 goalie adjustments.",
+                        "Engine calculates BOS win probability at 55.2% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 40 points."
                     ],
                     "best_angle": {
                         "play": "BOS MONEYLINE",
-                        "edge": "+2.9%"
+                        "edge": "+2.8%"
                     },
                     "gift_stats": {
                         "away": {
@@ -1068,21 +1068,21 @@
                     "record_overall": "12-21-6",
                     "record_split": "6-7-4",
                     "record_l10": "1-7-2",
-                    "ml": "+163",
-                    "proj": "2.0"
+                    "ml": "+155",
+                    "proj": "2.1"
                 },
                 "home": {
                     "name": "MTL",
                     "record_overall": "18-12-8",
                     "record_split": "7-8-4",
                     "record_l10": "4-3-3",
-                    "ml": "-200",
-                    "proj": "3.7"
+                    "ml": "-186",
+                    "proj": "3.6"
                 },
                 "ou_total": "O/U 5.5",
-                "prob": "64.9%",
-                "home_win_prob": 64.9,
-                "away_win_prob": 35.1,
+                "prob": "63.7%",
+                "home_win_prob": 63.7,
+                "away_win_prob": 36.3,
                 "predicted_winner": "MTL",
                 "time": "7:00 PM EST",
                 "tier": "EDGE",
@@ -1140,18 +1140,18 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+12.5%",
-                "ai_score": 6.3,
+                "edge": "+11.3%",
+                "ai_score": 6.0,
                 "details": {
                     "period_60": {
-                        "p1_winner": "MTL (55%)",
+                        "p1_winner": "MTL (54%)",
                         "p1_over_1_5": "53%",
                         "min_60_tie": "15%"
                     },
                     "period_scores": {
                         "p1": "TOR 0.6 - MTL 1.1",
                         "p2": "TOR 0.7 - MTL 1.3",
-                        "p3": "TOR 0.7 - MTL 1.3"
+                        "p3": "TOR 0.8 - MTL 1.2"
                     },
                     "recent_logs": {
                         "away": [
@@ -1348,12 +1348,12 @@
                     },
                     "notes": [
                         "Goalie Edge: TOR starting Sergei Bobrovsky (Expected) vs MTL starting Jacob Fowler (Expected).",
-                        "Engine calculates MTL win probability at 64.9% based on V5 goalie adjustments.",
+                        "Engine calculates MTL win probability at 63.7% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 221 points."
                     ],
                     "best_angle": {
                         "play": "MTL MONEYLINE",
-                        "edge": "+12.5%"
+                        "edge": "+11.3%"
                     },
                     "gift_stats": {
                         "away": {
@@ -1416,7 +1416,7 @@
                         "rating": 0.14
                     }
                 },
-                "game_score": 50
+                "game_score": 51
             },
             {
                 "away": {
@@ -1780,21 +1780,21 @@
                     "record_overall": "14-18-5",
                     "record_split": "6-8-2",
                     "record_l10": "4-4-2",
-                    "ml": "+128",
-                    "proj": "2.9"
+                    "ml": "+118",
+                    "proj": "3.0"
                 },
                 "home": {
                     "name": "NSH",
                     "record_overall": "19-10-8",
                     "record_split": "8-6-4",
                     "record_l10": "5-3-2",
-                    "ml": "-150",
-                    "proj": "3.8"
+                    "ml": "-141",
+                    "proj": "3.7"
                 },
                 "ou_total": "O/U 6.5",
-                "prob": "56.9%",
-                "home_win_prob": 56.9,
-                "away_win_prob": 43.1,
+                "prob": "55.2%",
+                "home_win_prob": 55.2,
+                "away_win_prob": 44.8,
                 "predicted_winner": "NSH",
                 "time": "7:00 PM EST",
                 "tier": "NONE",
@@ -1852,18 +1852,18 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+4.5%",
-                "ai_score": 4.5,
+                "edge": "+2.8%",
+                "ai_score": 4.2,
                 "details": {
                     "period_60": {
-                        "p1_winner": "NSH (48%)",
+                        "p1_winner": "NSH (47%)",
                         "p1_over_1_5": "51%",
                         "min_60_tie": "19%"
                     },
                     "period_scores": {
                         "p1": "DET 0.9 - NSH 1.1",
                         "p2": "DET 1.0 - NSH 1.3",
-                        "p3": "DET 1.0 - NSH 1.4"
+                        "p3": "DET 1.1 - NSH 1.3"
                     },
                     "recent_logs": {
                         "away": [
@@ -2036,12 +2036,12 @@
                     },
                     "notes": [
                         "Goalie Edge: DET starting John Gibson (Expected) vs NSH starting Juuse Saros (Expected).",
-                        "Engine calculates NSH win probability at 56.9% based on V5 goalie adjustments.",
+                        "Engine calculates NSH win probability at 55.2% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 142 points."
                     ],
                     "best_angle": {
                         "play": "NSH MONEYLINE",
-                        "edge": "+4.5%"
+                        "edge": "+2.8%"
                     },
                     "gift_stats": {
                         "away": {
@@ -2104,7 +2104,7 @@
                         "rating": 0.1
                     }
                 },
-                "game_score": 58
+                "game_score": 59
             },
             {
                 "away": {
@@ -8735,7 +8735,7 @@
                 "record_overall": "20-12-5",
                 "record_split": "9-7-2",
                 "record_l10": "3-4-3",
-                "ml": "+106",
+                "ml": "+105",
                 "proj": "3.0"
             },
             "home": {
@@ -8747,9 +8747,9 @@
                 "proj": "3.4"
             },
             "ou_total": "O/U 6.5",
-            "prob": "52.5%",
-            "home_win_prob": 52.5,
-            "away_win_prob": 47.5,
+            "prob": "52.3%",
+            "home_win_prob": 52.3,
+            "away_win_prob": 47.7,
             "predicted_winner": "FLA",
             "time": "6:00 PM EST",
             "tier": "NONE",
@@ -8807,11 +8807,11 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+0.1%",
+            "edge": "+-0.1%",
             "ai_score": 3.5,
             "details": {
                 "period_60": {
-                    "p1_winner": "FLA (45%)",
+                    "p1_winner": "FLA (44%)",
                     "p1_over_1_5": "53%",
                     "min_60_tie": "21%"
                 },
@@ -9015,12 +9015,12 @@
                 },
                 "notes": [
                     "Goalie Edge: TBL starting Andrei Vasilevskiy (Expected) vs FLA starting Jacob Markstrom (Expected).",
-                    "Engine calculates FLA win probability at 52.5% based on V5 goalie adjustments.",
+                    "Engine calculates FLA win probability at 52.3% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 65 points."
                 ],
                 "best_angle": {
                     "play": "FLA MONEYLINE",
-                    "edge": "+0.1%"
+                    "edge": "+-0.1%"
                 },
                 "gift_stats": {
                     "away": {
@@ -9091,7 +9091,7 @@
                 "record_overall": "18-12-7",
                 "record_split": "10-4-4",
                 "record_l10": "5-3-2",
-                "ml": "+116",
+                "ml": "+115",
                 "proj": "2.8"
             },
             "home": {
@@ -9103,9 +9103,9 @@
                 "proj": "3.5"
             },
             "ou_total": "O/U 6.5",
-            "prob": "55.3%",
-            "home_win_prob": 55.3,
-            "away_win_prob": 44.7,
+            "prob": "55.2%",
+            "home_win_prob": 55.2,
+            "away_win_prob": 44.8,
             "predicted_winner": "BOS",
             "time": "7:00 PM EST",
             "tier": "NONE",
@@ -9163,8 +9163,8 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+2.9%",
-            "ai_score": 4.2,
+            "edge": "+2.8%",
+            "ai_score": 4.1,
             "details": {
                 "period_60": {
                     "p1_winner": "BOS (47%)",
@@ -9365,12 +9365,12 @@
                 },
                 "notes": [
                     "Goalie Edge: NYI starting Ilya Sorokin (Expected) vs BOS starting Jeremy Swayman (Expected).",
-                    "Engine calculates BOS win probability at 55.3% based on V5 goalie adjustments.",
+                    "Engine calculates BOS win probability at 55.2% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 40 points."
                 ],
                 "best_angle": {
                     "play": "BOS MONEYLINE",
-                    "edge": "+2.9%"
+                    "edge": "+2.8%"
                 },
                 "gift_stats": {
                     "away": {
@@ -9791,21 +9791,21 @@
                 "record_overall": "12-21-6",
                 "record_split": "6-7-4",
                 "record_l10": "1-7-2",
-                "ml": "+163",
-                "proj": "2.0"
+                "ml": "+155",
+                "proj": "2.1"
             },
             "home": {
                 "name": "MTL",
                 "record_overall": "18-12-8",
                 "record_split": "7-8-4",
                 "record_l10": "4-3-3",
-                "ml": "-200",
-                "proj": "3.7"
+                "ml": "-186",
+                "proj": "3.6"
             },
             "ou_total": "O/U 5.5",
-            "prob": "64.9%",
-            "home_win_prob": 64.9,
-            "away_win_prob": 35.1,
+            "prob": "63.7%",
+            "home_win_prob": 63.7,
+            "away_win_prob": 36.3,
             "predicted_winner": "MTL",
             "time": "7:00 PM EST",
             "tier": "EDGE",
@@ -9863,18 +9863,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+12.5%",
-            "ai_score": 6.3,
+            "edge": "+11.3%",
+            "ai_score": 6.0,
             "details": {
                 "period_60": {
-                    "p1_winner": "MTL (55%)",
+                    "p1_winner": "MTL (54%)",
                     "p1_over_1_5": "53%",
                     "min_60_tie": "15%"
                 },
                 "period_scores": {
                     "p1": "TOR 0.6 - MTL 1.1",
                     "p2": "TOR 0.7 - MTL 1.3",
-                    "p3": "TOR 0.7 - MTL 1.3"
+                    "p3": "TOR 0.8 - MTL 1.2"
                 },
                 "recent_logs": {
                     "away": [
@@ -10071,12 +10071,12 @@
                 },
                 "notes": [
                     "Goalie Edge: TOR starting Sergei Bobrovsky (Expected) vs MTL starting Jacob Fowler (Expected).",
-                    "Engine calculates MTL win probability at 64.9% based on V5 goalie adjustments.",
+                    "Engine calculates MTL win probability at 63.7% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 221 points."
                 ],
                 "best_angle": {
                     "play": "MTL MONEYLINE",
-                    "edge": "+12.5%"
+                    "edge": "+11.3%"
                 },
                 "gift_stats": {
                     "away": {
@@ -10139,7 +10139,7 @@
                     "rating": 0.14
                 }
             },
-            "game_score": 50
+            "game_score": 51
         },
         {
             "away": {
@@ -10503,21 +10503,21 @@
                 "record_overall": "14-18-5",
                 "record_split": "6-8-2",
                 "record_l10": "4-4-2",
-                "ml": "+128",
-                "proj": "2.9"
+                "ml": "+118",
+                "proj": "3.0"
             },
             "home": {
                 "name": "NSH",
                 "record_overall": "19-10-8",
                 "record_split": "8-6-4",
                 "record_l10": "5-3-2",
-                "ml": "-150",
-                "proj": "3.8"
+                "ml": "-141",
+                "proj": "3.7"
             },
             "ou_total": "O/U 6.5",
-            "prob": "56.9%",
-            "home_win_prob": 56.9,
-            "away_win_prob": 43.1,
+            "prob": "55.2%",
+            "home_win_prob": 55.2,
+            "away_win_prob": 44.8,
             "predicted_winner": "NSH",
             "time": "7:00 PM EST",
             "tier": "NONE",
@@ -10575,18 +10575,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+4.5%",
-            "ai_score": 4.5,
+            "edge": "+2.8%",
+            "ai_score": 4.2,
             "details": {
                 "period_60": {
-                    "p1_winner": "NSH (48%)",
+                    "p1_winner": "NSH (47%)",
                     "p1_over_1_5": "51%",
                     "min_60_tie": "19%"
                 },
                 "period_scores": {
                     "p1": "DET 0.9 - NSH 1.1",
                     "p2": "DET 1.0 - NSH 1.3",
-                    "p3": "DET 1.0 - NSH 1.4"
+                    "p3": "DET 1.1 - NSH 1.3"
                 },
                 "recent_logs": {
                     "away": [
@@ -10759,12 +10759,12 @@
                 },
                 "notes": [
                     "Goalie Edge: DET starting John Gibson (Expected) vs NSH starting Juuse Saros (Expected).",
-                    "Engine calculates NSH win probability at 56.9% based on V5 goalie adjustments.",
+                    "Engine calculates NSH win probability at 55.2% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 142 points."
                 ],
                 "best_angle": {
                     "play": "NSH MONEYLINE",
-                    "edge": "+4.5%"
+                    "edge": "+2.8%"
                 },
                 "gift_stats": {
                     "away": {
@@ -10827,7 +10827,7 @@
                     "rating": 0.1
                 }
             },
-            "game_score": 58
+            "game_score": 59
         },
         {
             "away": {
@@ -17812,21 +17812,21 @@
                 "record_overall": "12-21-6",
                 "record_split": "6-7-4",
                 "record_l10": "1-7-2",
-                "ml": "+163",
-                "proj": "2.0"
+                "ml": "+155",
+                "proj": "2.1"
             },
             "home": {
                 "name": "MTL",
                 "record_overall": "18-12-8",
                 "record_split": "7-8-4",
                 "record_l10": "4-3-3",
-                "ml": "-200",
-                "proj": "3.7"
+                "ml": "-186",
+                "proj": "3.6"
             },
             "ou_total": "O/U 5.5",
-            "prob": "64.9%",
-            "home_win_prob": 64.9,
-            "away_win_prob": 35.1,
+            "prob": "63.7%",
+            "home_win_prob": 63.7,
+            "away_win_prob": 36.3,
             "predicted_winner": "MTL",
             "time": "7:00 PM EST",
             "tier": "EDGE",
@@ -17884,18 +17884,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+12.5%",
-            "ai_score": 6.3,
+            "edge": "+11.3%",
+            "ai_score": 6.0,
             "details": {
                 "period_60": {
-                    "p1_winner": "MTL (55%)",
+                    "p1_winner": "MTL (54%)",
                     "p1_over_1_5": "53%",
                     "min_60_tie": "15%"
                 },
                 "period_scores": {
                     "p1": "TOR 0.6 - MTL 1.1",
                     "p2": "TOR 0.7 - MTL 1.3",
-                    "p3": "TOR 0.7 - MTL 1.3"
+                    "p3": "TOR 0.8 - MTL 1.2"
                 },
                 "recent_logs": {
                     "away": [
@@ -18092,12 +18092,12 @@
                 },
                 "notes": [
                     "Goalie Edge: TOR starting Sergei Bobrovsky (Expected) vs MTL starting Jacob Fowler (Expected).",
-                    "Engine calculates MTL win probability at 64.9% based on V5 goalie adjustments.",
+                    "Engine calculates MTL win probability at 63.7% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 221 points."
                 ],
                 "best_angle": {
                     "play": "MTL MONEYLINE",
-                    "edge": "+12.5%"
+                    "edge": "+11.3%"
                 },
                 "gift_stats": {
                     "away": {
@@ -18160,7 +18160,7 @@
                     "rating": 0.14
                 }
             },
-            "game_score": 50
+            "game_score": 51
         },
         {
             "away": {
