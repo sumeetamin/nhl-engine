@@ -1,11 +1,11 @@
 {
     "all_time": {
         "ml": {
-            "wins": 4,
-            "losses": 8,
+            "wins": 7,
+            "losses": 5,
             "pushes": 0,
-            "units": "-5.26",
-            "win_rate": "33.3%"
+            "units": "-0.65",
+            "win_rate": "58.3%"
         },
         "spread": {
             "wins": 0,
@@ -15,27 +15,27 @@
             "win_rate": "0%"
         },
         "ou": {
-            "wins": 6,
+            "wins": 5,
             "losses": 5,
-            "pushes": 1,
-            "units": "0.46",
-            "win_rate": "54.5%"
+            "pushes": 2,
+            "units": "-0.45",
+            "win_rate": "50.0%"
         },
         "overall": {
-            "wins": 10,
-            "losses": 13,
-            "pushes": 13,
-            "units": "-4.8",
-            "win_rate": "43.5%"
+            "wins": 12,
+            "losses": 10,
+            "pushes": 14,
+            "units": "-1.1",
+            "win_rate": "54.5%"
         }
     },
     "this_month": {
         "ml": {
-            "wins": 4,
-            "losses": 7,
+            "wins": 7,
+            "losses": 4,
             "pushes": 0,
-            "units": "-4.26",
-            "win_rate": "36.4%"
+            "units": "0.35",
+            "win_rate": "63.6%"
         },
         "spread": {
             "wins": 0,
@@ -45,27 +45,27 @@
             "win_rate": "0%"
         },
         "ou": {
-            "wins": 6,
+            "wins": 5,
             "losses": 5,
-            "pushes": 0,
-            "units": "0.46",
-            "win_rate": "54.5%"
+            "pushes": 1,
+            "units": "-0.45",
+            "win_rate": "50.0%"
         },
         "overall": {
-            "wins": 10,
-            "losses": 12,
-            "pushes": 11,
-            "units": "-3.8",
-            "win_rate": "45.5%"
+            "wins": 12,
+            "losses": 9,
+            "pushes": 12,
+            "units": "-0.1",
+            "win_rate": "57.1%"
         }
     },
     "this_week": {
         "ml": {
-            "wins": 4,
-            "losses": 7,
+            "wins": 7,
+            "losses": 4,
             "pushes": 0,
-            "units": "-4.26",
-            "win_rate": "36.4%"
+            "units": "0.35",
+            "win_rate": "63.6%"
         },
         "spread": {
             "wins": 0,
@@ -75,27 +75,27 @@
             "win_rate": "0%"
         },
         "ou": {
-            "wins": 6,
+            "wins": 5,
             "losses": 5,
-            "pushes": 0,
-            "units": "0.46",
-            "win_rate": "54.5%"
+            "pushes": 1,
+            "units": "-0.45",
+            "win_rate": "50.0%"
         },
         "overall": {
-            "wins": 10,
-            "losses": 12,
-            "pushes": 11,
-            "units": "-3.8",
-            "win_rate": "45.5%"
+            "wins": 12,
+            "losses": 9,
+            "pushes": 12,
+            "units": "-0.1",
+            "win_rate": "57.1%"
         }
     },
     "yesterday": {
         "ml": {
-            "wins": 4,
-            "losses": 7,
+            "wins": 7,
+            "losses": 4,
             "pushes": 0,
-            "units": "-4.26",
-            "win_rate": "36.4%"
+            "units": "0.35",
+            "win_rate": "63.6%"
         },
         "spread": {
             "wins": 0,
@@ -105,18 +105,18 @@
             "win_rate": "0%"
         },
         "ou": {
-            "wins": 6,
+            "wins": 5,
             "losses": 5,
-            "pushes": 0,
-            "units": "0.46",
-            "win_rate": "54.5%"
+            "pushes": 1,
+            "units": "-0.45",
+            "win_rate": "50.0%"
         },
         "overall": {
-            "wins": 10,
-            "losses": 12,
-            "pushes": 11,
-            "units": "-3.8",
-            "win_rate": "45.5%"
+            "wins": 12,
+            "losses": 9,
+            "pushes": 12,
+            "units": "-0.1",
+            "win_rate": "57.1%"
         }
     }
 }
