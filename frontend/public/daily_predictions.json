@@ -1,13 +1,13 @@
 {
     "schema_version": 2,
     "timezone": "America/New_York",
-    "generated_at": "2026-12-31T17:40:58.580325+00:00",
+    "generated_at": "2026-12-31T21:49:16.064959+00:00",
     "games_by_date": {
         "2026-12-29": [
             {
                 "away": {
                     "name": "CBJ",
-                    "record_overall": "19-18-2",
+                    "record_overall": "19-19-2",
                     "record_split": "9-9-0",
                     "record_l10": "5-4-1",
                     "ml": "+114",
@@ -15,9 +15,9 @@
                 },
                 "home": {
                     "name": "MTL",
-                    "record_overall": "20-13-8",
+                    "record_overall": "21-13-8",
                     "record_split": "9-9-4",
-                    "record_l10": "5-2-3",
+                    "record_l10": "6-1-3",
                     "ml": "-135",
                     "proj": "3.8"
                 },
@@ -98,6 +98,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "3-8"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@MTL",
                                 "result": "W",
@@ -150,15 +156,15 @@
                                 "opp": "@NYR",
                                 "result": "L",
                                 "score": "1-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "2-5"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "12/31/26",
+                                "opp": "@TBL",
+                                "result": "W",
+                                "score": "4-1"
+                            },
                             {
                                 "date": "12/29/26",
                                 "opp": "vs CBJ",
@@ -212,12 +218,6 @@
                                 "opp": "vs ANA",
                                 "result": "L",
                                 "score": "3-4"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs VGK",
-                                "result": "L",
-                                "score": "3-5"
                             }
                         ],
                         "h2h": [
@@ -365,8 +365,8 @@
                 },
                 "home": {
                     "name": "OTT",
-                    "record_overall": "24-11-5",
-                    "record_split": "13-4-4",
+                    "record_overall": "25-11-5",
+                    "record_split": "14-4-4",
                     "record_l10": "6-2-2",
                     "ml": "-155",
                     "proj": "3.3"
@@ -510,6 +510,12 @@
                         ],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs PIT",
+                                "result": "W",
+                                "score": "6-3"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs DAL",
                                 "result": "W",
@@ -562,12 +568,6 @@
                                 "opp": "@MTL",
                                 "result": "W",
                                 "score": "2-1"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs TBL",
-                                "result": "W",
-                                "score": "4-0"
                             }
                         ],
                         "h2h": [
@@ -697,9 +697,9 @@
                 },
                 "home": {
                     "name": "TBL",
-                    "record_overall": "20-14-6",
-                    "record_split": "11-5-4",
-                    "record_l10": "3-4-3",
+                    "record_overall": "20-15-6",
+                    "record_split": "11-6-4",
+                    "record_l10": "3-5-2",
                     "ml": "-125",
                     "proj": "3.5"
                 },
@@ -842,6 +842,12 @@
                         ],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs MTL",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs NSH",
                                 "result": "L",
@@ -894,12 +900,6 @@
                                 "opp": "@STL",
                                 "result": "W",
                                 "score": "7-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs PIT",
-                                "result": "L",
-                                "score": "1-2"
                             }
                         ],
                         "h2h": [
@@ -1045,9 +1045,9 @@
             {
                 "away": {
                     "name": "DET",
-                    "record_overall": "15-20-5",
+                    "record_overall": "15-21-5",
                     "record_split": "7-10-2",
-                    "record_l10": "5-3-2",
+                    "record_l10": "5-4-1",
                     "ml": "+130",
                     "proj": "2.6"
                 },
@@ -1136,6 +1136,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs CAR",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@NYR",
                                 "result": "L",
@@ -1186,12 +1192,6 @@
                             {
                                 "date": "12/12/26",
                                 "opp": "vs FLA",
-                                "result": "L",
-                                "score": "4-5"
-                            },
-                            {
-                                "date": "12/11/26",
-                                "opp": "vs NYR",
                                 "result": "L",
                                 "score": "4-5"
                             }
@@ -1395,17 +1395,17 @@
             {
                 "away": {
                     "name": "CAR",
-                    "record_overall": "30-6-3",
-                    "record_split": "15-4-1",
+                    "record_overall": "31-6-3",
+                    "record_split": "16-4-1",
                     "record_l10": "8-2-0",
                     "ml": "-225",
                     "proj": "4.6"
                 },
                 "home": {
                     "name": "PIT",
-                    "record_overall": "15-21-3",
+                    "record_overall": "15-22-3",
                     "record_split": "9-10-2",
-                    "record_l10": "5-4-1",
+                    "record_l10": "4-5-1",
                     "ml": "+185",
                     "proj": "2.2"
                 },
@@ -1486,6 +1486,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "5-3"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@PIT",
                                 "result": "W",
@@ -1538,15 +1544,15 @@
                                 "opp": "vs NYI",
                                 "result": "W",
                                 "score": "3-2"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs NYR",
-                                "result": "W",
-                                "score": "6-0"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "12/31/26",
+                                "opp": "@OTT",
+                                "result": "L",
+                                "score": "3-6"
+                            },
                             {
                                 "date": "12/29/26",
                                 "opp": "vs CAR",
@@ -1600,15 +1606,70 @@
                                 "opp": "vs CHI",
                                 "result": "W",
                                 "score": "5-3"
-                            },
-                            {
-                                "date": "12/06/26",
-                                "opp": "vs SJS",
-                                "result": "W",
-                                "score": "3-2"
                             }
                         ],
-                        "h2h": []
+                        "h2h": [
+                            {
+                                "date": "03/22/26",
+                                "opp": "vs CAR",
+                                "result": "L",
+                                "score": "1-5"
+                            },
+                            {
+                                "date": "03/18/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "5-6"
+                            },
+                            {
+                                "date": "03/10/26",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "4-5"
+                            },
+                            {
+                                "date": "12/30/25",
+                                "opp": "vs CAR",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "01/05/25",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "11/07/24",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "1-5"
+                            },
+                            {
+                                "date": "10/18/24",
+                                "opp": "vs CAR",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
+                                "date": "03/26/24",
+                                "opp": "vs CAR",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "01/13/24",
+                                "opp": "@CAR",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/21/23",
+                                "opp": "vs CAR",
+                                "result": "W",
+                                "score": "2-1"
+                            }
+                        ]
                     },
                     "covers": {
                         "best_ml": "CAR ML",
@@ -1779,9 +1840,186 @@
                         "p3": "VGK 1.4 - CHI 0.8"
                     },
                     "recent_logs": {
-                        "away": [],
-                        "home": [],
-                        "h2h": []
+                        "away": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "@CHI",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/28/26",
+                                "opp": "@MIN",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "@SJS",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@ANA",
+                                "result": "L",
+                                "score": "1-3"
+                            },
+                            {
+                                "date": "12/21/26",
+                                "opp": "vs CAR",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "vs NYI",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/16/26",
+                                "opp": "vs SJS",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "@TOR",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@OTT",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@MTL",
+                                "result": "W",
+                                "score": "5-3"
+                            }
+                        ],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "vs VGK",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/27/26",
+                                "opp": "vs PHI",
+                                "result": "W",
+                                "score": "3-1"
+                            },
+                            {
+                                "date": "12/20/26",
+                                "opp": "vs OTT",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "@OTT",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "vs UTA",
+                                "result": "L",
+                                "score": "1-7"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@WPG",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
+                                "date": "12/06/26",
+                                "opp": "vs EDM",
+                                "result": "L",
+                                "score": "2-4"
+                            },
+                            {
+                                "date": "12/04/26",
+                                "opp": "@STL",
+                                "result": "L",
+                                "score": "0-3"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "@NSH",
+                                "result": "L",
+                                "score": "0-6"
+                            }
+                        ],
+                        "h2h": [
+                            {
+                                "date": "03/14/26",
+                                "opp": "@VGK",
+                                "result": "L",
+                                "score": "0-4"
+                            },
+                            {
+                                "date": "01/04/26",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/02/25",
+                                "opp": "@VGK",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "03/28/25",
+                                "opp": "vs VGK",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
+                                "date": "02/27/25",
+                                "opp": "@VGK",
+                                "result": "L",
+                                "score": "5-7"
+                            },
+                            {
+                                "date": "01/18/25",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "5-3"
+                            },
+                            {
+                                "date": "04/16/24",
+                                "opp": "@VGK",
+                                "result": "L",
+                                "score": "1-3"
+                            },
+                            {
+                                "date": "10/27/23",
+                                "opp": "@VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "10/21/23",
+                                "opp": "vs VGK",
+                                "result": "L",
+                                "score": "3-5"
+                            }
+                        ]
                     },
                     "covers": {
                         "best_ml": "VGK ML",
@@ -1952,8 +2190,130 @@
                         "p3": "SJS 1.1 - CGY 1.2"
                     },
                     "recent_logs": {
-                        "away": [],
-                        "home": [],
+                        "away": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "@CGY",
+                                "result": "L",
+                                "score": "1-5"
+                            },
+                            {
+                                "date": "12/28/26",
+                                "opp": "@WPG",
+                                "result": "W",
+                                "score": "5-0"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@SEA",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/19/26",
+                                "opp": "@VAN",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "12/16/26",
+                                "opp": "@VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/14/26",
+                                "opp": "vs VAN",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "vs LAK",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/09/26",
+                                "opp": "@LAK",
+                                "result": "L",
+                                "score": "3-6"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "vs SEA",
+                                "result": "W",
+                                "score": "5-4"
+                            }
+                        ],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "vs SJS",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "vs VAN",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@DAL",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/19/26",
+                                "opp": "@FLA",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
+                                "date": "12/17/26",
+                                "opp": "@TBL",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "@BUF",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "@PHI",
+                                "result": "L",
+                                "score": "0-4"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@NYI",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "vs NSH",
+                                "result": "W",
+                                "score": "6-5"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "3-10"
+                            }
+                        ],
                         "h2h": []
                     },
                     "covers": {
@@ -2730,8 +3090,8 @@
             {
                 "away": {
                     "name": "WSH",
-                    "record_overall": "22-15-0",
-                    "record_split": "11-6-0",
+                    "record_overall": "23-15-0",
+                    "record_split": "12-6-0",
                     "record_l10": "8-2-0",
                     "ml": "-142",
                     "proj": "3.3"
@@ -3597,16 +3957,16 @@
             {
                 "away": {
                     "name": "PIT",
-                    "record_overall": "15-21-3",
-                    "record_split": "6-11-1",
-                    "record_l10": "5-4-1",
+                    "record_overall": "15-22-3",
+                    "record_split": "6-12-1",
+                    "record_l10": "4-5-1",
                     "ml": "+170",
                     "proj": "2.1"
                 },
                 "home": {
                     "name": "OTT",
-                    "record_overall": "24-11-5",
-                    "record_split": "13-4-4",
+                    "record_overall": "25-11-5",
+                    "record_split": "14-4-4",
                     "record_l10": "6-2-2",
                     "ml": "-205",
                     "proj": "3.9"
@@ -3688,6 +4048,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "@OTT",
+                                "result": "L",
+                                "score": "3-6"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs CAR",
                                 "result": "L",
@@ -3740,15 +4106,15 @@
                                 "opp": "vs CHI",
                                 "result": "W",
                                 "score": "5-3"
-                            },
-                            {
-                                "date": "12/06/26",
-                                "opp": "vs SJS",
-                                "result": "W",
-                                "score": "3-2"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "12/31/26",
+                                "opp": "vs PIT",
+                                "result": "W",
+                                "score": "6-3"
+                            },
                             {
                                 "date": "12/29/26",
                                 "opp": "vs DAL",
@@ -3802,12 +4168,6 @@
                                 "opp": "@MTL",
                                 "result": "W",
                                 "score": "2-1"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs TBL",
-                                "result": "W",
-                                "score": "4-0"
                             }
                         ],
                         "h2h": []
@@ -3892,17 +4252,17 @@
             {
                 "away": {
                     "name": "CAR",
-                    "record_overall": "30-6-3",
-                    "record_split": "15-4-1",
+                    "record_overall": "31-6-3",
+                    "record_split": "16-4-1",
                     "record_l10": "8-2-0",
                     "ml": "-290",
                     "proj": "4.9"
                 },
                 "home": {
                     "name": "DET",
-                    "record_overall": "15-20-5",
-                    "record_split": "8-10-3",
-                    "record_l10": "5-3-2",
+                    "record_overall": "15-21-5",
+                    "record_split": "8-11-3",
+                    "record_l10": "5-4-1",
                     "ml": "+235",
                     "proj": "1.9"
                 },
@@ -3983,6 +4343,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "5-3"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@PIT",
                                 "result": "W",
@@ -4035,15 +4401,15 @@
                                 "opp": "vs NYI",
                                 "result": "W",
                                 "score": "3-2"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs NYR",
-                                "result": "W",
-                                "score": "6-0"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "12/31/26",
+                                "opp": "vs CAR",
+                                "result": "L",
+                                "score": "3-5"
+                            },
                             {
                                 "date": "12/29/26",
                                 "opp": "@NYR",
@@ -4095,12 +4461,6 @@
                             {
                                 "date": "12/12/26",
                                 "opp": "vs FLA",
-                                "result": "L",
-                                "score": "4-5"
-                            },
-                            {
-                                "date": "12/11/26",
-                                "opp": "vs NYR",
                                 "result": "L",
                                 "score": "4-5"
                             }
@@ -4187,17 +4547,17 @@
             {
                 "away": {
                     "name": "MTL",
-                    "record_overall": "20-13-8",
-                    "record_split": "11-4-4",
-                    "record_l10": "5-2-3",
+                    "record_overall": "21-13-8",
+                    "record_split": "12-4-4",
+                    "record_l10": "6-1-3",
                     "ml": "-112",
                     "proj": "3.5"
                 },
                 "home": {
                     "name": "TBL",
-                    "record_overall": "20-14-6",
-                    "record_split": "11-5-4",
-                    "record_l10": "3-4-3",
+                    "record_overall": "20-15-6",
+                    "record_split": "11-6-4",
+                    "record_l10": "3-5-2",
                     "ml": "-108",
                     "proj": "3.1"
                 },
@@ -4278,6 +4638,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "@TBL",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs CBJ",
                                 "result": "L",
@@ -4330,15 +4696,15 @@
                                 "opp": "vs ANA",
                                 "result": "L",
                                 "score": "3-4"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs VGK",
-                                "result": "L",
-                                "score": "3-5"
                             }
                         ],
                         "home": [
+                            {
+                                "date": "12/31/26",
+                                "opp": "vs MTL",
+                                "result": "L",
+                                "score": "1-4"
+                            },
                             {
                                 "date": "12/29/26",
                                 "opp": "vs NSH",
@@ -4392,12 +4758,6 @@
                                 "opp": "@STL",
                                 "result": "W",
                                 "score": "7-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs PIT",
-                                "result": "L",
-                                "score": "1-2"
                             }
                         ],
                         "h2h": []
@@ -4482,16 +4842,16 @@
             {
                 "away": {
                     "name": "WSH",
-                    "record_overall": "22-15-0",
-                    "record_split": "11-6-0",
+                    "record_overall": "23-15-0",
+                    "record_split": "12-6-0",
                     "record_l10": "8-2-0",
                     "ml": "-112",
                     "proj": "3.7"
                 },
                 "home": {
                     "name": "CBJ",
-                    "record_overall": "19-18-2",
-                    "record_split": "10-9-2",
+                    "record_overall": "19-19-2",
+                    "record_split": "10-10-2",
                     "record_l10": "5-4-1",
                     "ml": "-108",
                     "proj": "3.3"
@@ -4574,6 +4934,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "3-8"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@MTL",
                                 "result": "W",
@@ -4626,12 +4992,6 @@
                                 "opp": "@NYR",
                                 "result": "L",
                                 "score": "1-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "2-5"
                             }
                         ],
                         "h2h": []
@@ -4806,7 +5166,68 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "@CHI",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/28/26",
+                                "opp": "@MIN",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "@SJS",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@ANA",
+                                "result": "L",
+                                "score": "1-3"
+                            },
+                            {
+                                "date": "12/21/26",
+                                "opp": "vs CAR",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "vs NYI",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/16/26",
+                                "opp": "vs SJS",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "@TOR",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@OTT",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@MTL",
+                                "result": "W",
+                                "score": "5-3"
+                            }
+                        ],
                         "h2h": []
                     },
                     "covers": {
@@ -4892,7 +5313,7 @@
                     "record_overall": "23-10-5",
                     "record_split": "10-8-1",
                     "record_l10": "5-3-2",
-                    "ml": "-130",
+                    "ml": "-135",
                     "proj": "3.1"
                 },
                 "home": {
@@ -4900,13 +5321,13 @@
                     "record_overall": "21-15-5",
                     "record_split": "11-3-3",
                     "record_l10": "5-3-2",
-                    "ml": "+110",
-                    "proj": "2.6"
+                    "ml": "+114",
+                    "proj": "2.5"
                 },
                 "ou_total": "O/U 5.5",
-                "prob": "54.5%",
-                "home_win_prob": 45.5,
-                "away_win_prob": 54.5,
+                "prob": "55.3%",
+                "home_win_prob": 44.7,
+                "away_win_prob": 55.3,
                 "predicted_winner": "COL",
                 "time": "6:00 PM EST",
                 "tier": "NONE",
@@ -4964,18 +5385,18 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+2.1%",
-                "ai_score": 4.0,
+                "edge": "+2.9%",
+                "ai_score": 4.2,
                 "details": {
                     "period_60": {
-                        "p1_winner": "COL (46%)",
+                        "p1_winner": "COL (47%)",
                         "p1_over_1_5": "55%",
-                        "min_60_tie": "20%"
+                        "min_60_tie": "19%"
                     },
                     "period_scores": {
                         "p1": "COL 0.9 - UTA 0.8",
                         "p2": "COL 1.1 - UTA 0.9",
-                        "p3": "COL 1.1 - UTA 0.9"
+                        "p3": "COL 1.1 - UTA 0.8"
                     },
                     "recent_logs": {
                         "away": [],
@@ -4989,12 +5410,12 @@
                     },
                     "notes": [
                         "Goalie Edge: COL starting Mackenzie Blackwood (Expected) vs UTA starting Karel Vejmelka (Expected).",
-                        "Engine calculates COL win probability at 54.5% based on V5 goalie adjustments.",
+                        "Engine calculates COL win probability at 55.3% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 22 points."
                     ],
                     "best_angle": {
                         "play": "COL MONEYLINE",
-                        "edge": "+2.1%"
+                        "edge": "+2.9%"
                     },
                     "gift_stats": {
                         "away": {
@@ -5057,7 +5478,7 @@
                         "rating": -0.06
                     }
                 },
-                "game_score": 79
+                "game_score": 78
             },
             {
                 "away": {
@@ -5152,7 +5573,68 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "vs SJS",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "vs VAN",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@DAL",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/19/26",
+                                "opp": "@FLA",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
+                                "date": "12/17/26",
+                                "opp": "@TBL",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "@BUF",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "@PHI",
+                                "result": "L",
+                                "score": "0-4"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@NYI",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "vs NSH",
+                                "result": "W",
+                                "score": "6-5"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "3-10"
+                            }
+                        ],
                         "h2h": []
                     },
                     "covers": {
@@ -5856,7 +6338,68 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "vs VGK",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/27/26",
+                                "opp": "vs PHI",
+                                "result": "W",
+                                "score": "3-1"
+                            },
+                            {
+                                "date": "12/20/26",
+                                "opp": "vs OTT",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "@OTT",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "vs UTA",
+                                "result": "L",
+                                "score": "1-7"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@WPG",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
+                                "date": "12/06/26",
+                                "opp": "vs EDM",
+                                "result": "L",
+                                "score": "2-4"
+                            },
+                            {
+                                "date": "12/04/26",
+                                "opp": "@STL",
+                                "result": "L",
+                                "score": "0-3"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "@NSH",
+                                "result": "L",
+                                "score": "0-6"
+                            }
+                        ],
                         "h2h": []
                     },
                     "covers": {
@@ -6115,7 +6658,7 @@
                     "record_overall": "15-19-7",
                     "record_split": "6-12-3",
                     "record_l10": "5-4-1",
-                    "ml": "-108",
+                    "ml": "-112",
                     "proj": "3.4"
                 },
                 "home": {
@@ -6123,13 +6666,13 @@
                     "record_overall": "21-19-3",
                     "record_split": "11-7-1",
                     "record_l10": "8-2-0",
-                    "ml": "-112",
+                    "ml": "-108",
                     "proj": "3.0"
                 },
                 "ou_total": "O/U 6.5",
-                "prob": "50.4%",
-                "home_win_prob": 49.6,
-                "away_win_prob": 50.4,
+                "prob": "51.2%",
+                "home_win_prob": 48.8,
+                "away_win_prob": 51.2,
                 "predicted_winner": "PHI",
                 "time": "4:00 PM EST",
                 "tier": "NONE",
@@ -6187,13 +6730,13 @@
                     },
                     "league_sv_pct": null
                 },
-                "edge": "+-2.0%",
-                "ai_score": 3.1,
+                "edge": "+-1.2%",
+                "ai_score": 3.3,
                 "details": {
                     "period_60": {
-                        "p1_winner": "PHI (43%)",
+                        "p1_winner": "PHI (44%)",
                         "p1_over_1_5": "52%",
-                        "min_60_tie": "22%"
+                        "min_60_tie": "21%"
                     },
                     "period_scores": {
                         "p1": "PHI 1.0 - SJS 0.9",
@@ -6202,7 +6745,68 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "@CGY",
+                                "result": "L",
+                                "score": "1-5"
+                            },
+                            {
+                                "date": "12/28/26",
+                                "opp": "@WPG",
+                                "result": "W",
+                                "score": "5-0"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@SEA",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/19/26",
+                                "opp": "@VAN",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "12/16/26",
+                                "opp": "@VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/14/26",
+                                "opp": "vs VAN",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "vs LAK",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/09/26",
+                                "opp": "@LAK",
+                                "result": "L",
+                                "score": "3-6"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "vs SEA",
+                                "result": "W",
+                                "score": "5-4"
+                            }
+                        ],
                         "h2h": []
                     },
                     "covers": {
@@ -6212,12 +6816,12 @@
                     },
                     "notes": [
                         "Goalie Edge: PHI starting Joseph Woll (Expected) vs SJS starting Yaroslav Askarov (Expected).",
-                        "Engine calculates PHI win probability at 50.4% based on V5 goalie adjustments.",
+                        "Engine calculates PHI win probability at 51.2% based on V5 goalie adjustments.",
                         "Matchup features an active Elo rating gap of 95 points."
                     ],
                     "best_angle": {
                         "play": "PHI MONEYLINE",
-                        "edge": "+-2.0%"
+                        "edge": "+-1.2%"
                     },
                     "gift_stats": {
                         "away": {
@@ -6293,9 +6897,9 @@
                 },
                 "home": {
                     "name": "PIT",
-                    "record_overall": "15-21-3",
+                    "record_overall": "15-22-3",
                     "record_split": "9-10-2",
-                    "record_l10": "5-4-1",
+                    "record_l10": "4-5-1",
                     "ml": "+160",
                     "proj": "2.4"
                 },
@@ -6374,69 +6978,14 @@
                         "p3": "MIN 1.4 - PIT 0.9"
                     },
                     "recent_logs": {
-                        "away": [
-                            {
-                                "date": "12/28/26",
-                                "opp": "vs VGK",
-                                "result": "W",
-                                "score": "4-3"
-                            },
-                            {
-                                "date": "12/26/26",
-                                "opp": "vs WPG",
-                                "result": "L",
-                                "score": "2-3"
-                            },
-                            {
-                                "date": "12/22/26",
-                                "opp": "vs LAK",
-                                "result": "L",
-                                "score": "3-9"
-                            },
-                            {
-                                "date": "12/19/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "12/18/26",
-                                "opp": "vs ANA",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "12/15/26",
-                                "opp": "vs TOR",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs WPG",
-                                "result": "W",
-                                "score": "3-1"
-                            },
-                            {
-                                "date": "12/10/26",
-                                "opp": "@CBJ",
-                                "result": "L",
-                                "score": "4-7"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs EDM",
-                                "result": "L",
-                                "score": "1-5"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs PHI",
-                                "result": "W",
-                                "score": "2-1"
-                            }
-                        ],
+                        "away": [],
                         "home": [
+                            {
+                                "date": "12/31/26",
+                                "opp": "@OTT",
+                                "result": "L",
+                                "score": "3-6"
+                            },
                             {
                                 "date": "12/29/26",
                                 "opp": "vs CAR",
@@ -6490,12 +7039,6 @@
                                 "opp": "vs CHI",
                                 "result": "W",
                                 "score": "5-3"
-                            },
-                            {
-                                "date": "12/06/26",
-                                "opp": "vs SJS",
-                                "result": "W",
-                                "score": "3-2"
                             }
                         ],
                         "h2h": []
@@ -6582,9 +7125,9 @@
             {
                 "away": {
                     "name": "MTL",
-                    "record_overall": "20-13-8",
-                    "record_split": "11-4-4",
-                    "record_l10": "5-2-3",
+                    "record_overall": "21-13-8",
+                    "record_split": "12-4-4",
+                    "record_l10": "6-1-3",
                     "ml": "-190",
                     "proj": "4.4"
                 },
@@ -6673,6 +7216,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "@TBL",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs CBJ",
                                 "result": "L",
@@ -6725,16 +7274,35 @@
                                 "opp": "vs ANA",
                                 "result": "L",
                                 "score": "3-4"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs VGK",
-                                "result": "L",
-                                "score": "3-5"
                             }
                         ],
                         "home": [],
-                        "h2h": []
+                        "h2h": [
+                            {
+                                "date": "04/02/24",
+                                "opp": "@MTL",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
+                                "date": "02/29/24",
+                                "opp": "vs MTL",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/30/23",
+                                "opp": "vs MTL",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "11/30/23",
+                                "opp": "@MTL",
+                                "result": "W",
+                                "score": "5-1"
+                            }
+                        ]
                     },
                     "covers": {
                         "best_ml": "MTL ML",
@@ -6824,9 +7392,9 @@
                 },
                 "home": {
                     "name": "DET",
-                    "record_overall": "15-20-5",
-                    "record_split": "8-10-3",
-                    "record_l10": "5-3-2",
+                    "record_overall": "15-21-5",
+                    "record_split": "8-11-3",
+                    "record_l10": "5-4-1",
                     "ml": "+554",
                     "proj": "0.9"
                 },
@@ -6908,6 +7476,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs CAR",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@NYR",
                                 "result": "L",
@@ -6960,26 +7534,20 @@
                                 "opp": "vs FLA",
                                 "result": "L",
                                 "score": "4-5"
-                            },
-                            {
-                                "date": "12/11/26",
-                                "opp": "vs NYR",
-                                "result": "L",
-                                "score": "4-5"
                             }
                         ],
                         "h2h": [
                             {
-                                "date": "12/11/25",
+                                "date": "01/30/25",
                                 "opp": "@EDM",
-                                "result": "L",
-                                "score": "1-4"
+                                "result": "W",
+                                "score": "3-2"
                             },
                             {
-                                "date": "10/19/25",
+                                "date": "10/27/24",
                                 "opp": "vs EDM",
-                                "result": "W",
-                                "score": "4-2"
+                                "result": "L",
+                                "score": "2-3"
                             },
                             {
                                 "date": "02/13/24",
@@ -7083,9 +7651,9 @@
                 },
                 "home": {
                     "name": "TBL",
-                    "record_overall": "20-14-6",
-                    "record_split": "11-5-4",
-                    "record_l10": "3-4-3",
+                    "record_overall": "20-15-6",
+                    "record_split": "11-6-4",
+                    "record_l10": "3-5-2",
                     "ml": "+304",
                     "proj": "1.6"
                 },
@@ -7167,6 +7735,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs MTL",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs NSH",
                                 "result": "L",
@@ -7219,15 +7793,51 @@
                                 "opp": "@STL",
                                 "result": "W",
                                 "score": "7-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs PIT",
-                                "result": "L",
-                                "score": "1-2"
                             }
                         ],
                         "h2h": [
+                            {
+                                "date": "04/06/26",
+                                "opp": "@BUF",
+                                "result": "L",
+                                "score": "2-4"
+                            },
+                            {
+                                "date": "03/08/26",
+                                "opp": "@BUF",
+                                "result": "L",
+                                "score": "7-8"
+                            },
+                            {
+                                "date": "02/28/26",
+                                "opp": "vs BUF",
+                                "result": "L",
+                                "score": "2-6"
+                            },
+                            {
+                                "date": "02/03/26",
+                                "opp": "vs BUF",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "04/13/25",
+                                "opp": "vs BUF",
+                                "result": "W",
+                                "score": "7-4"
+                            },
+                            {
+                                "date": "04/05/25",
+                                "opp": "@BUF",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "03/06/25",
+                                "opp": "vs BUF",
+                                "result": "W",
+                                "score": "6-5"
+                            },
                             {
                                 "date": "04/15/24",
                                 "opp": "vs BUF",
@@ -7245,12 +7855,6 @@
                                 "opp": "@BUF",
                                 "result": "W",
                                 "score": "3-1"
-                            },
-                            {
-                                "date": "10/17/23",
-                                "opp": "@BUF",
-                                "result": "L",
-                                "score": "2-3"
                             }
                         ]
                     },
@@ -7334,7 +7938,7 @@
             {
                 "away": {
                     "name": "OTT",
-                    "record_overall": "24-11-5",
+                    "record_overall": "25-11-5",
                     "record_split": "11-7-1",
                     "record_l10": "6-2-2",
                     "ml": "+411",
@@ -7342,7 +7946,7 @@
                 },
                 "home": {
                     "name": "WSH",
-                    "record_overall": "22-15-0",
+                    "record_overall": "23-15-0",
                     "record_split": "11-9-0",
                     "record_l10": "8-2-0",
                     "ml": "-411",
@@ -7425,6 +8029,12 @@
                     "recent_logs": {
                         "away": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs PIT",
+                                "result": "W",
+                                "score": "6-3"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "vs DAL",
                                 "result": "W",
@@ -7477,12 +8087,6 @@
                                 "opp": "@MTL",
                                 "result": "W",
                                 "score": "2-1"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs TBL",
-                                "result": "W",
-                                "score": "4-0"
                             }
                         ],
                         "home": [],
@@ -7631,7 +8235,7 @@
                 },
                 "home": {
                     "name": "CAR",
-                    "record_overall": "30-6-3",
+                    "record_overall": "31-6-3",
                     "record_split": "15-2-2",
                     "record_l10": "8-2-0",
                     "ml": "-874",
@@ -7776,6 +8380,12 @@
                         ],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "@DET",
+                                "result": "W",
+                                "score": "5-3"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@PIT",
                                 "result": "W",
@@ -7828,12 +8438,6 @@
                                 "opp": "vs NYI",
                                 "result": "W",
                                 "score": "3-2"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs NYR",
-                                "result": "W",
-                                "score": "6-0"
                             }
                         ],
                         "h2h": [
@@ -7987,8 +8591,8 @@
                 },
                 "home": {
                     "name": "CBJ",
-                    "record_overall": "19-18-2",
-                    "record_split": "10-9-2",
+                    "record_overall": "19-19-2",
+                    "record_split": "10-10-2",
                     "record_l10": "5-4-1",
                     "ml": "+188",
                     "proj": "2.4"
@@ -8071,6 +8675,12 @@
                         "away": [],
                         "home": [
                             {
+                                "date": "12/31/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "3-8"
+                            },
+                            {
                                 "date": "12/29/26",
                                 "opp": "@MTL",
                                 "result": "W",
@@ -8123,12 +8733,6 @@
                                 "opp": "@NYR",
                                 "result": "L",
                                 "score": "1-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "2-5"
                             }
                         ],
                         "h2h": [
@@ -8358,68 +8962,7 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [
-                            {
-                                "date": "12/28/26",
-                                "opp": "vs VGK",
-                                "result": "W",
-                                "score": "4-3"
-                            },
-                            {
-                                "date": "12/26/26",
-                                "opp": "vs WPG",
-                                "result": "L",
-                                "score": "2-3"
-                            },
-                            {
-                                "date": "12/22/26",
-                                "opp": "vs LAK",
-                                "result": "L",
-                                "score": "3-9"
-                            },
-                            {
-                                "date": "12/19/26",
-                                "opp": "vs MTL",
-                                "result": "L",
-                                "score": "3-4"
-                            },
-                            {
-                                "date": "12/18/26",
-                                "opp": "vs ANA",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "12/15/26",
-                                "opp": "vs TOR",
-                                "result": "W",
-                                "score": "3-2"
-                            },
-                            {
-                                "date": "12/12/26",
-                                "opp": "vs WPG",
-                                "result": "W",
-                                "score": "3-1"
-                            },
-                            {
-                                "date": "12/10/26",
-                                "opp": "@CBJ",
-                                "result": "L",
-                                "score": "4-7"
-                            },
-                            {
-                                "date": "12/08/26",
-                                "opp": "vs EDM",
-                                "result": "L",
-                                "score": "1-5"
-                            },
-                            {
-                                "date": "12/05/26",
-                                "opp": "vs PHI",
-                                "result": "W",
-                                "score": "2-1"
-                            }
-                        ],
+                        "home": [],
                         "h2h": [
                             {
                                 "date": "04/13/26",
@@ -8652,7 +9195,68 @@
                         "p3": "CGY 1.5 - WPG 0.7"
                     },
                     "recent_logs": {
-                        "away": [],
+                        "away": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "vs SJS",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "vs VAN",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@DAL",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/19/26",
+                                "opp": "@FLA",
+                                "result": "L",
+                                "score": "1-4"
+                            },
+                            {
+                                "date": "12/17/26",
+                                "opp": "@TBL",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/15/26",
+                                "opp": "@BUF",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "@PHI",
+                                "result": "L",
+                                "score": "0-4"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@NYI",
+                                "result": "W",
+                                "score": "3-2"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "vs NSH",
+                                "result": "W",
+                                "score": "6-5"
+                            },
+                            {
+                                "date": "12/05/26",
+                                "opp": "vs WSH",
+                                "result": "L",
+                                "score": "3-10"
+                            }
+                        ],
                         "home": [],
                         "h2h": [
                             {
@@ -8887,7 +9491,68 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "@CGY",
+                                "result": "L",
+                                "score": "1-5"
+                            },
+                            {
+                                "date": "12/28/26",
+                                "opp": "@WPG",
+                                "result": "W",
+                                "score": "5-0"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "vs VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@SEA",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/19/26",
+                                "opp": "@VAN",
+                                "result": "W",
+                                "score": "2-1"
+                            },
+                            {
+                                "date": "12/16/26",
+                                "opp": "@VGK",
+                                "result": "W",
+                                "score": "4-3"
+                            },
+                            {
+                                "date": "12/14/26",
+                                "opp": "vs VAN",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/11/26",
+                                "opp": "vs LAK",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/09/26",
+                                "opp": "@LAK",
+                                "result": "L",
+                                "score": "3-6"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "vs SEA",
+                                "result": "W",
+                                "score": "5-4"
+                            }
+                        ],
                         "h2h": [
                             {
                                 "date": "04/02/26",
@@ -9096,7 +9761,68 @@
                         "p3": "CHI 0.3 - DAL 1.9"
                     },
                     "recent_logs": {
-                        "away": [],
+                        "away": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "vs VGK",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/27/26",
+                                "opp": "vs PHI",
+                                "result": "W",
+                                "score": "3-1"
+                            },
+                            {
+                                "date": "12/20/26",
+                                "opp": "vs OTT",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "@OTT",
+                                "result": "W",
+                                "score": "5-1"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "vs UTA",
+                                "result": "L",
+                                "score": "1-7"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@WPG",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@PIT",
+                                "result": "L",
+                                "score": "3-5"
+                            },
+                            {
+                                "date": "12/06/26",
+                                "opp": "vs EDM",
+                                "result": "L",
+                                "score": "2-4"
+                            },
+                            {
+                                "date": "12/04/26",
+                                "opp": "@STL",
+                                "result": "L",
+                                "score": "0-3"
+                            },
+                            {
+                                "date": "12/03/26",
+                                "opp": "@NSH",
+                                "result": "L",
+                                "score": "0-6"
+                            }
+                        ],
                         "home": [
                             {
                                 "date": "12/29/26",
@@ -9812,7 +10538,68 @@
                     },
                     "recent_logs": {
                         "away": [],
-                        "home": [],
+                        "home": [
+                            {
+                                "date": "12/29/26",
+                                "opp": "@CHI",
+                                "result": "W",
+                                "score": "5-2"
+                            },
+                            {
+                                "date": "12/28/26",
+                                "opp": "@MIN",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/26/26",
+                                "opp": "@SJS",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/22/26",
+                                "opp": "@ANA",
+                                "result": "L",
+                                "score": "1-3"
+                            },
+                            {
+                                "date": "12/21/26",
+                                "opp": "vs CAR",
+                                "result": "W",
+                                "score": "4-1"
+                            },
+                            {
+                                "date": "12/18/26",
+                                "opp": "vs NYI",
+                                "result": "L",
+                                "score": "2-3"
+                            },
+                            {
+                                "date": "12/16/26",
+                                "opp": "vs SJS",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/12/26",
+                                "opp": "@TOR",
+                                "result": "L",
+                                "score": "3-4"
+                            },
+                            {
+                                "date": "12/10/26",
+                                "opp": "@OTT",
+                                "result": "L",
+                                "score": "2-5"
+                            },
+                            {
+                                "date": "12/08/26",
+                                "opp": "@MTL",
+                                "result": "W",
+                                "score": "5-3"
+                            }
+                        ],
                         "h2h": [
                             {
                                 "date": "05/26/26",
@@ -10169,7 +10956,7 @@
         {
             "away": {
                 "name": "CBJ",
-                "record_overall": "19-18-2",
+                "record_overall": "19-19-2",
                 "record_split": "9-9-0",
                 "record_l10": "5-4-1",
                 "ml": "+114",
@@ -10177,9 +10964,9 @@
             },
             "home": {
                 "name": "MTL",
-                "record_overall": "20-13-8",
+                "record_overall": "21-13-8",
                 "record_split": "9-9-4",
-                "record_l10": "5-2-3",
+                "record_l10": "6-1-3",
                 "ml": "-135",
                 "proj": "3.8"
             },
@@ -10260,6 +11047,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "3-8"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@MTL",
                             "result": "W",
@@ -10312,15 +11105,15 @@
                             "opp": "@NYR",
                             "result": "L",
                             "score": "1-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "2-5"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "@TBL",
+                            "result": "W",
+                            "score": "4-1"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "vs CBJ",
@@ -10374,12 +11167,6 @@
                             "opp": "vs ANA",
                             "result": "L",
                             "score": "3-4"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs VGK",
-                            "result": "L",
-                            "score": "3-5"
                         }
                     ],
                     "h2h": [
@@ -10527,8 +11314,8 @@
             },
             "home": {
                 "name": "OTT",
-                "record_overall": "24-11-5",
-                "record_split": "13-4-4",
+                "record_overall": "25-11-5",
+                "record_split": "14-4-4",
                 "record_l10": "6-2-2",
                 "ml": "-155",
                 "proj": "3.3"
@@ -10672,6 +11459,12 @@
                     ],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs PIT",
+                            "result": "W",
+                            "score": "6-3"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs DAL",
                             "result": "W",
@@ -10724,12 +11517,6 @@
                             "opp": "@MTL",
                             "result": "W",
                             "score": "2-1"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs TBL",
-                            "result": "W",
-                            "score": "4-0"
                         }
                     ],
                     "h2h": [
@@ -10859,9 +11646,9 @@
             },
             "home": {
                 "name": "TBL",
-                "record_overall": "20-14-6",
-                "record_split": "11-5-4",
-                "record_l10": "3-4-3",
+                "record_overall": "20-15-6",
+                "record_split": "11-6-4",
+                "record_l10": "3-5-2",
                 "ml": "-125",
                 "proj": "3.5"
             },
@@ -11004,6 +11791,12 @@
                     ],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs MTL",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs NSH",
                             "result": "L",
@@ -11056,12 +11849,6 @@
                             "opp": "@STL",
                             "result": "W",
                             "score": "7-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs PIT",
-                            "result": "L",
-                            "score": "1-2"
                         }
                     ],
                     "h2h": [
@@ -11207,9 +11994,9 @@
         {
             "away": {
                 "name": "DET",
-                "record_overall": "15-20-5",
+                "record_overall": "15-21-5",
                 "record_split": "7-10-2",
-                "record_l10": "5-3-2",
+                "record_l10": "5-4-1",
                 "ml": "+130",
                 "proj": "2.6"
             },
@@ -11298,6 +12085,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs CAR",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@NYR",
                             "result": "L",
@@ -11348,12 +12141,6 @@
                         {
                             "date": "12/12/26",
                             "opp": "vs FLA",
-                            "result": "L",
-                            "score": "4-5"
-                        },
-                        {
-                            "date": "12/11/26",
-                            "opp": "vs NYR",
                             "result": "L",
                             "score": "4-5"
                         }
@@ -11557,17 +12344,17 @@
         {
             "away": {
                 "name": "CAR",
-                "record_overall": "30-6-3",
-                "record_split": "15-4-1",
+                "record_overall": "31-6-3",
+                "record_split": "16-4-1",
                 "record_l10": "8-2-0",
                 "ml": "-225",
                 "proj": "4.6"
             },
             "home": {
                 "name": "PIT",
-                "record_overall": "15-21-3",
+                "record_overall": "15-22-3",
                 "record_split": "9-10-2",
-                "record_l10": "5-4-1",
+                "record_l10": "4-5-1",
                 "ml": "+185",
                 "proj": "2.2"
             },
@@ -11648,6 +12435,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "5-3"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@PIT",
                             "result": "W",
@@ -11700,15 +12493,15 @@
                             "opp": "vs NYI",
                             "result": "W",
                             "score": "3-2"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs NYR",
-                            "result": "W",
-                            "score": "6-0"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "@OTT",
+                            "result": "L",
+                            "score": "3-6"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "vs CAR",
@@ -11762,15 +12555,70 @@
                             "opp": "vs CHI",
                             "result": "W",
                             "score": "5-3"
-                        },
-                        {
-                            "date": "12/06/26",
-                            "opp": "vs SJS",
-                            "result": "W",
-                            "score": "3-2"
                         }
                     ],
-                    "h2h": []
+                    "h2h": [
+                        {
+                            "date": "03/22/26",
+                            "opp": "vs CAR",
+                            "result": "L",
+                            "score": "1-5"
+                        },
+                        {
+                            "date": "03/18/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "5-6"
+                        },
+                        {
+                            "date": "03/10/26",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "4-5"
+                        },
+                        {
+                            "date": "12/30/25",
+                            "opp": "vs CAR",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "01/05/25",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "11/07/24",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "1-5"
+                        },
+                        {
+                            "date": "10/18/24",
+                            "opp": "vs CAR",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
+                            "date": "03/26/24",
+                            "opp": "vs CAR",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "01/13/24",
+                            "opp": "@CAR",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/21/23",
+                            "opp": "vs CAR",
+                            "result": "W",
+                            "score": "2-1"
+                        }
+                    ]
                 },
                 "covers": {
                     "best_ml": "CAR ML",
@@ -11941,9 +12789,186 @@
                     "p3": "VGK 1.4 - CHI 0.8"
                 },
                 "recent_logs": {
-                    "away": [],
-                    "home": [],
-                    "h2h": []
+                    "away": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "@CHI",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/28/26",
+                            "opp": "@MIN",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "@SJS",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@ANA",
+                            "result": "L",
+                            "score": "1-3"
+                        },
+                        {
+                            "date": "12/21/26",
+                            "opp": "vs CAR",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "vs NYI",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/16/26",
+                            "opp": "vs SJS",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "@TOR",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@OTT",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@MTL",
+                            "result": "W",
+                            "score": "5-3"
+                        }
+                    ],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "vs VGK",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/27/26",
+                            "opp": "vs PHI",
+                            "result": "W",
+                            "score": "3-1"
+                        },
+                        {
+                            "date": "12/20/26",
+                            "opp": "vs OTT",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "@OTT",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "vs UTA",
+                            "result": "L",
+                            "score": "1-7"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@WPG",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
+                            "date": "12/06/26",
+                            "opp": "vs EDM",
+                            "result": "L",
+                            "score": "2-4"
+                        },
+                        {
+                            "date": "12/04/26",
+                            "opp": "@STL",
+                            "result": "L",
+                            "score": "0-3"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "@NSH",
+                            "result": "L",
+                            "score": "0-6"
+                        }
+                    ],
+                    "h2h": [
+                        {
+                            "date": "03/14/26",
+                            "opp": "@VGK",
+                            "result": "L",
+                            "score": "0-4"
+                        },
+                        {
+                            "date": "01/04/26",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/02/25",
+                            "opp": "@VGK",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "03/28/25",
+                            "opp": "vs VGK",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
+                            "date": "02/27/25",
+                            "opp": "@VGK",
+                            "result": "L",
+                            "score": "5-7"
+                        },
+                        {
+                            "date": "01/18/25",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "5-3"
+                        },
+                        {
+                            "date": "04/16/24",
+                            "opp": "@VGK",
+                            "result": "L",
+                            "score": "1-3"
+                        },
+                        {
+                            "date": "10/27/23",
+                            "opp": "@VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "10/21/23",
+                            "opp": "vs VGK",
+                            "result": "L",
+                            "score": "3-5"
+                        }
+                    ]
                 },
                 "covers": {
                     "best_ml": "VGK ML",
@@ -12114,8 +13139,130 @@
                     "p3": "SJS 1.1 - CGY 1.2"
                 },
                 "recent_logs": {
-                    "away": [],
-                    "home": [],
+                    "away": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "@CGY",
+                            "result": "L",
+                            "score": "1-5"
+                        },
+                        {
+                            "date": "12/28/26",
+                            "opp": "@WPG",
+                            "result": "W",
+                            "score": "5-0"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@SEA",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/19/26",
+                            "opp": "@VAN",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "12/16/26",
+                            "opp": "@VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/14/26",
+                            "opp": "vs VAN",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "vs LAK",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/09/26",
+                            "opp": "@LAK",
+                            "result": "L",
+                            "score": "3-6"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "vs SEA",
+                            "result": "W",
+                            "score": "5-4"
+                        }
+                    ],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "vs SJS",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "vs VAN",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@DAL",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/19/26",
+                            "opp": "@FLA",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
+                            "date": "12/17/26",
+                            "opp": "@TBL",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "@BUF",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "@PHI",
+                            "result": "L",
+                            "score": "0-4"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@NYI",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "vs NSH",
+                            "result": "W",
+                            "score": "6-5"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "3-10"
+                        }
+                    ],
                     "h2h": []
                 },
                 "covers": {
@@ -12892,8 +14039,8 @@
         {
             "away": {
                 "name": "WSH",
-                "record_overall": "22-15-0",
-                "record_split": "11-6-0",
+                "record_overall": "23-15-0",
+                "record_split": "12-6-0",
                 "record_l10": "8-2-0",
                 "ml": "-142",
                 "proj": "3.3"
@@ -13759,16 +14906,16 @@
         {
             "away": {
                 "name": "PIT",
-                "record_overall": "15-21-3",
-                "record_split": "6-11-1",
-                "record_l10": "5-4-1",
+                "record_overall": "15-22-3",
+                "record_split": "6-12-1",
+                "record_l10": "4-5-1",
                 "ml": "+170",
                 "proj": "2.1"
             },
             "home": {
                 "name": "OTT",
-                "record_overall": "24-11-5",
-                "record_split": "13-4-4",
+                "record_overall": "25-11-5",
+                "record_split": "14-4-4",
                 "record_l10": "6-2-2",
                 "ml": "-205",
                 "proj": "3.9"
@@ -13850,6 +14997,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@OTT",
+                            "result": "L",
+                            "score": "3-6"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs CAR",
                             "result": "L",
@@ -13902,15 +15055,15 @@
                             "opp": "vs CHI",
                             "result": "W",
                             "score": "5-3"
-                        },
-                        {
-                            "date": "12/06/26",
-                            "opp": "vs SJS",
-                            "result": "W",
-                            "score": "3-2"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "vs PIT",
+                            "result": "W",
+                            "score": "6-3"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "vs DAL",
@@ -13964,12 +15117,6 @@
                             "opp": "@MTL",
                             "result": "W",
                             "score": "2-1"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs TBL",
-                            "result": "W",
-                            "score": "4-0"
                         }
                     ],
                     "h2h": []
@@ -14054,17 +15201,17 @@
         {
             "away": {
                 "name": "CAR",
-                "record_overall": "30-6-3",
-                "record_split": "15-4-1",
+                "record_overall": "31-6-3",
+                "record_split": "16-4-1",
                 "record_l10": "8-2-0",
                 "ml": "-290",
                 "proj": "4.9"
             },
             "home": {
                 "name": "DET",
-                "record_overall": "15-20-5",
-                "record_split": "8-10-3",
-                "record_l10": "5-3-2",
+                "record_overall": "15-21-5",
+                "record_split": "8-11-3",
+                "record_l10": "5-4-1",
                 "ml": "+235",
                 "proj": "1.9"
             },
@@ -14145,6 +15292,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "5-3"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@PIT",
                             "result": "W",
@@ -14197,15 +15350,15 @@
                             "opp": "vs NYI",
                             "result": "W",
                             "score": "3-2"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs NYR",
-                            "result": "W",
-                            "score": "6-0"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "vs CAR",
+                            "result": "L",
+                            "score": "3-5"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "@NYR",
@@ -14257,12 +15410,6 @@
                         {
                             "date": "12/12/26",
                             "opp": "vs FLA",
-                            "result": "L",
-                            "score": "4-5"
-                        },
-                        {
-                            "date": "12/11/26",
-                            "opp": "vs NYR",
                             "result": "L",
                             "score": "4-5"
                         }
@@ -14349,17 +15496,17 @@
         {
             "away": {
                 "name": "MTL",
-                "record_overall": "20-13-8",
-                "record_split": "11-4-4",
-                "record_l10": "5-2-3",
+                "record_overall": "21-13-8",
+                "record_split": "12-4-4",
+                "record_l10": "6-1-3",
                 "ml": "-112",
                 "proj": "3.5"
             },
             "home": {
                 "name": "TBL",
-                "record_overall": "20-14-6",
-                "record_split": "11-5-4",
-                "record_l10": "3-4-3",
+                "record_overall": "20-15-6",
+                "record_split": "11-6-4",
+                "record_l10": "3-5-2",
                 "ml": "-108",
                 "proj": "3.1"
             },
@@ -14440,6 +15587,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@TBL",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs CBJ",
                             "result": "L",
@@ -14492,15 +15645,15 @@
                             "opp": "vs ANA",
                             "result": "L",
                             "score": "3-4"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs VGK",
-                            "result": "L",
-                            "score": "3-5"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "vs MTL",
+                            "result": "L",
+                            "score": "1-4"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "vs NSH",
@@ -14554,12 +15707,6 @@
                             "opp": "@STL",
                             "result": "W",
                             "score": "7-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs PIT",
-                            "result": "L",
-                            "score": "1-2"
                         }
                     ],
                     "h2h": []
@@ -14644,16 +15791,16 @@
         {
             "away": {
                 "name": "WSH",
-                "record_overall": "22-15-0",
-                "record_split": "11-6-0",
+                "record_overall": "23-15-0",
+                "record_split": "12-6-0",
                 "record_l10": "8-2-0",
                 "ml": "-112",
                 "proj": "3.7"
             },
             "home": {
                 "name": "CBJ",
-                "record_overall": "19-18-2",
-                "record_split": "10-9-2",
+                "record_overall": "19-19-2",
+                "record_split": "10-10-2",
                 "record_l10": "5-4-1",
                 "ml": "-108",
                 "proj": "3.3"
@@ -14736,6 +15883,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "3-8"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@MTL",
                             "result": "W",
@@ -14788,12 +15941,6 @@
                             "opp": "@NYR",
                             "result": "L",
                             "score": "1-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "2-5"
                         }
                     ],
                     "h2h": []
@@ -14968,7 +16115,68 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "@CHI",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/28/26",
+                            "opp": "@MIN",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "@SJS",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@ANA",
+                            "result": "L",
+                            "score": "1-3"
+                        },
+                        {
+                            "date": "12/21/26",
+                            "opp": "vs CAR",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "vs NYI",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/16/26",
+                            "opp": "vs SJS",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "@TOR",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@OTT",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@MTL",
+                            "result": "W",
+                            "score": "5-3"
+                        }
+                    ],
                     "h2h": []
                 },
                 "covers": {
@@ -15054,7 +16262,7 @@
                 "record_overall": "23-10-5",
                 "record_split": "10-8-1",
                 "record_l10": "5-3-2",
-                "ml": "-130",
+                "ml": "-135",
                 "proj": "3.1"
             },
             "home": {
@@ -15062,13 +16270,13 @@
                 "record_overall": "21-15-5",
                 "record_split": "11-3-3",
                 "record_l10": "5-3-2",
-                "ml": "+110",
-                "proj": "2.6"
+                "ml": "+114",
+                "proj": "2.5"
             },
             "ou_total": "O/U 5.5",
-            "prob": "54.5%",
-            "home_win_prob": 45.5,
-            "away_win_prob": 54.5,
+            "prob": "55.3%",
+            "home_win_prob": 44.7,
+            "away_win_prob": 55.3,
             "predicted_winner": "COL",
             "time": "6:00 PM EST",
             "tier": "NONE",
@@ -15126,18 +16334,18 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+2.1%",
-            "ai_score": 4.0,
+            "edge": "+2.9%",
+            "ai_score": 4.2,
             "details": {
                 "period_60": {
-                    "p1_winner": "COL (46%)",
+                    "p1_winner": "COL (47%)",
                     "p1_over_1_5": "55%",
-                    "min_60_tie": "20%"
+                    "min_60_tie": "19%"
                 },
                 "period_scores": {
                     "p1": "COL 0.9 - UTA 0.8",
                     "p2": "COL 1.1 - UTA 0.9",
-                    "p3": "COL 1.1 - UTA 0.9"
+                    "p3": "COL 1.1 - UTA 0.8"
                 },
                 "recent_logs": {
                     "away": [],
@@ -15151,12 +16359,12 @@
                 },
                 "notes": [
                     "Goalie Edge: COL starting Mackenzie Blackwood (Expected) vs UTA starting Karel Vejmelka (Expected).",
-                    "Engine calculates COL win probability at 54.5% based on V5 goalie adjustments.",
+                    "Engine calculates COL win probability at 55.3% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 22 points."
                 ],
                 "best_angle": {
                     "play": "COL MONEYLINE",
-                    "edge": "+2.1%"
+                    "edge": "+2.9%"
                 },
                 "gift_stats": {
                     "away": {
@@ -15219,7 +16427,7 @@
                     "rating": -0.06
                 }
             },
-            "game_score": 79
+            "game_score": 78
         },
         {
             "away": {
@@ -15314,7 +16522,68 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "vs SJS",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "vs VAN",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@DAL",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/19/26",
+                            "opp": "@FLA",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
+                            "date": "12/17/26",
+                            "opp": "@TBL",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "@BUF",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "@PHI",
+                            "result": "L",
+                            "score": "0-4"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@NYI",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "vs NSH",
+                            "result": "W",
+                            "score": "6-5"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "3-10"
+                        }
+                    ],
                     "h2h": []
                 },
                 "covers": {
@@ -16018,7 +17287,68 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "vs VGK",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/27/26",
+                            "opp": "vs PHI",
+                            "result": "W",
+                            "score": "3-1"
+                        },
+                        {
+                            "date": "12/20/26",
+                            "opp": "vs OTT",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "@OTT",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "vs UTA",
+                            "result": "L",
+                            "score": "1-7"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@WPG",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
+                            "date": "12/06/26",
+                            "opp": "vs EDM",
+                            "result": "L",
+                            "score": "2-4"
+                        },
+                        {
+                            "date": "12/04/26",
+                            "opp": "@STL",
+                            "result": "L",
+                            "score": "0-3"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "@NSH",
+                            "result": "L",
+                            "score": "0-6"
+                        }
+                    ],
                     "h2h": []
                 },
                 "covers": {
@@ -16277,7 +17607,7 @@
                 "record_overall": "15-19-7",
                 "record_split": "6-12-3",
                 "record_l10": "5-4-1",
-                "ml": "-108",
+                "ml": "-112",
                 "proj": "3.4"
             },
             "home": {
@@ -16285,13 +17615,13 @@
                 "record_overall": "21-19-3",
                 "record_split": "11-7-1",
                 "record_l10": "8-2-0",
-                "ml": "-112",
+                "ml": "-108",
                 "proj": "3.0"
             },
             "ou_total": "O/U 6.5",
-            "prob": "50.4%",
-            "home_win_prob": 49.6,
-            "away_win_prob": 50.4,
+            "prob": "51.2%",
+            "home_win_prob": 48.8,
+            "away_win_prob": 51.2,
             "predicted_winner": "PHI",
             "time": "4:00 PM EST",
             "tier": "NONE",
@@ -16349,13 +17679,13 @@
                 },
                 "league_sv_pct": null
             },
-            "edge": "+-2.0%",
-            "ai_score": 3.1,
+            "edge": "+-1.2%",
+            "ai_score": 3.3,
             "details": {
                 "period_60": {
-                    "p1_winner": "PHI (43%)",
+                    "p1_winner": "PHI (44%)",
                     "p1_over_1_5": "52%",
-                    "min_60_tie": "22%"
+                    "min_60_tie": "21%"
                 },
                 "period_scores": {
                     "p1": "PHI 1.0 - SJS 0.9",
@@ -16364,7 +17694,68 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "@CGY",
+                            "result": "L",
+                            "score": "1-5"
+                        },
+                        {
+                            "date": "12/28/26",
+                            "opp": "@WPG",
+                            "result": "W",
+                            "score": "5-0"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@SEA",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/19/26",
+                            "opp": "@VAN",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "12/16/26",
+                            "opp": "@VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/14/26",
+                            "opp": "vs VAN",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "vs LAK",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/09/26",
+                            "opp": "@LAK",
+                            "result": "L",
+                            "score": "3-6"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "vs SEA",
+                            "result": "W",
+                            "score": "5-4"
+                        }
+                    ],
                     "h2h": []
                 },
                 "covers": {
@@ -16374,12 +17765,12 @@
                 },
                 "notes": [
                     "Goalie Edge: PHI starting Joseph Woll (Expected) vs SJS starting Yaroslav Askarov (Expected).",
-                    "Engine calculates PHI win probability at 50.4% based on V5 goalie adjustments.",
+                    "Engine calculates PHI win probability at 51.2% based on V5 goalie adjustments.",
                     "Matchup features an active Elo rating gap of 95 points."
                 ],
                 "best_angle": {
                     "play": "PHI MONEYLINE",
-                    "edge": "+-2.0%"
+                    "edge": "+-1.2%"
                 },
                 "gift_stats": {
                     "away": {
@@ -16455,9 +17846,9 @@
             },
             "home": {
                 "name": "PIT",
-                "record_overall": "15-21-3",
+                "record_overall": "15-22-3",
                 "record_split": "9-10-2",
-                "record_l10": "5-4-1",
+                "record_l10": "4-5-1",
                 "ml": "+160",
                 "proj": "2.4"
             },
@@ -16536,69 +17927,14 @@
                     "p3": "MIN 1.4 - PIT 0.9"
                 },
                 "recent_logs": {
-                    "away": [
-                        {
-                            "date": "12/28/26",
-                            "opp": "vs VGK",
-                            "result": "W",
-                            "score": "4-3"
-                        },
-                        {
-                            "date": "12/26/26",
-                            "opp": "vs WPG",
-                            "result": "L",
-                            "score": "2-3"
-                        },
-                        {
-                            "date": "12/22/26",
-                            "opp": "vs LAK",
-                            "result": "L",
-                            "score": "3-9"
-                        },
-                        {
-                            "date": "12/19/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "12/18/26",
-                            "opp": "vs ANA",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "12/15/26",
-                            "opp": "vs TOR",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs WPG",
-                            "result": "W",
-                            "score": "3-1"
-                        },
-                        {
-                            "date": "12/10/26",
-                            "opp": "@CBJ",
-                            "result": "L",
-                            "score": "4-7"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs EDM",
-                            "result": "L",
-                            "score": "1-5"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs PHI",
-                            "result": "W",
-                            "score": "2-1"
-                        }
-                    ],
+                    "away": [],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "@OTT",
+                            "result": "L",
+                            "score": "3-6"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "vs CAR",
@@ -16652,12 +17988,6 @@
                             "opp": "vs CHI",
                             "result": "W",
                             "score": "5-3"
-                        },
-                        {
-                            "date": "12/06/26",
-                            "opp": "vs SJS",
-                            "result": "W",
-                            "score": "3-2"
                         }
                     ],
                     "h2h": []
@@ -16744,9 +18074,9 @@
         {
             "away": {
                 "name": "MTL",
-                "record_overall": "20-13-8",
-                "record_split": "11-4-4",
-                "record_l10": "5-2-3",
+                "record_overall": "21-13-8",
+                "record_split": "12-4-4",
+                "record_l10": "6-1-3",
                 "ml": "-190",
                 "proj": "4.4"
             },
@@ -16835,6 +18165,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@TBL",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs CBJ",
                             "result": "L",
@@ -16887,16 +18223,35 @@
                             "opp": "vs ANA",
                             "result": "L",
                             "score": "3-4"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs VGK",
-                            "result": "L",
-                            "score": "3-5"
                         }
                     ],
                     "home": [],
-                    "h2h": []
+                    "h2h": [
+                        {
+                            "date": "04/02/24",
+                            "opp": "@MTL",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
+                            "date": "02/29/24",
+                            "opp": "vs MTL",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/30/23",
+                            "opp": "vs MTL",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "11/30/23",
+                            "opp": "@MTL",
+                            "result": "W",
+                            "score": "5-1"
+                        }
+                    ]
                 },
                 "covers": {
                     "best_ml": "MTL ML",
@@ -16986,9 +18341,9 @@
             },
             "home": {
                 "name": "DET",
-                "record_overall": "15-20-5",
-                "record_split": "8-10-3",
-                "record_l10": "5-3-2",
+                "record_overall": "15-21-5",
+                "record_split": "8-11-3",
+                "record_l10": "5-4-1",
                 "ml": "+554",
                 "proj": "0.9"
             },
@@ -17070,6 +18425,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs CAR",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@NYR",
                             "result": "L",
@@ -17122,26 +18483,20 @@
                             "opp": "vs FLA",
                             "result": "L",
                             "score": "4-5"
-                        },
-                        {
-                            "date": "12/11/26",
-                            "opp": "vs NYR",
-                            "result": "L",
-                            "score": "4-5"
                         }
                     ],
                     "h2h": [
                         {
-                            "date": "12/11/25",
+                            "date": "01/30/25",
                             "opp": "@EDM",
-                            "result": "L",
-                            "score": "1-4"
+                            "result": "W",
+                            "score": "3-2"
                         },
                         {
-                            "date": "10/19/25",
+                            "date": "10/27/24",
                             "opp": "vs EDM",
-                            "result": "W",
-                            "score": "4-2"
+                            "result": "L",
+                            "score": "2-3"
                         },
                         {
                             "date": "02/13/24",
@@ -17245,9 +18600,9 @@
             },
             "home": {
                 "name": "TBL",
-                "record_overall": "20-14-6",
-                "record_split": "11-5-4",
-                "record_l10": "3-4-3",
+                "record_overall": "20-15-6",
+                "record_split": "11-6-4",
+                "record_l10": "3-5-2",
                 "ml": "+304",
                 "proj": "1.6"
             },
@@ -17329,6 +18684,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs MTL",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs NSH",
                             "result": "L",
@@ -17381,15 +18742,51 @@
                             "opp": "@STL",
                             "result": "W",
                             "score": "7-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs PIT",
-                            "result": "L",
-                            "score": "1-2"
                         }
                     ],
                     "h2h": [
+                        {
+                            "date": "04/06/26",
+                            "opp": "@BUF",
+                            "result": "L",
+                            "score": "2-4"
+                        },
+                        {
+                            "date": "03/08/26",
+                            "opp": "@BUF",
+                            "result": "L",
+                            "score": "7-8"
+                        },
+                        {
+                            "date": "02/28/26",
+                            "opp": "vs BUF",
+                            "result": "L",
+                            "score": "2-6"
+                        },
+                        {
+                            "date": "02/03/26",
+                            "opp": "vs BUF",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "04/13/25",
+                            "opp": "vs BUF",
+                            "result": "W",
+                            "score": "7-4"
+                        },
+                        {
+                            "date": "04/05/25",
+                            "opp": "@BUF",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "03/06/25",
+                            "opp": "vs BUF",
+                            "result": "W",
+                            "score": "6-5"
+                        },
                         {
                             "date": "04/15/24",
                             "opp": "vs BUF",
@@ -17407,12 +18804,6 @@
                             "opp": "@BUF",
                             "result": "W",
                             "score": "3-1"
-                        },
-                        {
-                            "date": "10/17/23",
-                            "opp": "@BUF",
-                            "result": "L",
-                            "score": "2-3"
                         }
                     ]
                 },
@@ -17496,7 +18887,7 @@
         {
             "away": {
                 "name": "OTT",
-                "record_overall": "24-11-5",
+                "record_overall": "25-11-5",
                 "record_split": "11-7-1",
                 "record_l10": "6-2-2",
                 "ml": "+411",
@@ -17504,7 +18895,7 @@
             },
             "home": {
                 "name": "WSH",
-                "record_overall": "22-15-0",
+                "record_overall": "23-15-0",
                 "record_split": "11-9-0",
                 "record_l10": "8-2-0",
                 "ml": "-411",
@@ -17587,6 +18978,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs PIT",
+                            "result": "W",
+                            "score": "6-3"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "vs DAL",
                             "result": "W",
@@ -17639,12 +19036,6 @@
                             "opp": "@MTL",
                             "result": "W",
                             "score": "2-1"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs TBL",
-                            "result": "W",
-                            "score": "4-0"
                         }
                     ],
                     "home": [],
@@ -17793,7 +19184,7 @@
             },
             "home": {
                 "name": "CAR",
-                "record_overall": "30-6-3",
+                "record_overall": "31-6-3",
                 "record_split": "15-2-2",
                 "record_l10": "8-2-0",
                 "ml": "-874",
@@ -17938,6 +19329,12 @@
                     ],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "5-3"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@PIT",
                             "result": "W",
@@ -17990,12 +19387,6 @@
                             "opp": "vs NYI",
                             "result": "W",
                             "score": "3-2"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs NYR",
-                            "result": "W",
-                            "score": "6-0"
                         }
                     ],
                     "h2h": [
@@ -18149,8 +19540,8 @@
             },
             "home": {
                 "name": "CBJ",
-                "record_overall": "19-18-2",
-                "record_split": "10-9-2",
+                "record_overall": "19-19-2",
+                "record_split": "10-10-2",
                 "record_l10": "5-4-1",
                 "ml": "+188",
                 "proj": "2.4"
@@ -18233,6 +19624,12 @@
                     "away": [],
                     "home": [
                         {
+                            "date": "12/31/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "3-8"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@MTL",
                             "result": "W",
@@ -18285,12 +19682,6 @@
                             "opp": "@NYR",
                             "result": "L",
                             "score": "1-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "2-5"
                         }
                     ],
                     "h2h": [
@@ -18520,68 +19911,7 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [
-                        {
-                            "date": "12/28/26",
-                            "opp": "vs VGK",
-                            "result": "W",
-                            "score": "4-3"
-                        },
-                        {
-                            "date": "12/26/26",
-                            "opp": "vs WPG",
-                            "result": "L",
-                            "score": "2-3"
-                        },
-                        {
-                            "date": "12/22/26",
-                            "opp": "vs LAK",
-                            "result": "L",
-                            "score": "3-9"
-                        },
-                        {
-                            "date": "12/19/26",
-                            "opp": "vs MTL",
-                            "result": "L",
-                            "score": "3-4"
-                        },
-                        {
-                            "date": "12/18/26",
-                            "opp": "vs ANA",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "12/15/26",
-                            "opp": "vs TOR",
-                            "result": "W",
-                            "score": "3-2"
-                        },
-                        {
-                            "date": "12/12/26",
-                            "opp": "vs WPG",
-                            "result": "W",
-                            "score": "3-1"
-                        },
-                        {
-                            "date": "12/10/26",
-                            "opp": "@CBJ",
-                            "result": "L",
-                            "score": "4-7"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs EDM",
-                            "result": "L",
-                            "score": "1-5"
-                        },
-                        {
-                            "date": "12/05/26",
-                            "opp": "vs PHI",
-                            "result": "W",
-                            "score": "2-1"
-                        }
-                    ],
+                    "home": [],
                     "h2h": [
                         {
                             "date": "04/13/26",
@@ -18814,7 +20144,68 @@
                     "p3": "CGY 1.5 - WPG 0.7"
                 },
                 "recent_logs": {
-                    "away": [],
+                    "away": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "vs SJS",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "vs VAN",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@DAL",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/19/26",
+                            "opp": "@FLA",
+                            "result": "L",
+                            "score": "1-4"
+                        },
+                        {
+                            "date": "12/17/26",
+                            "opp": "@TBL",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/15/26",
+                            "opp": "@BUF",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "@PHI",
+                            "result": "L",
+                            "score": "0-4"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@NYI",
+                            "result": "W",
+                            "score": "3-2"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "vs NSH",
+                            "result": "W",
+                            "score": "6-5"
+                        },
+                        {
+                            "date": "12/05/26",
+                            "opp": "vs WSH",
+                            "result": "L",
+                            "score": "3-10"
+                        }
+                    ],
                     "home": [],
                     "h2h": [
                         {
@@ -19049,7 +20440,68 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "@CGY",
+                            "result": "L",
+                            "score": "1-5"
+                        },
+                        {
+                            "date": "12/28/26",
+                            "opp": "@WPG",
+                            "result": "W",
+                            "score": "5-0"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "vs VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@SEA",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/19/26",
+                            "opp": "@VAN",
+                            "result": "W",
+                            "score": "2-1"
+                        },
+                        {
+                            "date": "12/16/26",
+                            "opp": "@VGK",
+                            "result": "W",
+                            "score": "4-3"
+                        },
+                        {
+                            "date": "12/14/26",
+                            "opp": "vs VAN",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/11/26",
+                            "opp": "vs LAK",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/09/26",
+                            "opp": "@LAK",
+                            "result": "L",
+                            "score": "3-6"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "vs SEA",
+                            "result": "W",
+                            "score": "5-4"
+                        }
+                    ],
                     "h2h": [
                         {
                             "date": "04/02/26",
@@ -19258,7 +20710,68 @@
                     "p3": "CHI 0.3 - DAL 1.9"
                 },
                 "recent_logs": {
-                    "away": [],
+                    "away": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "vs VGK",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/27/26",
+                            "opp": "vs PHI",
+                            "result": "W",
+                            "score": "3-1"
+                        },
+                        {
+                            "date": "12/20/26",
+                            "opp": "vs OTT",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "@OTT",
+                            "result": "W",
+                            "score": "5-1"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "vs UTA",
+                            "result": "L",
+                            "score": "1-7"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@WPG",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@PIT",
+                            "result": "L",
+                            "score": "3-5"
+                        },
+                        {
+                            "date": "12/06/26",
+                            "opp": "vs EDM",
+                            "result": "L",
+                            "score": "2-4"
+                        },
+                        {
+                            "date": "12/04/26",
+                            "opp": "@STL",
+                            "result": "L",
+                            "score": "0-3"
+                        },
+                        {
+                            "date": "12/03/26",
+                            "opp": "@NSH",
+                            "result": "L",
+                            "score": "0-6"
+                        }
+                    ],
                     "home": [
                         {
                             "date": "12/29/26",
@@ -19974,7 +21487,68 @@
                 },
                 "recent_logs": {
                     "away": [],
-                    "home": [],
+                    "home": [
+                        {
+                            "date": "12/29/26",
+                            "opp": "@CHI",
+                            "result": "W",
+                            "score": "5-2"
+                        },
+                        {
+                            "date": "12/28/26",
+                            "opp": "@MIN",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/26/26",
+                            "opp": "@SJS",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/22/26",
+                            "opp": "@ANA",
+                            "result": "L",
+                            "score": "1-3"
+                        },
+                        {
+                            "date": "12/21/26",
+                            "opp": "vs CAR",
+                            "result": "W",
+                            "score": "4-1"
+                        },
+                        {
+                            "date": "12/18/26",
+                            "opp": "vs NYI",
+                            "result": "L",
+                            "score": "2-3"
+                        },
+                        {
+                            "date": "12/16/26",
+                            "opp": "vs SJS",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/12/26",
+                            "opp": "@TOR",
+                            "result": "L",
+                            "score": "3-4"
+                        },
+                        {
+                            "date": "12/10/26",
+                            "opp": "@OTT",
+                            "result": "L",
+                            "score": "2-5"
+                        },
+                        {
+                            "date": "12/08/26",
+                            "opp": "@MTL",
+                            "result": "W",
+                            "score": "5-3"
+                        }
+                    ],
                     "h2h": [
                         {
                             "date": "05/26/26",
@@ -20331,17 +21905,17 @@
         {
             "away": {
                 "name": "CAR",
-                "record_overall": "30-6-3",
-                "record_split": "15-4-1",
+                "record_overall": "31-6-3",
+                "record_split": "16-4-1",
                 "record_l10": "8-2-0",
                 "ml": "-290",
                 "proj": "4.9"
             },
             "home": {
                 "name": "DET",
-                "record_overall": "15-20-5",
-                "record_split": "8-10-3",
-                "record_l10": "5-3-2",
+                "record_overall": "15-21-5",
+                "record_split": "8-11-3",
+                "record_l10": "5-4-1",
                 "ml": "+235",
                 "proj": "1.9"
             },
@@ -20422,6 +21996,12 @@
                 "recent_logs": {
                     "away": [
                         {
+                            "date": "12/31/26",
+                            "opp": "@DET",
+                            "result": "W",
+                            "score": "5-3"
+                        },
+                        {
                             "date": "12/29/26",
                             "opp": "@PIT",
                             "result": "W",
@@ -20474,15 +22054,15 @@
                             "opp": "vs NYI",
                             "result": "W",
                             "score": "3-2"
-                        },
-                        {
-                            "date": "12/08/26",
-                            "opp": "vs NYR",
-                            "result": "W",
-                            "score": "6-0"
                         }
                     ],
                     "home": [
+                        {
+                            "date": "12/31/26",
+                            "opp": "vs CAR",
+                            "result": "L",
+                            "score": "3-5"
+                        },
                         {
                             "date": "12/29/26",
                             "opp": "@NYR",
@@ -20534,12 +22114,6 @@
                         {
                             "date": "12/12/26",
                             "opp": "vs FLA",
-                            "result": "L",
-                            "score": "4-5"
-                        },
-                        {
-                            "date": "12/11/26",
-                            "opp": "vs NYR",
                             "result": "L",
                             "score": "4-5"
                         }
@@ -20629,14 +22203,14 @@
             "rank": 1,
             "team": "CAR",
             "power": 1.63,
-            "overall": "30-6-3",
+            "overall": "31-6-3",
             "l10": "8-2-0",
-            "points": 63,
-            "gp": 39,
-            "gd": 79,
+            "points": 65,
+            "gp": 40,
+            "gd": 81,
             "division": "M",
             "conference": "E",
-            "streak": "W3"
+            "streak": "W4"
         },
         {
             "rank": 2,
@@ -20668,27 +22242,27 @@
             "rank": 4,
             "team": "OTT",
             "power": 0.51,
-            "overall": "24-11-5",
+            "overall": "25-11-5",
             "l10": "6-2-2",
-            "points": 53,
-            "gp": 40,
-            "gd": 20,
+            "points": 55,
+            "gp": 41,
+            "gd": 23,
             "division": "A",
             "conference": "E",
-            "streak": "W1"
+            "streak": "W2"
         },
         {
             "rank": 5,
             "team": "WSH",
             "power": 0.5,
-            "overall": "22-15-0",
+            "overall": "23-15-0",
             "l10": "8-2-0",
-            "points": 44,
-            "gp": 37,
-            "gd": 15,
+            "points": 46,
+            "gp": 38,
+            "gd": 20,
             "division": "M",
             "conference": "E",
-            "streak": "W4"
+            "streak": "W5"
         },
         {
             "rank": 6,
@@ -20785,14 +22359,14 @@
             "rank": 13,
             "team": "MTL",
             "power": 0.13,
-            "overall": "20-13-8",
-            "l10": "5-2-3",
-            "points": 48,
-            "gp": 41,
-            "gd": -3,
+            "overall": "21-13-8",
+            "l10": "6-1-3",
+            "points": 50,
+            "gp": 42,
+            "gd": 0,
             "division": "A",
             "conference": "E",
-            "streak": "L1"
+            "streak": "W1"
         },
         {
             "rank": 14,
@@ -20811,14 +22385,14 @@
             "rank": 15,
             "team": "TBL",
             "power": 0.03,
-            "overall": "20-14-6",
-            "l10": "3-4-3",
+            "overall": "20-15-6",
+            "l10": "3-5-2",
             "points": 46,
-            "gp": 40,
-            "gd": -4,
+            "gp": 41,
+            "gd": -7,
             "division": "A",
             "conference": "E",
-            "streak": "OT1"
+            "streak": "L1"
         },
         {
             "rank": 16,
@@ -20876,14 +22450,14 @@
             "rank": 20,
             "team": "CBJ",
             "power": -0.14,
-            "overall": "19-18-2",
+            "overall": "19-19-2",
             "l10": "5-4-1",
             "points": 40,
-            "gp": 39,
-            "gd": -18,
+            "gp": 40,
+            "gd": -23,
             "division": "M",
             "conference": "E",
-            "streak": "W1"
+            "streak": "L1"
         },
         {
             "rank": 21,
@@ -20941,27 +22515,27 @@
             "rank": 25,
             "team": "DET",
             "power": -0.26,
-            "overall": "15-20-5",
-            "l10": "5-3-2",
+            "overall": "15-21-5",
+            "l10": "5-4-1",
             "points": 35,
-            "gp": 40,
-            "gd": -13,
+            "gp": 41,
+            "gd": -15,
             "division": "A",
             "conference": "E",
-            "streak": "L1"
+            "streak": "L2"
         },
         {
             "rank": 26,
             "team": "PIT",
             "power": -0.3,
-            "overall": "15-21-3",
-            "l10": "5-4-1",
+            "overall": "15-22-3",
+            "l10": "4-5-1",
             "points": 33,
-            "gp": 39,
-            "gd": -21,
+            "gp": 40,
+            "gd": -24,
             "division": "M",
             "conference": "E",
-            "streak": "L3"
+            "streak": "L4"
         },
         {
             "rank": 27,
